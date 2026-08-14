@@ -1,6 +1,62 @@
 {
-  "exported_at": "2026-07-30T05:27:55.466Z",
+  "exported_at": "2026-08-14T05:04:39.495Z",
   "papers": [
+    {
+      "id": 58,
+      "title": "Water intake during drinking does not alleviate hangover symptoms",
+      "title_ja": "飲酒中の水分摂取は二日酔い症状を軽減しない",
+      "journal": "Frontiers in Pharmacology",
+      "year": 2026,
+      "authors": "Imai H, Kushio S, Matsuura K, Nakamura A, Mori K, Kadowaki M, Oikawa I, Uemura N",
+      "tags": [
+        "RCT",
+        "慢性肝疾患",
+        "消化器",
+        "食事・栄養"
+      ],
+      "abstract_en": "Background: Hangovers can impair the ability to drive a car or work in industrial settings, in addition to causing unpleasant symptoms such as headaches and fatigue. As for reducing hangover symptoms, the effect of consuming water between drinks, often referred to as a “chaser,” has been empirically recognized; however, this effect has not been verified to date. The purpose of this study was to clarify whether intermittent drinking of water during alcohol consumption affects the ethanol and acetaldehyde kinetics in the body and whether it alleviates hangover symptoms with the psychomotor function test and subjective symptoms on the following day.\nMethods: Thirteen healthy Japanese adult males with wild-type aldehyde dehydrogenase (ALDH)2 (ALDH2 *1/*1) were included in this study. The trial design was a randomized, 2×2 crossover study in which subjects drank (1) sake equivalent to 1.3 g/Kg body weight of pure alcohol (Control group) and (2) the same amount of sake and 15 mL/Kg body weight of water (Water group) intermittently, each at a constant pace over 1 hour. Before drinking, immediately after drinking, and at various times up to 15 hours after, we measured ethanol and acetaldehyde concentrations in the expired air, administered the Digit Symbol Substitution Test (DSST), and evaluated the subjective intoxication symptom score (VAS). Breath ethanol and acetaldehyde concentrations were determined by sensor gas chromatography. Differences in breath concentrations and pharmacodynamic indices between the two groups were evaluated using a linear mixed-effects model with fixed effects for the test beverages and the number of administrations, and random effects for the subjects.\nResults: No differences were observed between the two groups in the kinetics of exhaled ethanol and acetaldehyde. The DSST scores were similar between them. The VAS assessed subjective symptoms of facial flushing, headache, nausea, concentration, sleepiness, and mood elevation, and no differences were found between the two groups.\nConclusion: The intermittent addition of drinking water during ethanol consumption did not significantly alter ethanol disposition or pharmacodynamic parameters, suggesting it did not affect hangover symptoms.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content_en": "Hangovers can impair the ability to drive a car or work in industrial settings, in addition to causing unpleasant symptoms such as headaches and fatigue. As for reducing hangover symptoms, the effect of consuming water between drinks, often referred to as a “chaser,” has been empirically recognized; however, this effect has not been verified to date. The purpose of this study was to clarify whether intermittent drinking of water during alcohol consumption affects the ethanol and acetaldehyde kinetics in the body and whether it alleviates hangover symptoms with the psychomotor function test and subjective symptoms on the following day.",
+          "content": "二日酔いは、頭痛や疲労といった不快な症状を引き起こすだけでなく、自動車の運転や産業現場での作業能力を損なう可能性がある。二日酔いの症状を軽減することに関しては、飲酒の合間に水を飲むこと、いわゆる「チェイサー」の効果が経験的に認識されているが、この効果はこれまで検証されていない。本研究の目的は、飲酒中の間欠的な水分摂取が、体内におけるエタノールおよびアセトアルデヒドの動態に影響を与えるかどうか、また、精神運動機能検査および翌日の自覚症状によって二日酔いの症状を軽減するかどうかを明らかにすることであった。"
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content_en": "Thirteen healthy Japanese adult males with wild-type aldehyde dehydrogenase (ALDH)2 (ALDH2 *1/*1) were included in this study. The trial design was a randomized, 2×2 crossover study in which subjects drank (1) sake equivalent to 1.3 g/Kg body weight of pure alcohol (Control group) and (2) the same amount of sake and 15 mL/Kg body weight of water (Water group) intermittently, each at a constant pace over 1 hour. Before drinking, immediately after drinking, and at various times up to 15 hours after, we measured ethanol and acetaldehyde concentrations in the expired air, administered the Digit Symbol Substitution Test (DSST), and evaluated the subjective intoxication symptom score (VAS). Breath ethanol and acetaldehyde concentrations were determined by sensor gas chromatography. Differences in breath concentrations and pharmacodynamic indices between the two groups were evaluated using a linear mixed-effects model with fixed effects for the test beverages and the number of administrations, and random effects for the subjects.",
+          "content": "野生型アルデヒド脱水素酵素（ALDH）2（ALDH2 *1/*1）を持つ13名の健康な日本人成人男性を本研究に組み入れた。試験デザインは無作為化2×2クロスオーバー試験であり、被験者は（1）純アルコール換算で1.3 g/kg体重相当の日本酒（対照群）と、（2）同量の日本酒および15 mL/kg体重の水を間欠的に、それぞれ一定のペースで1時間かけて摂取した。飲酒前、飲酒直後、および飲酒後最大15時間までの様々な時点で、呼気中のエタノールおよびアセトアルデヒド濃度を測定し、デジタルシンボル置換テスト（DSST）を実施し、主観的泥酔症状スコア（VAS）を評価した。呼気エタノールおよびアセトアルデヒド濃度は、センサーガスクトマトグラフィーによって測定した。両群間の呼気中濃度および薬力学的指標の差は、試験飲料と投与回数を固定効果、被験者をランダム効果とする線形混合効果モデルを用いて評価した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "No differences were observed between the two groups in the kinetics of exhaled ethanol and acetaldehyde. The DSST scores were similar between them. The VAS assessed subjective symptoms of facial flushing, headache, nausea, concentration, sleepiness, and mood elevation, and no differences were found between the two groups.",
+          "content": "呼気中のエタノールおよびアセトアルデヒドの動態において、両群間に差は認められなかった。DSSTスコアは両群間で同等であった。VASは顔のほてり、頭痛、吐き気、集中力、眠気、気分高揚という自覚症状を評価したが、両群間に差は見出されなかった。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusion",
+          "content_en": "The intermittent addition of drinking water during ethanol consumption did not significantly alter ethanol disposition or pharmacodynamic parameters, suggesting it did not affect hangover symptoms.",
+          "content": "エタノール摂取中の間欠的な水分の追加は、エタノールの体内動態や薬力学的パラメータを有意に変化させることはなく、二日酔いの症状には影響しないことが示唆された。"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "野生型ALDH2を持つ健康な日本人成人男性（n=13）",
+        "I": "飲酒中の断続的な水分摂取（15 mL/Kg体重）",
+        "C": "水分摂取なし（純アルコール1.3 g/Kg体重の日本酒のみ）",
+        "O": "呼気中エタノール・アセトアルデヒド濃度、DSSTスコア、VAS症状スコア（有意差なし）",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-08-14 05:04:36"
+    },
     {
       "id": 57,
       "title": "Evolocumab to Reduce First Major Cardiovascular Events in Patients Without Known Significant Atherosclerosis and With Diabetes: Results From the VESALIUS-CV Trial",
