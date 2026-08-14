@@ -1,6 +1,105 @@
 {
-  "exported_at": "2026-08-14T05:04:39.495Z",
+  "exported_at": "2026-08-14T05:07:49.698Z",
   "papers": [
+    {
+      "id": 59,
+      "title": "Dementia Risk After Recombinant Herpes Zoster Vaccination in Older Adults With a Recent Skilled-Nursing Facility Stay: A Target Trial Emulation",
+      "title_ja": "技能実習施設入所後の高齢者における組み換え帯状疱疹ワクチン接種と認知症リスク：ターゲットトライアルエミュレーション",
+      "journal": "Annals of Internal Medicine",
+      "year": 2026,
+      "authors": "Hayes KN, Harris DA, McConeghy KW, et al.",
+      "tags": [
+        "コホート研究",
+        "認知症",
+        "神経",
+        "薬物療法",
+        "免疫抑制薬"
+      ],
+      "abstract_en": "Background: Observational studies report a protective association between herpes zoster (HZ) vaccination and dementia, but they have methodological limitations or examined a live attenuated vaccine no longer available in the United States.\nObjective: Among older adults recently admitted to a skilled-nursing facility for postacute or long-term care, to estimate the association between dementia and receipt of the recombinant HZ vaccine (RZV) within 12 months of entering the facility or after discharge.\nDesign: The researchers conducted a cohort study using target trial emulation and the clone–censor–weight approach. Participants were followed for up to 4 years until the outcome of dementia, Medicare disenrollment, or death. Inverse probability of clone-censoring weights were applied to pooled logistic regression models to estimate effects.\nSetting: Medicare claims linked to nursing home electronic health record (EHR) data.\nParticipants: Medicare fee-for-service beneficiaries aged 66 years or older who were admitted to a skilled-nursing facility between 1 January 2017 and 31 December 2022, had linked EHR data, had no diagnosed dementia, and were eligible for RZV.\nIntervention: Receipt of at least 1 RZV in the facility or, if discharged, by 12 months after admission versus no receipt of RZV.\nMeasurements: Validated dementia diagnosis and 57 baseline and time-varying covariates.\nResults: The study cohort included 509 926 participants (mean age, 79 years); 8843 (1.73%) received at least 1 RZV dose within 12 months after admission, and of these, 87.0% received RZV after discharge. Receipt of RZV was associated with risk for dementia being 5.8 percentage points lower (95% CI, 3.9 to 7.5 percentage points lower; risk ratio, 0.76 [CI, 0.69 to 0.84]; 4-year risk, 18.8% with ≥1 RZV vs. 24.6% with no RZV). Associations were attenuated in men and those with prior live HZ vaccination.\nLimitation: Negative control analyses suggest some residual confounding.\nConclusion: Receipt of RZV during admission to a skilled-nursing facility or within 12 months was associated with lower dementia risk.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content_en": "Observational studies report a protective association between herpes zoster (HZ) vaccination and dementia, but they have methodological limitations or examined a live attenuated vaccine no longer available in the United States.",
+          "content": "観察研究では帯状疱疹（HZ）ワクチン接種と認知症の間に保護的な関連が報告されているが、それらの研究には方法論的な限界があるか、あるいは現在米国では入手できない生減弱ワクチンが検討されている。"
+        },
+        {
+          "label": "目的",
+          "label_en": "Objective",
+          "content_en": "Among older adults recently admitted to a skilled-nursing facility for postacute or long-term care, to estimate the association between dementia and receipt of the recombinant HZ vaccine (RZV) within 12 months of entering the facility or after discharge.",
+          "content": "急性期後または長期ケアのためにスキルド・ナーシング・ファシリティー（熟練看護施設）に最近入所した高齢者を対象に、施設入所から12カ月以内または退所後の組換え帯状疱疹ワクチン（RZV）接種と認知症との関連を推定すること。"
+        },
+        {
+          "label": "デザイン",
+          "label_en": "Design",
+          "content_en": "The researchers conducted a cohort study using target trial emulation and the clone–censor–weight approach. Participants were followed for up to 4 years until the outcome of dementia, Medicare disenrollment, or death. Inverse probability of clone-censoring weights were applied to pooled logistic regression models to estimate effects.",
+          "content": "研究者らは、標的試験エミュレーションとクローン・センサー・ウェイト（clone-censor-weight）手法を用いたコホート研究を実施した。参加者は、認知症の発症、メディケアの資格喪失、または死亡という転帰に至るまで最大4年間追跡された。クローン・センサリングの逆確率重み付けをプールされたロジスティック回帰モデルに適用し、効果を推定した。"
+        },
+        {
+          "label": "セッティング",
+          "label_en": "Setting",
+          "content_en": "Medicare claims linked to nursing home electronic health record (EHR) data.",
+          "content": "ナーシングホームの電子健康記録（EHR）データと連結したメディケア請求データ。"
+        },
+        {
+          "label": "参加者",
+          "label_en": "Participants",
+          "content_en": "Medicare fee-for-service beneficiaries aged 66 years or older who were admitted to a skilled-nursing facility between 1 January 2017 and 31 December 2022, had linked EHR data, had no diagnosed dementia, and were eligible for RZV.",
+          "content": "2017年1月1日から2022年12月31日の間にスキルド・ナーシング・ファシリティーに入所し、EHRデータが連結され、認知症の診断がなく、RZVの接種対象となった66歳以上のメディケア出来高払い受給者。"
+        },
+        {
+          "label": "介入",
+          "label_en": "Intervention",
+          "content_en": "Receipt of at least 1 RZV in the facility or, if discharged, by 12 months after admission versus no receipt of RZV.",
+          "content": "施設内、または退所した場合は入所から12カ月以内に少なくとも1回のRZV接種を受けること対RZVの非接種。"
+        },
+        {
+          "label": "測定項目",
+          "label_en": "Measurements",
+          "content_en": "Validated dementia diagnosis and 57 baseline and time-varying covariates.",
+          "content": "検証済みの認知症診断、および57のベースライン共変量と時間変化する共変量。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "The study cohort included 509 926 participants (mean age, 79 years); 8843 (1.73%) received at least 1 RZV dose within 12 months after admission, and of these, 87.0% received RZV after discharge. Receipt of RZV was associated with risk for dementia being 5.8 percentage points lower (95% CI, 3.9 to 7.5 percentage points lower; risk ratio, 0.76 [CI, 0.69 to 0.84]; 4-year risk, 18.8% with ≥1 RZV vs. 24.6% with no RZV). Associations were attenuated in men and those with prior live HZ vaccination.",
+          "content": "研究コホートには50万9926人の参加者が含まれた（平均年齢79歳）。8843人（1.73%）が入所後12カ月以内に少なくとも1回のRZV接種を受け、そのうち87.0%が退所後にRZV接種を受けた。RZVの接種は、認知症リスクの5.8パーセントポイント低下と関連していた（95% CI、3.9〜7.5パーセントポイント低下。リスク比、0.76 [CI、0.69〜0.84]。4年間のリスクは、RZV 1回以上接種群で18.8%、非接種群で24.6%であった）。この関連は、男性および生帯状疱疹ワクチン接種歴のある者で減弱した。"
+        },
+        {
+          "label": "制限",
+          "label_en": "Limitation",
+          "content_en": "Negative control analyses suggest some residual confounding.",
+          "content": "ネガティブコントロール解析は、いくらかの残存交絡を示唆している。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusion",
+          "content_en": "Receipt of RZV during admission to a skilled-nursing facility or within 12 months was associated with lower dementia risk.",
+          "content": "スキルド・ナーシング・ファシリティーへの入所中、または入所から12カ月以内のRZV接種は、認知症リスクの低下と関連していた。"
+        },
+        {
+          "label": "主要資金源",
+          "label_en": "Primary Funding Source",
+          "content_en": "GlaxoSmithKline.",
+          "content": "グラクソ・スミスクライン社。"
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "2017年〜2022年に技能実習施設へ入所した、認知症未診断の66歳以上の高齢者（n=509,926）",
+        "I": "入所後12カ月以内の組み換え帯状疱疹ワクチン（RZV）接種",
+        "C": "RZV未接種",
+        "O": "4年間の認知症発症リスク：RZV群 18.8% vs 未接種群 24.6%（リスク比 0.76; 95% CI, 0.69-0.84; p<0.05）",
+        "NNT": 17.2,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42296498",
+      "updated_at": "2026-08-14 05:07:47"
+    },
     {
       "id": 58,
       "title": "Water intake during drinking does not alleviate hangover symptoms",
@@ -53,9 +152,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font></div><div><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">　多量の飲酒のあとに起こるいわゆる「二日酔い」を一度は経験したことがある人は多いはず。二日酔いでは、頭痛や倦怠感などの身体症状だけでなく、自動車の運転や就業中の判断力に影響を及ぼすことはよく知られている。症状の軽減策としては、飲酒中の水（いわゆる「チェイサー」）の摂取が知られているが、その効果はどのくらいあるのだろう。このテーマに関して、大分大学の今井 浩光氏（大分大学医学部医学生物学講座および医療倫理学講座 教授）らの研究グループは、チェイサーが体内のエタノールおよびアセトアルデヒドの動態に影響を与えるかどうか、また、翌日の精神運動機能検査や自覚症状において二日酔いの症状を軽減するかどうかを検討した。その結果、チェイサーは、エタノールの体内動態や薬力学的指標に有意な変化を生じず、二日酔いの症状にも影響を及ぼさないことが示唆された。この結果はFrontiers in Pharmacology誌2026年6月15日号に掲載された。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">飲酒中のチェイサーは二日酔いを軽減するか</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究グループは、野生型アルデヒド脱水素酵素（ALDH）2を有する日本人の健康な成人男性13人を対象とした。試験デザインは無作為化2✕2クロスオーバー法とし、被験者は（1）体重1kg当たり純アルコール量1.3gに相当する日本酒（対照群）、および（2）同量の日本酒と体重1kg当たり15mLの水を間欠的に摂取（水分摂取群）する2つの条件を、それぞれ1時間かけて一定のペースで実施した。飲酒前、直後、および飲酒後最大15時間までの各時点で、呼気中のエタノールおよびアセトアルデヒド濃度を測定し、数字記号置換検査（DSST）を実施するとともに、主観的な酔いの症状スコア（VAS）を評価した。呼気中のエタノールおよびアセトアルデヒド濃度は、センサーガスクロマトグラフィーにより測定、両群間における呼気中濃度および薬力学的指標の差は、試験飲料および投与回数を固定効果、被験者をランダム効果とする線形混合効果モデルを用いて評価した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主な結果は以下のとおり。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・呼気中エタノールおよびアセトアルデヒドの動態において、両群間に差は認められなかった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・DSSTのスコアも両群間で同様だった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・VASを用いて顔面紅潮、頭痛、悪心、集中力、眠気、気分の高揚といった自覚症状を評価したが、いずれの項目においても両群間に差は認められなかった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　この結果から研究グループは、「エタノール摂取中にチェイサーを間欠的に摂取しても、エタノールの体内動態や薬力学的指標に有意な変化は生じず、二日酔いの症状にも影響を及ぼさないことが示唆された」と結論付けている。</span></font></div>",
       "pmid": null,
-      "updated_at": "2026-08-14 05:04:36"
+      "updated_at": "2026-08-14 05:05:11"
     },
     {
       "id": 57,
