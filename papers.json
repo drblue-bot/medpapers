@@ -1,6 +1,81 @@
 {
-  "exported_at": "2026-08-17T04:14:23.832Z",
+  "exported_at": "2026-08-22T01:54:55.059Z",
   "papers": [
+    {
+      "id": 61,
+      "title": "Tirzepatide and the risk of atherosclerotic cardiovascular events: population based cohort study",
+      "title_ja": "2型糖尿病および既存の動脈硬化性心血管疾患を有する患者において、標準治療にチルゼパチドを追加することは、シタグリプチンを追加する場合と比較して主要な心血管有害事象（MACE）のリスクを低減させる",
+      "journal": "The BMJ",
+      "year": 2026,
+      "authors": "Nils Krüger, Sebastian Schneeweiss, Shirley V Wang",
+      "tags": [
+        "コホート研究",
+        "糖尿病",
+        "冠動脈疾患",
+        "心臓",
+        "GLP-1受容体作動薬"
+      ],
+      "abstract_en": "OBJECTIVE: To estimate the magnitude of reduction in major adverse cardiovascular events (MACE) that would be observed in clinical practice from adding tirzepatide to standard of care treatment.\nDESIGN: Population based cohort study, using a design, data, and analytical approach previously benchmarked against randomised trials.\nSETTING: Two national US claims databases, May 2022 to May 2025.\nPARTICIPANTS: 52971 participants aged ≥40 years with type 2 diabetes and established atherosclerotic cardiovascular disease who initiated tirzepatide (n=35353) or sitagliptin (n=17618), a cardiovascular outcome neutral comparator serving as a placebo proxy. Baseline characteristics were well balanced between treatment groups after propensity score overlap weighting.\nMAIN OUTCOME MEASURES: The main outcome, MACE, was a composite of myocardial infarction, stroke, and all cause mortality and its individual components. Follow-up started the day after treatment initiation and continued until occurrence of the outcome, disenrollment from the health plan, treatment discontinuation or switching, or one year. Safety outcomes included infections requiring hospital admission and infection related mortality. Two negative control outcomes, lumbar radiculopathy and abdominal hernia, were analysed to assess residual confounding.\nRESULTS: At one year, the weighted one year risk of MACE was 2.9% (95% confidence interval (CI) 2.5% to 3.4%) in the tirzepatide group and 4.4% (3.8% to 4.9%) in the sitagliptin group (risk difference -1.4%, 95% CI -2.1% to -0.7%; number needed to treat (NNT)=70), corresponding to a hazard ratio of 0.68 (95% CI 0.58 to 0.80). For individual MACE components, tirzepatide was associated with a lower hazard for myocardial infarction (hazard ratio 0.67, 0.52 to 0.87; NNT=130), whereas ischaemic stroke showed no meaningful difference (0.91, 0.64 to 1.28; NNT 2500). Infections requiring hospital admission were lower with tirzepatide (0.64, 0.55 to 0.75; NNT=48), as was infection related mortality (0.40, 0.26 to 0.61; NNT=200) and all cause mortality (0.55, 0.42 to 0.72; NNT=122). Negative control outcomes showed no association.\nCONCLUSIONS: In this cohort study using an approach benchmarked against randomised trials, initiating tirzepatide reduced the risk of MACE compared with a placebo proxy among people with type 2 diabetes and established atherosclerotic cardiovascular disease. Reductions in infection related events suggest broader non-atherosclerotic biological mechanisms may contribute to the observed benefit. This study shows how trial-anchored evidence from clinical practice can estimate the expected cardiovascular benefit of initiating tirzepatide beyond standard background treatment and inform shared decision making.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "目的",
+          "label_en": "OBJECTIVE",
+          "content_en": "To estimate the magnitude of reduction in major adverse cardiovascular events (MACE) that would be observed in clinical practice from adding tirzepatide to standard of care treatment.",
+          "content": "標準治療にチルゼパチドを追加した際に臨床現場で観察されるであろう、主要有害心血管イベント（MACE）の減少幅を推定すること。"
+        },
+        {
+          "label": "デザイン",
+          "label_en": "DESIGN",
+          "content_en": "Population based cohort study, using a design, data, and analytical approach previously benchmarked against randomised trials.",
+          "content": "無作為化試験に対して以前にベンチマークされたデザイン、データ、および分析的アプローチを用いた、集団ベースのコホート研究。"
+        },
+        {
+          "label": "セッティング",
+          "label_en": "SETTING",
+          "content_en": "Two national US claims databases, May 2022 to May 2025.",
+          "content": "2つの米国の全国的な診療報酬請求データベース、2022年5月から2025年5月まで。"
+        },
+        {
+          "label": "参加者",
+          "label_en": "PARTICIPANTS",
+          "content_en": "52971 participants aged ≥40 years with type 2 diabetes and established atherosclerotic cardiovascular disease who initiated tirzepatide (n=35353) or sitagliptin (n=17618), a cardiovascular outcome neutral comparator serving as a placebo proxy. Baseline characteristics were well balanced between treatment groups after propensity score overlap weighting.",
+          "content": "チルゼパチド（n=35353）またはプラセボの代替として機能する心血管アウトカム中立の比較対照薬であるシタグリプチン（n=17618）を開始した、2型糖尿病および既存のアテローム硬化性心血管疾患を有する40歳以上の参加者52971名。傾向スコアオーバーラップ重み付け後、ベースライン特性は治療群間で良好にバランスが取れていた。"
+        },
+        {
+          "label": "主要アウトカム評価項目",
+          "label_en": "MAIN OUTCOME MEASURES",
+          "content_en": "The main outcome, MACE, was a composite of myocardial infarction, stroke, and all cause mortality and its individual components. Follow-up started the day after treatment initiation and continued until occurrence of the outcome, disenrollment from the health plan, treatment discontinuation or switching, or one year. Safety outcomes included infections requiring hospital admission and infection related mortality. Two negative control outcomes, lumbar radiculopathy and abdominal hernia, were analysed to assess residual confounding.",
+          "content": "主要アウトカムであるMACEは、心筋梗塞、脳卒中、および全死亡の複合、ならびにその個々の構成要素とした。追跡調査は治療開始の翌日に開始し、アウトカムの発生、医療プランからの脱退、治療の中止または切り替え、あるいは1年が経過するまで継続した。安全性アウトカムには、入院を要する感染症および感染症関連死亡が含まれた。残余交絡を評価するために、2つのネガティブコントロールアウトカムである腰部神経根症および腹壁ヘルニアが分析された。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "At one year, the weighted one year risk of MACE was 2.9% (95% confidence interval (CI) 2.5% to 3.4%) in the tirzepatide group and 4.4% (3.8% to 4.9%) in the sitagliptin group (risk difference -1.4%, 95% CI -2.1% to -0.7%; number needed to treat (NNT)=70), corresponding to a hazard ratio of 0.68 (95% CI 0.58 to 0.80). For individual MACE components, tirzepatide was associated with a lower hazard for myocardial infarction (hazard ratio 0.67, 0.52 to 0.87; NNT=130), whereas ischaemic stroke showed no meaningful difference (0.91, 0.64 to 1.28; NNT 2500). Infections requiring hospital admission were lower with tirzepatide (0.64, 0.55 to 0.75; NNT=48), as was infection related mortality (0.40, 0.26 to 0.61; NNT=200) and all cause mortality (0.55, 0.42 to 0.72; NNT=122). Negative control outcomes showed no association.",
+          "content": "1年時点での加重1年MACEリスクは、チルゼパチド群で2.9%（95%信頼区間（CI）2.5%から3.4%）、シタグリプチン群で4.4%（3.8%から4.9%）であった（リスク差 -1.4%、95% CI -2.1%から -0.7%、治療必要数（NNT）=70）。これはハザード比0.68（95% CI 0.58から0.80）に相当した。個々のMACE構成要素について、チルゼパチドは心筋梗塞のリスク低減と関連していたが（ハザード比0.67、0.52から0.87、NNT=130）、虚血性脳卒中では有意な差は認められなかった（0.91、0.64から1.28、NNT 2500）。入院を要する感染症はチルゼパチド群で低く（0.64、0.55から0.75、NNT=48）、感染症関連死亡（0.40、0.26から0.61、NNT=200）および全死亡（0.55、0.42から0.72、NNT=122）も同様であった。ネガティブコントロールアウトカムには関連が認められなかった。"
+        },
+        {
+          "label": "結論",
+          "label_en": "CONCLUSIONS",
+          "content_en": "In this cohort study using an approach benchmarked against randomised trials, initiating tirzepatide reduced the risk of MACE compared with a placebo proxy among people with type 2 diabetes and established atherosclerotic cardiovascular disease. Reductions in infection related events suggest broader non-atherosclerotic biological mechanisms may contribute to the observed benefit. This study shows how trial-anchored evidence from clinical practice can estimate the expected cardiovascular benefit of initiating tirzepatide beyond standard background treatment and inform shared decision making.",
+          "content": "無作為化試験に対してベンチマークされたアプローチを用いた本コホート研究において、2型糖尿病および既存のアテローム硬化性心血管疾患を有する人々において、チルゼパチドの開始はプラセボ代替薬と比較してMACEのリスクを減少させた。感染症関連イベントの減少は、より広範な非アテローム硬化性生物学的メカニズムが観察されたベネフィットに寄与している可能性を示唆している。本研究は、臨床現場からの試験に基づいたエビデンスが、標準的な背景治療を超えてチルゼパチドを開始することの期待される心血管ベネフィットをどのように推定し、共有意思決定に役立てることができるかを示している。"
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "2型糖尿病および既存の動脈硬化性心血管疾患を有する40歳以上の患者",
+        "I": "チルゼパチドの開始",
+        "C": "シタグリプチン（プラセボの代替としての心血管中立な対照群）の開始",
+        "O": "1年時点での主要な心血管有害事象（MACE）リスク：チルゼパチド群2.9% vs シタグリプチン群4.4%、リスク差 -1.4%（95% CI -2.1%〜-0.7%）、ハザード比 0.68（95% CI 0.58〜0.80）、p値は示されていないが信頼区間から有意と判断。",
+        "NNT": 70,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42556854",
+      "updated_at": "2026-08-22 01:54:52"
+    },
     {
       "id": 60,
       "title": "Immediate discontinuation versus gradual tapering of proton pump inhibitors in long-term users: a randomized controlled trial",
@@ -53,9 +128,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font></div><div><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　長期投与中のプロトンポンプ阻害薬（PPI）は、症状改善後も漫然と継続されることが少なくない。一方、中止後の症状再燃への懸念から、減量しながら中止すべきか、あるいは即時中止でも問題ないかについては十分なエビデンスがなかった。今回、多施設ランダム化比較試験により、臨床的に安定した胃食道逆流症（GERD）患者において、PPI（P-CABを含む）の即時中止と漸減中止の有効性を比較した結果、両群の中止成功率に有意差は認められなかった。順天堂大学消化器内科の北條 麻理子氏らによる本研究はJournal of Gastroenterology誌2026年8月号に掲載された。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　本試験は、多施設共同ランダム化比較試験だった。対象は、長期間PPIまたはP-CABによる治療を受け、症状が安定している外来のGERD患者63例だった。患者を、薬剤を直ちに中止する「即時中止群」と、2週間半量投与後に中止する「漸減中止群」に1：1で無作為に割り付けた。中止後は症状出現時にレスキューとしてPPIの使用を認めた。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主要評価項目は24週時点でのPPI中止成功率、副次評価項目は48週時点でのPPI中止成功率とした。中止成功は、28日間の評価期間におけるレスキューPPI使用日数8日以下と定義した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主な結果は以下のとおり。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・24週時点での中止成功率は、即時中止群74.2％、漸減中止群75.0％であり、リスク差は－0.8％（95％信頼区間：－23.1～21.5）と、両群に差は認められなかった。48週時点でも同様の結果が得られ、Per-protocol解析でも結果は一貫していた。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・安全性については、事前に規定された有害事象は認められなかった。探索的解析では、高齢であること、ベースラインの逆流症状（regurgitation）スコアが低いことが中止成功と関連していた。また、レスキューPPIの使用は中止直後に集中して認められたものの、その後の長期的な中止成功を妨げる要因とはならなかった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　PPIの長期使用は、適応が消失した後も継続される例が少なくなく、不要な長期投与は医療費や潜在的な有害事象の観点からも見直しが求められている。本試験は、症状が安定したGERD患者では、段階的な減量を行わなくても、即時中止で同等の中止成功率が得られることを示した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　著者らは、「臨床的に安定した患者において、PPIの即時中止と漸減中止は、同程度の成功率だった。いずれの方法においても、一時的な症状や必要時のレスキュー療法に関するカウンセリングが中止成功を促進する可能性がある」と結論づけている。</span></font></div>",
       "pmid": "42043530",
-      "updated_at": "2026-08-17 04:14:22"
+      "updated_at": "2026-08-17 04:15:08"
     },
     {
       "id": 59,
