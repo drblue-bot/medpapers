@@ -1,6 +1,80 @@
 {
-  "exported_at": "2026-08-24T01:41:40.359Z",
+  "exported_at": "2026-08-24T01:50:21.195Z",
   "papers": [
+    {
+      "id": 63,
+      "title": "Autonomous Oxygen Titration for Maintaining Normoxemia in Acutely Ill Adults: The SAVE-O2 AI Randomized Clinical Trial",
+      "title_ja": "急性期疾患成人における酸素飽和度維持のための自動酸素投与システム：SAVE-O2 AI無作為化比較試験",
+      "journal": "JAMA Internal Medicine",
+      "year": 2026,
+      "authors": "Douin DJ, Rice JD, Xiao M, Beaty LE, Guo CJ, Withers C, Sullivan A, Anderson EL, Cheng AC, Banasiewicz MK, Semler MW, Lloyd BD, Maiga AW, Gibbs KW, Stettler GR, Khan A, Sally MB, Wright FL, Wiktor AJ, Aggarwal NR, Bebarta VS, Ginde AA",
+      "tags": [
+        "RCT",
+        "呼吸器疾患",
+        "肺",
+        "デバイス治療"
+      ],
+      "abstract_en": "IMPORTANCE For acutely ill adults who are hospitalized with hypoxemia, supplemental oxygen is titrated to maintain normoxemia. In current practice, clinicians intermittently titrate oxygen, potentially exposing patients to hypoxemia and hyperoxemia between assessments. Autonomous oxygen titration may address these challenges by independently titrating supplemental oxygen flow to maintain peripheral oxygen saturation (SpO2) within a predefined range.\nOBJECTIVE To determine whether autonomous oxygen titration increases the proportion of time spent in a targeted normoxemia range compared with usual care in acutely ill adults.\nDESIGN, SETTING, AND PARTICIPANTS This multicenter, unblinded, parallel-group, randomized clinical trial was conducted at 4 US hospitals from May 6, 2024, to November 17, 2025, among adults hospitalized for acute respiratory illness, trauma, burn, or acute care surgery who were receiving supplemental oxygen.\nINTERVENTION Patients were randomly assigned to receive oxygen titration via either autonomous oxygen titration or usual care (manual oxygen titration by clinicians) during the first 72 hours after randomization.\nMAIN OUTCOMES AND MEASURES The primary outcome was the proportion of time spent within the targeted normoxemia range (SpO2 90%-96%). The key secondary outcome was the proportion of time spent in hypoxemia (SpO2 <88%).\nRESULTS Among 300 patients randomized and included in the trial population (median [IQR] age, 66 (55-75) years; 162 [54%] female), 152 were assigned to autonomous oxygen titration and 148 to usual care. Participants represented a range of skin pigmentation categories defined by the Monk Skin Tone Scale, including 67 (22%) categorized as light, 168 (56%) as medium, and 65 (22%) as dark. The mean (SE) proportion of time spent in normoxemia was greater in the autonomous oxygen titration group than in the usual care group (85% [1%] vs 63% [2%]; adjusted risk difference [RD], 21 percentage points [pp]; 95% CI, 18-25 pp; P < .001). The mean (SE) proportion of time spent in hypoxemia was lower in the autonomous oxygen titration group than in the usual care group (2.0% [0.2%] vs 3.6% [0.4%]; adjusted RD, -1.3 pp; 95% CI, -2.0 to -0.5 pp; P = .002). The mean (SE) proportion of time spent in hyperoxemia (SpO2 >96%) was 9.2% (1.0%) in the autonomous oxygen titration group and 29.1% (1.7%) in the usual care group. The mean (SE) proportion of time spent in borderline hypoxemia (SpO2 88%-89%) was 3.4% (0.3%) in the autonomous oxygen titration group and 4.0% (0.4%) in the usual care group. Results were consistent across prespecified subgroups.\nCONCLUSIONS AND RELEVANCE In this randomized clinical trial among adults hospitalized with an acute illness or injury and receiving supplemental oxygen, autonomous oxygen titration substantially increased the proportion of time spent in normoxemia and decreased time spent in hypoxemia compared with usual care.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "重要性",
+          "label_en": "IMPORTANCE",
+          "content_en": "For acutely ill adults who are hospitalized with hypoxemia, supplemental oxygen is titrated to maintain normoxemia. In current practice, clinicians intermittently titrate oxygen, potentially exposing patients to hypoxemia and hyperoxemia between assessments. Autonomous oxygen titration may address these challenges by independently titrating supplemental oxygen flow to maintain peripheral oxygen saturation (SpO2) within a predefined range.",
+          "content": "低酸素血症で入院している急性期成人患者に対し、補給酸素は正常酸素血症を維持するために滴定される。現在の臨床現場では、医師が間欠的に酸素滴定を行っているため、評価の合間に患者が低酸素血症や高酸素血症にさらされる可能性がある。自律的酸素滴定は、末梢血酸素飽和度（SpO2）を事前に定義された範囲内に維持するために、補給酸素流量を独立して滴定することで、これらの課題に対処できる可能性がある。"
+        },
+        {
+          "label": "目的",
+          "label_en": "OBJECTIVE",
+          "content_en": "To determine whether autonomous oxygen titration increases the proportion of time spent in a targeted normoxemia range compared with usual care in acutely ill adults.",
+          "content": "急性期成人患者において、自律的酸素滴定が通常ケアと比較して、標的とする正常酸素血症範囲内で過ごす時間の割合を増加させるかどうかを判定すること。"
+        },
+        {
+          "label": "デザイン、セッティング、参加者",
+          "label_en": "DESIGN, SETTING, AND PARTICIPANTS",
+          "content_en": "This multicenter, unblinded, parallel-group, randomized clinical trial was conducted at 4 US hospitals from May 6, 2024, to November 17, 2025, among adults hospitalized for acute respiratory illness, trauma, burn, or acute care surgery who were receiving supplemental oxygen.",
+          "content": "本多施設共同、非盲検、並行群間、ランダム化臨床試験は、2024年5月6日から2025年11月17日まで米国の4つの病院で、補給酸素の投与を受けている急性呼吸器疾患、外傷、熱傷、または急性期手術で入院した成人を対象に実施された。"
+        },
+        {
+          "label": "介入",
+          "label_en": "INTERVENTION",
+          "content_en": "Patients were randomly assigned to receive oxygen titration via either autonomous oxygen titration or usual care (manual oxygen titration by clinicians) during the first 72 hours after randomization.",
+          "content": "患者は、ランダム化後最初の72時間において、自律的酸素滴定または通常ケア（医師による手動酸素滴定）のいずれかによる酸素滴定を受けるようランダムに割り付けられた。"
+        },
+        {
+          "label": "主要アウトカムと評価指標",
+          "label_en": "MAIN OUTCOMES AND MEASURES",
+          "content_en": "The primary outcome was the proportion of time spent within the targeted normoxemia range (SpO2 90%-96%). The key secondary outcome was the proportion of time spent in hypoxemia (SpO2 <88%).",
+          "content": "主要アウトカムは、標的とする正常酸素血症範囲（SpO2 90%-96%）内で過ごした時間の割合であった。主要な副次的アウトカムは、低酸素血症（SpO2 <88%）の状態で過ごした時間の割合であった。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "Among 300 patients randomized and included in the trial population (median [IQR] age, 66 (55-75) years; 162 [54%] female), 152 were assigned to autonomous oxygen titration and 148 to usual care. Participants represented a range of skin pigmentation categories defined by the Monk Skin Tone Scale, including 67 (22%) categorized as light, 168 (56%) as medium, and 65 (22%) as dark. The mean (SE) proportion of time spent in normoxemia was greater in the autonomous oxygen titration group than in the usual care group (85% [1%] vs 63% [2%]; adjusted risk difference [RD], 21 percentage points [pp]; 95% CI, 18-25 pp; P < .001). The mean (SE) proportion of time spent in hypoxemia was lower in the autonomous oxygen titration group than in the usual care group (2.0% [0.2%] vs 3.6% [0.4%]; adjusted RD, −1.3 pp; 95% CI, −2.0 to –0.5 pp; P = .002). The mean (SE) proportion of time spent in hyperoxemia (SpO2 >96%) was 9.2% (1.0%) in the autonomous oxygen titration group and 29.1% (1.7%) in the usual care group. The mean (SE) proportion of time spent in borderline hypoxemia (SpO2 88%-89%) was 3.4% (0.3%) in the autonomous oxygen titration group and 4.0% (0.4%) in the usual care group. Results were consistent across prespecified subgroups.",
+          "content": "ランダム化され試験集団に含まれた300名の患者（年齢中央値[IQR] 66(55-75)歳、162名[54%]が女性）のうち、152名が自律的酸素滴定に、148名が通常ケアに割り付けられた。参加者はMonk Skin Tone Scaleによって定義された幅広い皮膚の色素沈着カテゴリーを代表しており、67名（22%）がライト、168名（56%）がミディアム、65名（22%）がダークに分類された。正常酸素血症で過ごした時間の平均（SE）割合は、通常ケア群よりも自律的酸素滴定群で大きかった（85% [1%] 対 63% [2%]；調整リスク差 [RD]、21パーセントポイント [pp]；95% CI, 18-25 pp；P < .001）。低酸素血症で過ごした時間の平均（SE）割合は、自律的酸素滴定群の方が通常ケア群よりも低かった（2.0% [0.2%] 対 3.6% [0.4%]；調整RD, -1.3 pp；95% CI, -2.0 ～ -0.5 pp；P = .002）。高酸素血症（SpO2 >96%）で過ごした時間の平均（SE）割合は、自律的酸素滴定群で9.2% (1.0%)、通常ケア群で29.1% (1.7%)であった。境界型低酸素血症（SpO2 88%-89%）で過ごした時間の平均（SE）割合は、自律的酸素滴定群で3.4% (0.3%)、通常ケア群で4.0% (0.4%)であった。結果はあらかじめ指定されたすべてのサブグループにおいて一貫していた。"
+        },
+        {
+          "label": "結論と関連性",
+          "label_en": "CONCLUSIONS AND RELEVANCE",
+          "content_en": "In this randomized clinical trial among adults hospitalized with an acute illness or injury and receiving supplemental oxygen, autonomous oxygen titration substantially increased the proportion of time spent in normoxemia and decreased time spent in hypoxemia compared with usual care.",
+          "content": "急性疾患または外傷で入院し補給酸素を受けている成人を対象とした本ランダム化臨床試験において、自律的酸素滴定は、通常ケアと比較して、正常酸素血症で過ごす時間の割合を大幅に増加させ、低酸素血症で過ごす時間を減少させた。"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "急性期疾患・外傷のために入院し、補足酸素投与を受けている18歳以上の成人（300人）",
+        "I": "自動酸素投与（O2matic PRO100）",
+        "C": "通常ケア（臨床医による用手的酸素投与調整）",
+        "O": "目標とする正常酸素範囲（SpO2 90-96%）内で過ごす時間の割合。自動酸素投与群 85% vs 通常ケア群 63%（調整後RD 21 pp; 95% CI, 18-25 pp; P < .001）",
+        "NNT": 4.8,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42546017",
+      "updated_at": "2026-08-24 01:50:19"
+    },
     {
       "id": 62,
       "title": "Types of Exercise and Risk of Developing Dementia in Older Japanese Community-Dwelling Adults: A Prospective Study",
@@ -53,9 +127,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<div><font size=\"2\">質問紙法で「定期的に行っている運動の種類」を聞いて分類。</font></div><div><font size=\"2\">そのため、筋トレの強度や頻度に関しては未評価。限界としても記載されているよう。</font></div><font size=\"2\"><div><font size=\"2\"><br></font></div></font><hr id=\"null\"><font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font><div><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　運動は認知症予防に効果があると考えられているが、運動の種類によって認知症リスクとの関連が異なるかどうかは不明である。今回、日本体育大学/筑波大学の永田 康喜氏らが実施した、地域在住高齢者を対象とした前向き観察研究の結果、筋力トレーニング（筋トレ）やゲートボールが、運動していない群と比較して認知症発症リスクが有意に低いことが示された。Geriatrics &amp; Gerontology International誌2026年8月号に掲載。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　本研究では、日本の地域在住高齢者5,074人を対象に、2013年6月（プレベースライン）および2017年8月（ベースライン）に郵送調査を実施し、2021年7月まで最長4年間追跡した。認知症の判定は厚生労働省の全国標準化尺度を使用した。17種類の運動への参加状況を調べ、参加者が150人以上存在した5種類の運動（体操、ウォーキング、ゲートボール、ゴルフ、筋トレ）について、非運動群と比較した認知症発症のハザード比（HR）をRobust分散推定量を用いた多変量調整Cox比例ハザードモデルで算出・解析した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主な結果は以下のとおり。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・追跡期間（中央値：4.0年）の間に、5,074人中430人（8.5%）が認知症を発症した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・筋トレ（調整後HR：0.26、95%信頼区間[CI]：0.08～0.81）、ゲートボール（調整後HR：0.68、95%CI：0.46～0.99）では、非運動群と比べ有意な認知症発症リスクの低下が認められた。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・体操、ウォーキング、ゴルフでは、有意なリスク低下は認められなかった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　本結果から、著者らは「ゲートボールや筋トレへの取り組みは、高齢者における認知症予防に有用である可能性が示唆される」と結論している。</span></font></div></div>",
       "pmid": "42571904",
-      "updated_at": "2026-08-24 01:41:38"
+      "updated_at": "2026-08-24 01:49:13"
     },
     {
       "id": 61,
