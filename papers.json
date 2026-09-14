@@ -1,6 +1,82 @@
 {
-  "exported_at": "2026-09-14T04:27:42.637Z",
+  "exported_at": "2026-09-14T04:31:49.154Z",
   "papers": [
+    {
+      "id": 67,
+      "title": "Anticoagulation Monotherapy vs Antiplatelet Monotherapy After Transcatheter Aortic Valve Implant: The ACASA-TAVI Randomized Clinical Trial",
+      "title_ja": "経カテーテル大動脈弁留置術（TAVI）後の抗凝固薬単剤療法は抗血小板薬単剤療法と比較して弁血栓を減少させる",
+      "journal": "JAMA",
+      "year": 2026,
+      "authors": "Dodgson CS, Herstad J, Kløve SF, et al.",
+      "tags": [
+        "RCT",
+        "大動脈弁狭窄症",
+        "心臓",
+        "薬物療法",
+        "抗凝固薬",
+        "抗血小板薬"
+      ],
+      "abstract_en": "IMPORTANCE Transcatheter aortic valve implant (TAVI) is increasingly being performed in younger and healthier patients with severe aortic valve stenosis. Antithrombotic therapy after TAVI is a key element of optimizing valve durability and clinical outcomes.\nOBJECTIVE To evaluate the safety and efficacy of a factor Xa inhibitor non–vitamin K antagonist oral anticoagulant (NOAC) monotherapy strategy vs an acetylsalicylic acid (ASA) monotherapy strategy after TAVI.\nDESIGN, SETTING, AND PARTICIPANTS Between December 2021 and June 2025, 360 participants between the ages of 65 and 80 years undergoing TAVI for severe aortic valve stenosis were enrolled in this prospective, randomized, open-label, blinded end point trial conducted at 3 Norwegian centers managing the majority of TAVI procedures nationally. The last patient completed follow-up on May 19, 2026.\nINTERVENTION A total of 360 participants were randomly assigned (1:1) to receive 12 months of monotherapy with either NOAC (intervention) or ASA (control).\nMAIN OUTCOMES AND MEASURES A predefined co–primary end point strategy was chosen to address both efficacy and safety. The primary efficacy end point was TAVI valve leaflet thrombosis defined as the presence of hypoattenuated leaflet thickening (HALT) on blinded core laboratory 4-dimensional cardiac computed tomographic (CT) scan at 12 months. The primary safety end point was a composite of adjudicated Valve Academic Research Consortium 3 (VARC-3) bleeding events, thromboembolic events, and all-cause death at 12 months.\nRESULTS Of the 360 participants randomized (mean age, 74.5 years [SD, 3.7]; 134 females [37%]), 336 completed the trial (168 in each group). The primary efficacy end point occurred in 27 participants (16.2%) allocated to the NOAC group and in 48 participants (28.6%) allocated to the ASA group (risk ratio, 0.55; 95% CI, 0.37 to 0.82, P = .004). The primary safety end point occurred in 13 participants (7.5%) in the NOAC group and in 19 participants (10.6%) in the ASA group (risk difference, −3.3%; 95% CI, −9.5% to 2.8%; P for noninferiority <.001).\nCONCLUSIONS AND RELEVANCE A strategy of NOAC monotherapy after TAVI reduced the incidence of HALT and was noninferior for bleeding, thromboembolic events, or death compared with acetylsalicylic acid monotherapy. These findings suggest that anticoagulation therapy can be beneficial after TAVI in selected patients.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "重要性",
+          "label_en": "IMPORTANCE",
+          "content_en": "Transcatheter aortic valve implant (TAVI) is increasingly being performed in younger and healthier patients with severe aortic valve stenosis. Antithrombotic therapy after TAVI is a key element of optimizing valve durability and clinical outcomes.",
+          "content": "経カテーテル大動脈弁留置術（TAVI）は、重症大動脈弁狭窄症を有する若年でより健康な患者に対して実施されることが増えている。TAVI後の抗血栓療法は、弁の耐久性と臨床成績を最適化するための重要な要素である。"
+        },
+        {
+          "label": "目的",
+          "label_en": "OBJECTIVE",
+          "content_en": "To evaluate the safety and efficacy of a factor Xa inhibitor non–vitamin K antagonist oral anticoagulant (NOAC) monotherapy strategy vs an acetylsalicylic acid (ASA) monotherapy strategy after TAVI.",
+          "content": "TAVI後の第Xa因子阻害薬である非ビタミンK拮抗薬経口抗凝固薬（NOAC）単独療法戦略と、アセチルサリチル酸（ASA）単独療法戦略の安全性および有効性を評価すること。"
+        },
+        {
+          "label": "試験デザイン、設定、および参加者",
+          "label_en": "DESIGN, SETTING, AND PARTICIPANTS",
+          "content_en": "Between December 2021 and June 2025, 360 participants between the ages of 65 and 80 years undergoing TAVI for severe aortic valve stenosis were enrolled in this prospective, randomized, open-label, blinded end point trial conducted at 3 Norwegian centers managing the majority of TAVI procedures nationally. The last patient completed follow-up on May 19, 2026.",
+          "content": "2021年12月から2025年6月の間に、重症大動脈弁狭窄症に対してTAVIを受ける65歳から80歳までの参加者360名が、国内のTAVI手技の大半を管理するノルウェーの3施設で実施された本プロスペクティブ、ランダム化、オープンラベル、盲検評価エンドポイント試験に登録された。最後の患者の追跡調査は2026年5月19日に完了した。"
+        },
+        {
+          "label": "介入",
+          "label_en": "INTERVENTION",
+          "content_en": "A total of 360 participants were randomly assigned (1:1) to receive 12 months of monotherapy with either NOAC (intervention) or ASA (control).",
+          "content": "合計360名の参加者が、NOAC（介入）またはASA（対照）のいずれかによる12カ月間の単独療法を受けるようにランダムに割り付けられた（1:1）。"
+        },
+        {
+          "label": "主要評価項目および測定尺度",
+          "label_en": "MAIN OUTCOMES AND MEASURES",
+          "content_en": "A predefined co–primary end point strategy was chosen to address both efficacy and safety. The primary efficacy end point was TAVI valve leaflet thrombosis defined as the presence of hypoattenuated leaflet thickening (HALT) on blinded core laboratory 4-dimensional cardiac computed tomographic (CT) scan at 12 months. The primary safety end point was a composite of adjudicated Valve Academic Research Consortium 3 (VARC-3) bleeding events, thromboembolic events, and all-cause death at 12 months.",
+          "content": "有効性と安全性の両方に対処するため、あらかじめ定義された共同主要評価項目戦略が選択された。主要有効性評価項目は、12カ月時点での盲検化されたコアラボによる4次元心臓コンピュータ断層撮影（CT）スキャンにおいて、低吸収性弁尖肥厚（HALT）の存在と定義されたTAVI弁弁尖血栓症であった。主要安全性評価項目は、12カ月時点でのValve Academic Research Consortium 3（VARC-3）出血イベント、血栓塞栓性イベント、および全死因死亡の複合エンドポイントであった。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "Of the 360 participants randomized (mean age, 74.5 years [SD, 3.7]; 134 females [37%]), 336 completed the trial (168 in each group). The primary efficacy end point occurred in 27 participants (16.2%) allocated to the NOAC group and in 48 participants (28.6%) allocated to the ASA group (risk ratio, 0.55; 95% CI, 0.37 to 0.82, P = .004). The primary safety end point occurred in 13 participants (7.5%) in the NOAC group and in 19 participants (10.6%) in the ASA group (risk difference, −3.3%; 95% CI, −9.5% to 2.8%; P for noninferiority <.001).",
+          "content": "ランダム化された360名の参加者（平均年齢74.5歳［SD 3.7］、女性134名［37%］）のうち、336名が試験を完了した（各群168名）。主要有効性評価項目は、NOAC群に割り付けられた27名（16.2%）とASA群に割り付けられた48名（28.6%）に発生した（リスク比0.55、95% CI 0.37～0.82、P=.004）。主要安全性評価項目は、NOAC群の13名（7.5%）とASA群の19名（10.6%）に発生した（リスク差−3.3%、95% CI −9.5%～2.8%、非劣性のP<.001）。"
+        },
+        {
+          "label": "結論と妥当性",
+          "label_en": "CONCLUSIONS AND RELEVANCE",
+          "content_en": "A strategy of NOAC monotherapy after TAVI reduced the incidence of HALT and was noninferior for bleeding, thromboembolic events, or death compared with acetylsalicylic acid monotherapy. These findings suggest that anticoagulation therapy can be beneficial after TAVI in selected patients.",
+          "content": "TAVI後のNOAC単独療法戦略は、アセチルサリチル酸単独療法と比較して、HALTの発生率を低下させ、出血、血栓塞栓性イベント、または死亡に関して非劣性であった。これらの知見は、選定された患者においてTAVI後に抗凝固療法が有益となり得ることを示唆している。"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "重症大動脈弁狭窄症に対しTAVIを施行した65歳から80歳の患者",
+        "I": "NOAC（第Xa因子阻害薬）単剤療法",
+        "C": "ASA（アセチルサリチル酸）単剤療法",
+        "O": "12か月時点での弁尖血栓症（HALT）および安全性複合エンドポイント（出血・血栓塞栓・死亡）",
+        "NNT": 8.1,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42669043",
+      "updated_at": "2026-09-14 04:31:47"
+    },
     {
       "id": 66,
       "title": "Does the Combination of Abdominal Obesity and Vitamin D Deficiency Increase the Risk of Death in Individuals Aged 50 or Older? Evidence From the ELSA Study",
@@ -53,9 +129,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<div><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">CareNetより</font></span></div><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><div><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br></span></div>　腹部脂肪が多くてビタミンDレベルが低い中高年者は、死亡リスクが最大で2倍以上高いことを示すデータが報告された。サンカルロス連邦大学（ブラジル）のTiago da Silva Alexandre氏らの研究の結果であり、「Diabetes, Obesity and Metabolism」に5月6日付で論文が掲載され、7月29日に同国のサンパウロ州研究財団からリリースが発行された。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　論文の上席著者であるAlexandre氏は、「腹部肥満はよく知られた健康上のリスク因子だ。またビタミンDはさまざまな臓器にホルモンとして作用しており、その欠乏により多くの身体機能が損なわれる。これら2つが併存すると互いに悪影響を増幅させ、死亡リスクをいっそう高める」と説明している。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　この研究では、英国の高齢者対象縦断研究（ELSA）のデータを用いて、5,520人（平均年齢66.6±8.9歳、女性55.2％）を6年間追跡した。ウエスト周囲長が男性は102cm超、女性は88cm超を腹部肥満と定義し、ビタミンDについては50nmol/L以上を充足、30～50nmol/Lを不十分、30nmol/L未満を欠乏と分類した。死亡リスクの解析に際しては、影響を及ぼし得る因子（年齢、性別、民族、喫煙・飲酒・運動習慣、BMI、教育歴、婚姻状況、経済状態、コレステロール値、うつ症状、握力、併存疾患〔高血圧、糖尿病、心臓病、脳卒中、がん、骨粗鬆症ほか〕、採血検査の季節など）を統計学的に調整した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　解析の結果、腹部肥満がなくビタミンDが充足している群を基準とすると、死亡リスクは、腹部肥満のないビタミンD欠乏群で1.81倍（ハザード比〔HR〕1.81〔95％信頼区間1.25～2.62〕）、腹部肥満のあるビタミンD充足群で1.47倍（HR1.47〔同1.02～2.14〕）であり、腹部肥満のあるビタミンD欠乏群で2.23倍（HR2.23〔1.50～3.33〕）であることが分かった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　Alexandre氏によると、腹部脂肪が過剰に蓄積しているとそれがビタミンDを吸収してしまうため、血液中のビタミンDの循環が妨げられるのだという。「つまり、脂肪にビタミンDが存在していても、血液中の利用できる状態のビタミンDは減っているため、諸臓器の働きの調節に関わることができないということだ。ビタミンDの欠乏は免疫機能を低下させ、肥満に伴う慢性炎症を悪化させ、死亡リスクを大幅に高める可能性がある」と同氏は述べている。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　もともと軽度の慢性炎症状態であることの多い高齢者では、特にこの問題が顕著になりやすいという。「ビタミンDレベルが低く、腹部に過剰な脂肪があると、心血管疾患や代謝性疾患、そして筋肉量の減少を加速させる、好ましくない状態が形成される」とAlexandre氏は解説。なお、同氏らの研究グループではこれまでに、ビタミンD欠乏が筋力低下や脳の老化のリスクを高める可能性を報告してきている。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　ビタミンDは日光を浴びることによって体内で生成される。ただし、ビタミンDが不足している場合には、サプリメントやビタミンDが豊富な魚、牛レバー、きのこ、卵黄などの摂取が勧められる。</span></font>",
       "pmid": null,
-      "updated_at": "2026-09-14 04:27:40"
+      "updated_at": "2026-09-14 04:31:04"
     },
     {
       "id": 65,
