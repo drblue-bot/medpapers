@@ -1,6 +1,62 @@
 {
-  "exported_at": "2026-09-11T04:49:50.088Z",
+  "exported_at": "2026-09-14T04:27:42.637Z",
   "papers": [
+    {
+      "id": 66,
+      "title": "Does the Combination of Abdominal Obesity and Vitamin D Deficiency Increase the Risk of Death in Individuals Aged 50 or Older? Evidence From the ELSA Study",
+      "title_ja": "腹部肥満とビタミンD欠乏の合併は50歳以上の死亡リスクを上昇させるか：ELSA研究からのエビデンス",
+      "journal": "Diabetes, Obesity and Metabolism",
+      "year": 2026,
+      "authors": "Joyce da Silva Milliati, Thaís Barros Pereira da Silva, Roberta de Oliveira Máximo, Mariane Marques Luiz, Sara Souza Lima, Andrew Steptoe, Cesar de Oliveira, Tiago da Silva Alexandre",
+      "tags": [
+        "コホート研究",
+        "肥満",
+        "全身",
+        "糖尿病"
+      ],
+      "abstract_en": "Aims: Despite the known association between abdominal obesity (AO) and vitamin D deficiency, it remains unclear whether this combination is associated with higher mortality risk. We investigated whether the coexistence of AO and vitamin D deficiency elevates the risk of death. Materials and Methods: Five thousand, five hundred twenty participants from the ELSA Study, aged ≥50 years, were followed for 6 years. AO was defined by waist circumference (>102 cm for men and >88 cm for women). Vitamin D levels, measured via serum 25-hydroxyvitamin D [25(OH)D] concentrations, were categorised as sufficient (≥50nmol/L), insufficient (30–50nmol/L), and deficient (<30nmol/L). At baseline, participants were classified according to AO (non-abdominal obesity [NAO] and AO) and 25(OH)D status (sufficiency [VDS], insufficiency [VDI], and deficiency [VDD]), creating six groups: NAO/VDS, NAO/VDI, NAO/VDD, AO/VDS, AO/VDI, and AO/VDD. Cox regression models adjusted for sociodemographic, behavioural, and clinical characteristics estimated mortality risk. Results: The NAO/VDI and NAO/VDD groups were associated with a 91% (HR=1.91; 95% CI: 1.37–2.66) and 81% higher risk of death (HR=1.81; 95% CI: 1.25–2.62), respectively. The AO/VDS and AO/VDI groups had a 47% (HR=1.47; 95% CI: 1.02–2.14) and 50% higher mortality risk (HR=1.50; 95% CI: 1.01–2.23), respectively, compared to the NAO/VDS group. The highest mortality risk was observed in the AO/VDD group (HR=2.23; 95% CI: 1.50–3.33). Conclusions: AO combined with 25(OH)D deficiency increases mortality risk in older adults. Early identification and management of these conditions could reduce this risk.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "目的",
+          "label_en": "Aims",
+          "content_en": "Despite the known association between abdominal obesity (AO) and vitamin D deficiency, it remains unclear whether this combination is associated with higher mortality risk. We investigated whether the coexistence of AO and vitamin D deficiency elevates the risk of death.",
+          "content": "腹部肥満（AO）とビタミンD欠乏症との間に既知の関連があるにもかかわらず、この組み合わせがより高い死亡リスクと関連しているかどうかは不明なままである。我々は、AOとビタミンD欠乏症の共存が死亡リスクを上昇させるかどうかを調査した。"
+        },
+        {
+          "label": "対象および方法",
+          "label_en": "Materials and Methods",
+          "content_en": "Five thousand, five hundred twenty participants from the ELSA Study, aged ≥50 years, were followed for 6 years. AO was defined by waist circumference (>102 cm for men and >88 cm for women). Vitamin D levels, measured via serum 25-hydroxyvitamin D [25(OH)D] concentrations, were categorised as sufficient (≥50nmol/L), insufficient (30–50nmol/L), and deficient (<30nmol/L). At baseline, participants were classified according to AO (non-abdominal obesity [NAO] and AO) and 25(OH)D status (sufficiency [VDS], insufficiency [VDI], and deficiency [VDD]), creating six groups: NAO/VDS, NAO/VDI, NAO/VDD, AO/VDS, AO/VDI, and AO/VDD. Cox regression models adjusted for sociodemographic, behavioural, and clinical characteristics estimated mortality risk.",
+          "content": "ELSA研究の5,520名の参加者（50歳以上）を6年間追跡した。AOは腹囲（男性>102cm、女性>88cm）によって定義した。血清25-ヒドロキシビタミンD［25(OH)D］濃度によって測定されたビタミンDレベルを、十分（≥50nmol/L）、不十分（30–50nmol/L）、および欠乏（<30nmol/L）に分類した。ベースライン時に、参加者をAOの有無（非腹部肥満[NAO]およびAO）および25(OH)Dの状態（十分[VDS]、不十分[VDI]、および欠乏[VDD]）に従って分類し、NAO/VDS、NAO/VDI、NAO/VDD、AO/VDS、AO/VDI、およびAO/VDDの6つのグループを作成した。社会人口統計学的、行動的、および臨床的特性を調整したコックス回帰モデルにより死亡リスクを推定した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "The NAO/VDI and NAO/VDD groups were associated with a 91% (HR=1.91; 95% CI: 1.37–2.66) and 81% higher risk of death (HR=1.81; 95% CI: 1.25–2.62), respectively. The AO/VDS and AO/VDI groups had a 47% (HR=1.47; 95% CI: 1.02–2.14) and 50% higher mortality risk (HR=1.50; 95% CI: 1.01–2.23), respectively, compared to the NAO/VDS group. The highest mortality risk was observed in the AO/VDD group (HR=2.23; 95% CI: 1.50–3.33).",
+          "content": "NAO/VDIグループとNAO/VDDグループは、NAO/VDSグループと比較して、それぞれ91%（HR=1.91; 95% CI: 1.37–2.66）および81%（HR=1.81; 95% CI: 1.25–2.62）高い死亡リスクと関連していた。AO/VDSグループとAO/VDIグループは、NAO/VDSグループと比較して、それぞれ47%（HR=1.47; 95% CI: 1.02–2.14）および50%（HR=1.50; 95% CI: 1.01–2.23）高い死亡リスクを示した。最も高い死亡リスクはAO/VDDグループで観察された（HR=2.23; 95% CI: 1.50–3.33）。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusions",
+          "content_en": "AO combined with 25(OH)D deficiency increases mortality risk in older adults. Early identification and management of these conditions could reduce this risk.",
+          "content": "AOと25(OH)D欠乏症の合併は、高齢者の死亡リスクを増大させる。これらの状態の早期発見と管理は、このリスクを低減させる可能性がある。"
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "ELSA研究に参加した50歳以上のコミュニティ居住の成人（n=5520）",
+        "E": "腹部肥満（AO）とビタミンD欠乏（25(OH)D < 30nmol/L）の合併",
+        "C": "非腹部肥満（NAO）かつビタミンD十分（VDS）群",
+        "O": "6年間の追跡期間における死亡リスク（AO/VDD群においてHR 2.23; 95% CI 1.50–3.33）",
+        "NNT": null,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-09-14 04:27:40"
+    },
     {
       "id": 65,
       "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults",
@@ -54,9 +110,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font></div><div><p style=\"border: 0px; vertical-align: baseline; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">　地域で暮らす70歳以上の高齢者を対象としたプラセボ対照無作為化試験で、アトルバスタチンは主要心血管イベントリスクを抑制したが（追跡期間中央値5.9年時点）、障害のない生存期間の延長には寄与しなかったことが示された。オーストラリア・モナシュ大学のSophia Zoungas氏らSTAREE Investigatorsが、同国の一般診療所（general medical practice）で行った「STAREE試験」の結果を報告した。高リスク成人において、スタチンが心筋梗塞や虚血性脳卒中のリスクを低減させることは十分に確立されているが、臨床ガイドラインにおいて、70歳以上の高齢者へのスタチン処方を強く推奨する記述はなく、とくに75歳以上の高齢者への処方を推奨するエビデンスは乏しい。また、認知症や障害への影響に対するエビデンスも不足していることから、研究グループは、主要心血管イベントおよび障害のない生存へのアトルバスタチンの影響を評価した。NEJM誌オンライン版2026年8月29日号掲載の報告。なお、本研究は2026年8月28～31日にドイツ・ミュンヘンで開催されたEuropean Society of Cardiology 2026（ESC2026、欧州心臓病学会）で発表された。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">アトルバスタチン40mgを1日1回vs.プラセボ</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　STAREE試験では、心血管疾患、糖尿病、認知症の既往がない、地域で暮らす70歳以上の高齢者を対象とした。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究グループは被験者を、アトルバスタチン40mgを1日1回またはプラセボを投与する群に1対1の割合で無作為に割り付け、追跡評価した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主要評価項目は2つで、心血管死、非致死的心筋梗塞または脳卒中、冠動脈血行再建術の複合（主要心血管イベントへの影響を評価）と、全死因死亡、認知症、持続的な身体機能障害の複合（障害のない生存への影響を評価）で、階層的に評価された。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">主要心血管イベントは有意に減少、障害のない生存期間は延長せず</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　2015年7月～2023年3月に9,971例が無作為化された（アトルバスタチン群4,984例、プラセボ群4,987例）。被験者の平均年齢（SD）は74.7±4.5歳で、女性は51.9％であった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　ベースラインで、被験者の大半は現在飲酒の習慣があり、喫煙歴なしと申告した。服用薬数中央値は2（四分位範囲：1～4）で、最も多かった薬剤は降圧薬（46.3％）、胃酸関連疾患の治療薬（27.1％）などであった。過去にスタチン服用歴ありと報告した被験者は5.2％。既往歴として多かったのはがん、うつ病であった。また、認知機能スコアは良好であることが示され、88.7％の被験者が日常生活動作（ADL）の自立度を評価する修正Katz Indexの6項目について、いずれも困難はないと報告した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　追跡期間中央値5.9年後において、主要心血管イベントの発生はアトルバスタチン群297例（1,000人年当たり10.9イベント）、プラセボ群412例（1,000人年当たり15.5イベント）であった（ハザード比[HR]：0.70、95％信頼区間[CI]：0.61～0.82、p＜0.001）。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　障害のない生存への影響を評価した、全死因死亡、認知症、持続的な身体機能障害の複合の発生は、アトルバスタチン群637例（1,000人年当たり21.6イベント）、プラセボ群676例（1,000人年当たり23.0イベント）であった（HR：0.94、95％CI：0.84～1.05、p＝0.25）。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　重篤な有害事象の発現は、アトルバスタチン群で131例（2.7％）、プラセボ群で129例（2.7％）に認められた。筋骨格系、肝胆道系、および糖尿病関連の有害事象はアトルバスタチン群でより多く認められた。</span></font><p style=\"border: 0px; vertical-align: baseline; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"></p></div><div><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; font-size: 15.996px;\"><br></span></div>",
       "pmid": "42670961",
-      "updated_at": "2026-09-11 04:49:48"
+      "updated_at": "2026-09-11 04:56:20"
     },
     {
       "id": 64,
