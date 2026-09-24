@@ -1,6 +1,64 @@
 {
-  "exported_at": "2026-09-19T02:14:27.318Z",
+  "exported_at": "2026-09-24T07:06:19.059Z",
   "papers": [
+    {
+      "id": 70,
+      "title": "Association between timing of statin treatment after diabetes diagnosis and risk of dementia: a nationwide observational study",
+      "title_ja": "2型糖尿病診断後のスタチン投与開始時期と認知症発症リスクの関連に関する全国規模の観察研究",
+      "journal": "The Lancet Regional Health - Europe",
+      "year": 2026,
+      "authors": "Ternhamar T, Johansen MØ, Nordestgaard BG, Afzal S",
+      "tags": [
+        "コホート研究",
+        "糖尿病",
+        "認知症",
+        "血管",
+        "薬物療法",
+        "スタチン"
+      ],
+      "abstract_en": "Background The burden of dementia is projected to rise with aging populations, particularly in those with diabetes; however, there are no effective treatments, and attention has turned to prevention through treatment of modifiable risk factors such as low-density lipoprotein cholesterol. We tested the hypothesis that early initiation of statin treatment following type 2 diabetes diagnosis is associated with lower risk of all-cause dementia than delayed or no initiation. Methods Using nationwide registers, we identified 132,585 statin-naïve individuals in Denmark developing type 2 diabetes from 2006 through 2019. Follow-up was until dementia, death, emigration, or December 31, 2021. Using a clone-censor weighting design emulating a target trial we compared: i) no statin within 5 years after diagnosis (reference), ii) late statin (start at 1–5 years), and iii) early statin (start at ≤ 1 year). The primary outcome was 10-year risk of all-cause dementia based on Aalen-Johansen survival curves with death treated as competing risk. Findings During median 7.1 years of follow-up (interquartile range: 3.8–9.9 years), 3592/132,585 = 2.7% developed dementia. Estimated 10-year absolute risks of dementia from the weighted Aalen-Johansen analysis were 3.9% in those with no statin initiation, 3.3% in those with early statin initiation, and 3.5% in those with late statin initiation. Following diabetes diagnosis and compared to no statin initiation, early statin treatment was associated with 15% lower relative risk of dementia at 10 years (95% confidence interval: 9%–21%) while the corresponding relative risk for late statin treatment was 10% lower (3%–15%). Corresponding absolute risk differences were 0.59% (0.34%–0.86%) and 0.38% (0.12%–0.61%) lower, respectively. Interpretation In statin-naïve individuals developing type 2 diabetes, statin therapy was associated with lower relative and absolute risks of dementia, most pronounced in those with early statin initiation. There is a need for trial evidence to confirm the findings.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content": "認知症の負担は、高齢化に伴い、特に糖尿病患者において増加すると予測されている。しかし、有効な治療法は存在せず、低密度リポタンパク質コレステロールのような修正可能なリスク因子の治療による予防に関心が向けられている。我々は、2型糖尿病診断後のスタチン投与の早期開始が、開始の遅延や未開始と比較して、全認知症リスクの低下と関連しているという仮説を検証した。",
+          "content_en": "Background The burden of dementia is projected to rise with aging populations, particularly in those with diabetes; however, there are no effective treatments, and attention has turned to prevention through treatment of modifiable risk factors such as low-density lipoprotein cholesterol. We tested the hypothesis that early initiation of statin treatment following type 2 diabetes diagnosis is associated with lower risk of all-cause dementia than delayed or no initiation."
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content": "全国規模の登録データを用い、2006年から2019年にかけてデンマークで2型糖尿病を発症したスタチン未治療の132,585名を特定した。追跡期間は、認知症の発症、死亡、移住、または2021年12月31日までとした。目標とする臨床試験を模倣したクローン・検閲加重法（clone-censor weighting design）を用い、i）診断後5年以内のスタチン未治療（参照）、ii）スタチン投与の遅延開始（1〜5年で開始）、iii）スタチン投与の早期開始（1年以内に開始）を比較した。主要アウトカムは、死亡を競合リスクとして扱ったAalen-Johansen生存曲線に基づく、10年間の全認知症発症リスクとした。",
+          "content_en": "Methods Using nationwide registers, we identified 132,585 statin-naïve individuals in Denmark developing type 2 diabetes from 2006 through 2019. Follow-up was until dementia, death, emigration, or December 31, 2021. Using a clone-censor weighting design emulating a target trial we compared: i) no statin within 5 years after diagnosis (reference), ii) late statin (start at 1–5 years), and iii) early statin (start at ≤ 1 year). The primary outcome was 10-year risk of all-cause dementia based on Aalen-Johansen survival curves with death treated as competing risk."
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content": "中央値7.1年の追跡期間（四分位範囲：3.8〜9.9年）中に、3592/132,585名（2.7%）が認知症を発症した。加重Aalen-Johansen解析から推定された10年間の絶対的認知症リスクは、スタチン未開始群で3.9%、早期開始群で3.3%、遅延開始群で3.5%であった。糖尿病診断後、スタチン未開始群と比較して、早期スタチン治療は10年時点での認知症の相対リスクを15%低下させ（95%信頼区間：9%–21%）、遅延スタチン治療の相対リスクは10%低下した（3%–15%）。対応する絶対リスク差は、それぞれ0.59%（0.34%–0.86%）および0.38%（0.12%–0.61%）低下した。",
+          "content_en": "Findings During median 7.1 years of follow-up (interquartile range: 3.8–9.9 years), 3592/132,585 = 2.7% developed dementia. Estimated 10-year absolute risks of dementia from the weighted Aalen-Johansen analysis were 3.9% in those with no statin initiation, 3.3% in those with early statin initiation, and 3.5% in those with late statin initiation. Following diabetes diagnosis and compared to no statin initiation, early statin treatment was associated with 15% lower relative risk of dementia at 10 years (95% confidence interval: 9%–21%) while the corresponding relative risk for late statin treatment was 10% lower (3%–15%). Corresponding absolute risk differences were 0.59% (0.34%–0.86%) and 0.38% (0.12%–0.61%) lower, respectively."
+        },
+        {
+          "label": "結論",
+          "label_en": "Interpretation",
+          "content": "2型糖尿病を発症したスタチン未治療の個人において、スタチン療法は認知症の相対リスクおよび絶対リスクの低下と関連しており、これは早期にスタチンを開始した群で最も顕著であった。本結果を確認するための臨床試験によるエビデンスが必要である。",
+          "content_en": "Interpretation In statin-naïve individuals developing type 2 diabetes, statin therapy was associated with lower relative and absolute risks of dementia, most pronounced in those with early statin initiation. There is a need for trial evidence to confirm the findings."
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "2006年から2019年にデンマークで2型糖尿病を発症した132,585名のスタチン未治療患者",
+        "E": "診断後1年以内のスタチン早期開始",
+        "C": "診断後5年以内のスタチン未治療",
+        "O": "10年間の全認知症発症リスク（相対リスク15%低下、95% CI: 9–21%、p<0.001）",
+        "NNT": 169.5,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-09-24 07:06:16"
+    },
     {
       "id": 69,
       "title": "Investigating the Potential Protective Effect of Dog Ownership on Incident Disabling Dementia and Its Cost-Effectiveness",
@@ -35,9 +93,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font></div><div><div class=\"contents-detail__image-right fancyBox\" style=\"padding-left: 10px; border: 0px; vertical-align: baseline; width: 150px; text-align: center; float: right; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">　<span class=\"Apple-converted-space\">&nbsp;</span><img src=\"https://www.carenet.com/files/news/20260911150309-0.jpg\" alt=\"\" style=\"border: 0px; vertical-align: baseline; width: 140px;\"></font></div><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">　国立環境研究所の谷口 優氏らは、犬の飼育者の身体的、社会的、心理的特性に基づいた傾向スコア重み付け法を用い、犬の飼育と要介護認知症の発症および死亡との関連を調査した。さらに、操作変数モデルを用いて、この関係における因果関係の可能性を検討した。加えて、費用対効果分析を用いて、犬の飼育に伴う費用と効果についても検討を行った。International Journal of Environmental Research and Public Health誌2026年7月22日号の報告。<br>　犬の飼育状況は、「現在飼育中」、「過去に飼育経験あり」、「飼育経験なし」の3つに分類した。要介護認知症は、日本の介護保険制度における医師の判定に基づき定義し、死亡については約7.5年間のフォローアップ期間中に日本の人口動態統計を用いて確認した。<br><br>　主な内容は以下のとおり。<br>・分析対象は、2016年に層別化ランダム抽出法によって選定された1万1,224人の高齢者。<br>・飼育経験なし群と比較し、現在飼育中群および過去に飼育経験あり群における要介護認知症発症のオッズ比（OR）は、それぞれ0.53（95％信頼区間[CI]：0.43〜0.66）および0.97（95％CI：0.86〜1.09）であった。<br>・死亡に関するORは、現在飼育中群で0.63（95％CI：0.51〜0.79）、過去に飼育経験あり群で0.88（95％CI：0.78〜0.99）であった。<br>・因果関係の分析では、飼育経験なし群と比較し、現在飼育中群（OR：0.52、95％CI：0.27〜0.98）および過去に飼育経験あり群（OR：0.75、95％CI：0.55〜1.03）において、認知症発症のORが低いことが明らかとなった。<br>・死亡に関する同様の分析でも、ORは低かったが、飼育経験なし群と比較し、現在飼育中群（OR：0.59、95％CI：0.35〜1.01）および過去に飼育経験あり群（OR：0.77、95％CI：0.60〜1.00）において、統計的に有意な差は認められなかった。<br>・費用対効果分析の結果、犬の飼育は、質調整生存年（QALY）において小さいながらもプラスの利益をもたらすことが示された。<br>・公的支払者の視点からは、公費負担の医療費および介護費を削減しつつQALYを増加させる結果が得られた。<br>・また、犬の飼育にかかる個人的な費用をシナリオ分析に含めた場合、犬を飼育しない場合と比較した増分費用効果比（ICER）は、1QALY当たり674万4,174円であった。<br><br>　著者らは「本研究結果は、犬の飼育が、高齢者における生活機能障害を伴う認知症の発症に対して予防的な効果を持つ可能性を示唆している。さらに本研究は、犬の飼育が介護費や医療費といった公的支出を削減できる可能性も明らかにした」としている。</font></p></div>",
       "pmid": null,
-      "updated_at": "2026-09-19 02:14:25"
+      "updated_at": "2026-09-19 02:17:24"
     },
     {
       "id": 68,
