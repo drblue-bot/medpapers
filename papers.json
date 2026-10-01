@@ -1,6 +1,62 @@
 {
-  "exported_at": "2026-09-24T07:06:19.059Z",
+  "exported_at": "2026-10-01T07:37:40.954Z",
   "papers": [
+    {
+      "id": 71,
+      "title": "The effect of vitamin D3 supplementation on fracture incidence in an aging population — The Finnish vitamin D trial",
+      "title_ja": "高齢者集団におけるビタミンD3補充が骨折発生率に及ぼす影響—フィンランド・ビタミンD試験",
+      "journal": "Bone",
+      "year": 2026,
+      "authors": "Toni Rikkonen, Sari Hantunen, Heikki Kröger, et al.",
+      "tags": [
+        "RCT",
+        "骨粗鬆症",
+        "骨関節",
+        "食事・栄養"
+      ],
+      "abstract_en": "Background: The effectiveness of vitamin D supplementation for fracture prevention at the population level remains a matter of debate. In this study, we evaluated the impact of vitamin D3 supplementation on fracture risk among an aging population in Finland.\nMethods: The study included 2495 participants, men ≥60 years and women ≥65 years, who were randomized for 5 years into three groups: 1600 IU/day or 3200 IU/day of vitamin D3, or placebo. Fracture diagnoses were retrieved from two national care notification registers.\nResults: During the mean 4.1-year supplementation period, there were 49, 73 and 52 fractures in the placebo, 1600 IU/day (compared to placebo: HR = 1.52, 95% CI = 1.06–2.18) and 3200 IU/day (HR = 1.07, 95% CI = 0.72–1.58) arms, respectively. During the extended 7.3-year follow-up, 104, 139 and 111 fractures occurred in the placebo, 1600 IU/day (HR = 1.40, 95% CI = 1.08–1.80) and 3200 IU/day (HR = 1.08, 95% CI = 0.83–1.41) arms, respectively. No statistically significant differences were observed in fracture subtypes. Age, sex, BMI, history of fracture or fall, osteoporosis diagnosis, or calcium supplement use did not modify the effects. In the sub-cohort of 550 participants, the mean ± SD baseline serum 25-hydroxyvitamin D concentration was 74.8 ± 18.2 nmol/L. After 12 months, the concentrations were 73.0 ± 17.8, 99.7 ± 21.1 and 120.4 ± 21.8 nmol/L in the placebo, 1600 IU/day and 3200 IU/day arms, respectively (P < 0.001).\nConclusions: The 5-year vitamin D3 supplementation of 1600 IU/day or 3200 IU/day did not reduce the risk of fractures among a largely vitamin D-sufficient aging population. The findings do not support use of high vitamin D doses for fracture prevention in such populations.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content_en": "The effectiveness of vitamin D supplementation for fracture prevention at the population level remains a matter of debate. In this study, we evaluated the impact of vitamin D3 supplementation on fracture risk among an aging population in Finland.",
+          "content": "骨折予防のためのビタミンD補充の有効性は、集団レベルでは議論の対象となっている。本研究では、フィンランドの高齢者集団におけるビタミンD3補充が骨折リスクに及ぼす影響を評価した。"
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content_en": "The study included 2495 participants, men ≥60 years and women ≥65 years, who were randomized for 5 years into three groups: 1600 IU/day or 3200 IU/day of vitamin D3, or placebo. Fracture diagnoses were retrieved from two national care notification registers.",
+          "content": "本研究には、60歳以上の男性および65歳以上の女性、合計2495名の参加者が含まれ、5年間、1日1600 IUまたは1日3200 IUのビタミンD3、あるいはプラセボの3群に無作為に割り付けられた。骨折の診断は、2つの全国的な医療通知登録から取得された。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "During the mean 4.1-year supplementation period, there were 49, 73 and 52 fractures in the placebo, 1600 IU/day (compared to placebo: HR = 1.52, 95% CI = 1.06–2.18) and 3200 IU/day (HR = 1.07, 95% CI = 0.72–1.58) arms, respectively. During the extended 7.3-year follow-up, 104, 139 and 111 fractures occurred in the placebo, 1600 IU/day (HR = 1.40, 95% CI = 1.08–1.80) and 3200 IU/day (HR = 1.08, 95% CI = 0.83–1.41) arms, respectively. No statistically significant differences were observed in fracture subtypes. Age, sex, BMI, history of fracture or fall, osteoporosis diagnosis, or calcium supplement use did not modify the effects. In the sub-cohort of 550 participants, the mean ± SD baseline serum 25-hydroxyvitamin D concentration was 74.8 ± 18.2 nmol/L. After 12 months, the concentrations were 73.0 ± 17.8, 99.7 ± 21.1 and 120.4 ± 21.8 nmol/L in the placebo, 1600 IU/day and 3200 IU/day arms, respectively (P < 0.001).",
+          "content": "平均4.1年間の補充期間中、骨折数はプラセボ群で49件、1日1600 IU群（プラセボと比較：HR = 1.52, 95% CI = 1.06–2.18）で73件、1日3200 IU群（HR = 1.07, 95% CI = 0.72–1.58）で52件であった。7.3年間の延長追跡期間中、骨折数はプラセボ群で104件、1日1600 IU群（HR = 1.40, 95% CI = 1.08–1.80）で139件、1日3200 IU群（HR = 1.08, 95% CI = 0.83–1.41）で111件発生した。骨折のサブタイプにおいて統計学的に有意な差は認められなかった。年齢、性別、BMI、骨折または転倒の既往、骨粗鬆症の診断、カルシウムサプリメントの使用は、これらの効果を修飾しなかった。550名の参加者からなるサブコホートにおいて、ベースライン時の血清25-ヒドロキシビタミンD濃度の平均値±標準偏差（SD）は74.8 ± 18.2 nmol/Lであった。12ヶ月後、血清25-ヒドロキシビタミンD濃度は、プラセボ群、1日1600 IU群、1日3200 IU群でそれぞれ73.0 ± 17.8 nmol/L、99.7 ± 21.1 nmol/L、120.4 ± 21.8 nmol/Lであった（P < 0.001）。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusions",
+          "content_en": "The 5-year vitamin D3 supplementation of 1600 IU/day or 3200 IU/day did not reduce the risk of fractures among a largely vitamin D-sufficient aging population. The findings do not support use of high vitamin D doses for fracture prevention in such populations.",
+          "content": "1日1600 IUまたは1日3200 IUによる5年間のビタミンD3補充は、大部分がビタミンD充足状態にある高齢者集団において、骨折リスクを低減させなかった。本知見は、そのような集団における骨折予防のための高用量ビタミンDの使用を支持するものではない。"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "60歳以上の男性および65歳以上の女性の高齢者集団（計2495名）",
+        "I": "ビタミンD3補充（1600 IU/日または3200 IU/日）",
+        "C": "プラセボ",
+        "O": "5年間の骨折発生率（有意な骨折低減効果は認められず、むしろ1600 IU/日群でHR=1.52と骨折リスクの増加が認められた）",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42704968",
+      "updated_at": "2026-10-01 07:37:39"
+    },
     {
       "id": 70,
       "title": "Association between timing of statin treatment after diabetes diagnosis and risk of dementia: a nationwide observational study",
@@ -55,9 +111,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">CareNetより</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">2型糖尿病（T2D）診断後の早めのスタチン開始と認知症を生じ難くなることの関連がデンマークでの試験で示されました<span class=\"FNTsup\" style=\"border: 0px; vertical-align: 4px;\">1-3）</span>。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">虚血性心疾患、脳卒中、慢性閉塞性肺疾患（COPD）、がんなどの一般的な非感染症および感染症の予防・治療が進歩して世界的に寿命が延び、高齢者の域に至る人々が増えています。そのため認知症も増えており、世界の認知症患者の数は2019年に5,740万例で、2050年には1億5,280万例に達すると予想されています<span class=\"FNTsup\" style=\"border: 0px; vertical-align: 4px;\">4）</span>。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">認知症を根本治癒する術は今のところなく、診断に至る前の数十年に認知機能の低下が進みます。それゆえ、認知症の発生を遅らせるか防ぐための手段となる中年期の危険因子の対応に注目が集まっています。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">Lancetが招集した専門家一堂（Lancet Commission）がまとめた2024年の最新の報告によると、14の危険因子を解消することで理論的には認知症の半数近くを防ぎうるようです<span class=\"FNTsup\" style=\"border: 0px; vertical-align: 4px;\">5）</span>。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">2024年の報告では、特筆すべきことにLDLコレステロール（LDL-C）上昇が危険因子に初めて加わりました。2023年に報告された観察試験のメタ解析によると、LDL-Cの1mmol/L上昇ごとに認知症の発症が8％上昇することが関連しています<span class=\"FNTsup\" style=\"border: 0px; vertical-align: 4px;\">6）</span>。高コレステロール血症の有病率は高いため、LDL-C上昇の治療は最も多くの認知症予防につながると予想されています。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">世界での肥満の増加につれてT2Dも増えています。Lancet Commissionの危険因子にも含まれる糖尿病の患者はそうではない人に比べて高コレステロール血症をより併発します。したがって認知機能低下の症状がみられる前にスタチンで早めに高コレステロール血症の治療をすることは、認知症を遅らせるか防ぐのに不可欠かもしれません。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">LDL-C値をスタチンで下げることは、心血管疾患予防の確かな裏付けをもっぱらの拠り所としてT2D患者の治療の肝の1つとなっています。しかし糖尿病診断後の早期のスタチン治療が認知機能低下や認知症を帰結として長い目で見てどれだけ重要かはよくわかっていませんでした。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">そこでデンマーク・コペンハーゲン大学病院のTummas Ternhamar氏らは、糖尿病診断から早期（1年以内）のスタチン開始の認知症リスクが1～5年以内の遅ればせの開始または開始せずじまい（非開始）に比べて低いとの仮説を立て、デンマーク国民全員の登録情報を利用してその検証を試みました。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">Ternhamar氏らは2006～19年の14年間にスタチン未使用の13万2,585例を選定し、最長2021年12月31日まで追跡しました。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">中央値7年ほど（7.1年）の追跡期間に3％弱の2.7％（3,592例/13万2,585例）が認知症を発症しました。10年間の認知症の絶対リスクは、スタチン早期開始群3.3％、遅ればせの開始群3.5％、非開始群3.9％でした。その結果からスタチン早期開始と遅ればせの開始の相対リスクは非開始に比べてそれぞれ15％と10％低いことが示されました。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">LDL-C上昇をT2D診断に際して適時治療することで認知症を防ぐか遅らせうることを今回の結果は示唆しており、その確かさをより長期の無作為化試験で検討する必要があるとTernhamar氏らは言っています。</font></p><p class=\"indt mt10\" style=\"margin-top: 10px; border: 0px; vertical-align: baseline; text-indent: 1em; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">今回の結果は先月末の欧州心臓病学会（ESC）年次総会で報告され<span class=\"FNTsup\" style=\"border: 0px; vertical-align: 4px;\">2）</span>、Lancet姉妹誌のThe Lancet Regional Health Europe誌オンライン版にも同時に掲載されました<span class=\"FNTsup\" style=\"border: 0px; vertical-align: 4px;\">1）</span></font></p>",
       "pmid": null,
-      "updated_at": "2026-09-24 07:06:16"
+      "updated_at": "2026-09-24 07:08:50"
     },
     {
       "id": 69,
