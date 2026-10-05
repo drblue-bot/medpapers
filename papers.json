@@ -1,6 +1,82 @@
 {
-  "exported_at": "2026-10-05T04:36:14.923Z",
+  "exported_at": "2026-10-05T04:42:19.252Z",
   "papers": [
+    {
+      "id": 73,
+      "title": "Renal outcomes in people with type 2 diabetes with and without albuminuria treated with SGLT-2 inhibitors and GLP-1 receptor agonists: target trial emulation",
+      "title_ja": "2型糖尿病患者におけるSGLT-2阻害薬およびGLP-1受容体作動薬の腎保護効果：アルブミン尿の有無別による標的試験エミュレーション",
+      "journal": "The BMJ",
+      "year": 2026,
+      "authors": "Alexander Turchin, Lucia C Petito, Emma Hegermiller, et al.",
+      "tags": [
+        "コホート研究",
+        "糖尿病",
+        "腎臓",
+        "薬物療法",
+        "SGLT2阻害薬",
+        "GLP-1受容体作動薬"
+      ],
+      "abstract_en": "OBJECTIVE: To compare the risk of renal deterioration under treatment with glucagon-like peptide-1 (GLP-1) receptor agonists or sodium-glucose contransporter-2 (SGLT-2) inhibitors versus other second line treatments in people with type 2 diabetes with and without albuminuria (albumin to creatinine ratio ≥30 mg/g).\nDESIGN: Target trial emulation.\nSETTINGS: Linkage of electronic health records and claims data from 10 health systems and two national health insurance plans—data from BESTMED (observational evaluation of second line therapy medications in diabetes) study.\nPARTICIPANTS: People with type 2 diabetes and moderate cardiovascular risk and estimated glomerular filtration rate ≥45 mL/min/1.73 m2 on metformin monotherapy who started treatment with a GLP-1 receptor agonist or SGLT-2 inhibitor, a sulfonylurea, or a dipeptidyl peptidase-4 (DPP-4) inhibitor after metformin between 2014 and 2022.\nMAIN OUTCOME MEASURE: Deterioration of kidney function defined as doubling of serum creatinine or estimated glomerular filtration rate <15 mL/min/1.73 m2.\nRESULTS: Among 75 455 eligible people (61 583 (81.76%) without albuminuria), median age was 60 years (interquartile range 51-68), 36 231 (48%) were women, median haemoglobin A1c was 7.8% (interquartile range 7.3-8.5%), and median estimated glomerular filtration rate was 92 mL/min/1.73 m2 (interquartile range 77-102). People were followed for a median of 32 months (interquartile range 18-57). The estimated five year risk of the renal outcome was 2.4% (95% confidence interval 2.1% to 2.7%) for people taking GLP-1 receptor agonists or SGLT-2 inhibitors versus 2.1% (1.8% to 2.6%) for people taking DPP-4 inhibitors among those without albuminuria; and 3.2% (2.3% to 4.1%) versus 5.4% (4.2% to 6.7%), respectively, among people with albuminuria. The estimated five year risk ratio comparing the GLP-1 receptor agonist or SGLT-2 inhibitor group with the DPP-4 inhibitor group was 1.10 (95% confidence interval 0.90 to 1.38) among people without albuminuria and 0.60 (0.42 to 0.82) among people with albuminuria.\nCONCLUSIONS: Compared with DPP-4 inhibitors, GLP-1 receptor agonists and SGLT-2 inhibitors reduce the risk of deterioration of renal function in people with albuminuria. Little evidence of renal benefit among people without albuminuria was observed over the study follow-up period.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "目的",
+          "label_en": "OBJECTIVE",
+          "content_en": "To compare the risk of renal deterioration under treatment with glucagon-like peptide-1 (GLP-1) receptor agonists or sodium-glucose contransporter-2 (SGLT-2) inhibitors versus other second line treatments in people with type 2 diabetes with and without albuminuria (albumin to creatinine ratio ≥30 mg/g).",
+          "content": "アルブミン尿を有する、および有しない（アルブミン／クレアチニン比30 mg/g以上）2型糖尿病患者において、グルカゴン様ペプチド-1（GLP-1）受容体作動薬またはナトリウム・グルコース共輸送体-2（SGLT-2）阻害薬による治療下での腎機能悪化リスクを、その他の二次治療薬と比較すること。"
+        },
+        {
+          "label": "デザイン",
+          "label_en": "DESIGN",
+          "content_en": "Target trial emulation.",
+          "content": "標的試験のエミュレーション（模倣）。"
+        },
+        {
+          "label": "設定",
+          "label_en": "SETTINGS",
+          "content_en": "Linkage of electronic health records and claims data from 10 health systems and two national health insurance plans—data from BESTMED (observational evaluation of second line therapy medications in diabetes) study.",
+          "content": "10の医療システムおよび2つの国民健康保険プランからの電子健康記録と請求データの連結。BESTMED（糖尿病における二次治療薬の観察的評価）研究のデータ。"
+        },
+        {
+          "label": "参加者",
+          "label_en": "PARTICIPANTS",
+          "content_en": "People with type 2 diabetes and moderate cardiovascular risk and estimated glomerular filtration rate ≥45 mL/min/1.73 m2 on metformin monotherapy who started treatment with a GLP-1 receptor agonist or SGLT-2 inhibitor, a sulfonylurea, or a dipeptidyl peptidase-4 (DPP-4) inhibitor after metformin between 2014 and 2022.",
+          "content": "メトホルミン単剤療法中で、心血管リスクが中等度かつ推算糸球体濾過量が45 mL/min/1.73 m2以上の2型糖尿病患者で、2014年から2022年の間にメトホルミン後にGLP-1受容体作動薬またはSGLT-2阻害薬、スルホニル尿素薬、もしくはジペプチジルペプチダーゼ-4（DPP-4）阻害薬による治療を開始した者。"
+        },
+        {
+          "label": "主要評価項目",
+          "label_en": "MAIN OUTCOME MEASURE",
+          "content_en": "Deterioration of kidney function defined as doubling of serum creatinine or estimated glomerular filtration rate <15 mL/min/1.73 m2.",
+          "content": "腎機能の悪化。血清クレアチニンの倍加、または推算糸球体濾過量が15 mL/min/1.73 m2未満と定義。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "Among 75 455 eligible people (61 583 (81.76%) without albuminuria), median age was 60 years (interquartile range 51-68), 36 231 (48%) were women, median haemoglobin A1c was 7.8% (interquartile range 7.3-8.5%), and median estimated glomerular filtration rate was 92 mL/min/1.73 m2 (interquartile range 77-102). People were followed for a median of 32 months (interquartile range 18-57). The estimated five year risk of the renal outcome was 2.4% (95% confidence interval 2.1% to 2.7%) for people taking GLP-1 receptor agonists or SGLT-2 inhibitors versus 2.1% (1.8% to 2.6%) for people taking DPP-4 inhibitors among those without albuminuria; and 3.2% (2.3% to 4.1%) versus 5.4% (4.2% to 6.7%), respectively, among people with albuminuria. The estimated five year risk ratio comparing the GLP-1 receptor agonist or SGLT-2 inhibitor group with the DPP-4 inhibitor group was 1.10 (95% confidence interval 0.90 to 1.38) among people without albuminuria and 0.60 (0.42 to 0.82) among people with albuminuria.",
+          "content": "適格となった75,455例（アルブミン尿なし61,583例（81.76%））のうち、年齢中央値は60歳（四分位範囲51～68）、女性36,231例（48%）、ヘモグロビンA1c中央値は7.8%（四分位範囲7.3～8.5%）、推算糸球体濾過量中央値は92 mL/min/1.73 m2（四分位範囲77～102）であった。観察期間の中央値は32か月（四分位範囲18～57）であった。腎アウトカムの推定5年リスクは、アルブミン尿のない群においてGLP-1受容体作動薬またはSGLT-2阻害薬服用群で2.4%（95%信頼区間2.1%～2.7%）、DPP-4阻害薬服用群で2.1%（1.8%～2.6%）であり、アルブミン尿のある群ではそれぞれ3.2%（2.3%～4.1%）対5.4%（4.2%～6.7%）であった。GLP-1受容体作動薬またはSGLT-2阻害薬群をDPP-4阻害薬群と比較した推定5年リスク比は、アルブミン尿のない群で1.10（95%信頼区間0.90～1.38）、アルブミン尿のある群で0.60（0.42～0.82）であった。"
+        },
+        {
+          "label": "結論",
+          "label_en": "CONCLUSIONS",
+          "content_en": "Compared with DPP-4 inhibitors, GLP-1 receptor agonists and SGLT-2 inhibitors reduce the risk of deterioration of renal function in people with albuminuria. Little evidence of renal benefit among people without albuminuria was observed over the study follow-up period.",
+          "content": "DPP-4阻害薬と比較して、GLP-1受容体作動薬およびSGLT-2阻害薬は、アルブミン尿を有する患者の腎機能悪化リスクを低減させる。研究の追跡期間中、アルブミン尿を有しない患者における腎保護的ベネフィットを示すエビデンスはほとんど認められなかった。"
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "メトホルミンによる治療中の2型糖尿病患者",
+        "I": "GLP-1受容体作動薬またはSGLT-2阻害薬の開始",
+        "C": "DPP-4阻害薬の開始",
+        "O": "腎機能悪化（血清クレアチニン倍増またはeGFR <15 mL/min/1.73 m2）。アルブミン尿あり群でリスク比0.60（95% CI 0.42-0.82）で有意にリスク低減、アルブミン尿なし群では有意差なし。",
+        "NNT": 45.9,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-10-05 04:42:17"
+    },
     {
       "id": 72,
       "title": "Combinations of stepping intensity and daily step counts against all-cause and cardiovascular disease mortality: insights from a device-based prospective study",
@@ -54,9 +130,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　日常的なウォーキングによる健康増進効果については、多くの研究報告がある。とくに、より多くの歩数の確保と、心血管疾患（CVD）やそれに伴う死亡リスクの低下との関連を示すエビデンスが複数存在する。その一方で、歩行ペース（強度）と死亡リスクとの関連については、これまで十分に検討されていない。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　そこで、オーストラリア・シドニー大学のLe Wei氏らは、歩数と歩行ペースを組み合わせて死亡リスクとの関連を解析した。その結果、1日当たりの歩数が5,000歩未満であっても、歩行ペースを上げることで死亡リスクが大幅に低下したこと、速く歩くことが難しくても5,000～7,500歩/日の歩数を達成することで同等のリスク低下がみられたことを明らかにした。本研究結果は、British Journal of Sports Medicine誌2026年9月8日号に掲載された。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究グループは2013～15年にかけて、UKバイオバンクの登録者のうち7日間にわたって手首装着型加速度計データを利用・追跡可能だった40〜69歳の成人を対象に、前向きコホート研究を実施した。全死亡解析には6万4,743人（平均年齢61.5歳、女性58.0％）、CVD死亡解析には7万75人（平均年齢62.0歳、女性63.0％）が含まれた。追跡期間の中央値は8.0年であった。歩行強度の指標としては、1日のうち歩行ペースが最も速かった非連続30分間の平均歩数/分（Peak 30-min cadence）が用いられた。被験者は1日当たりの歩数ごとに、5,000歩未満、5,000～7,500歩、7,500～1万歩、1万歩以上の4群に分類された。参照値は、Peak 30-min cadenceの5パーセンタイル値（約45歩/分）かつ1日当たりの歩数が5,000歩未満に設定された。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主な結果は以下のとおり。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・追跡期間中に全死亡イベントは1,697例、CVD死亡イベントは502例に発生した。<span class=\"Apple-converted-space\">&nbsp;</span></span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・5,000歩未満/日の群では、歩行ペースが速くなるにつれて全死亡およびCVD死亡リスクがほぼ直線的に低下した。たとえばPeak 30-min cadenceが80歩/分の全死亡のハザード比（HR）は0.72（95％信頼区間[CI]：0.54～0.97）であった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・5,000～7,500歩/日群では、60歩/分のような比較的遅い歩行ペースでも、全死亡（HR：0.70、95％CI：0.58～0.86）およびCVD死亡（HR：0.68、95％CI：0.47～0.97）のリスク低下が認められた。このリスク低下は、5,000歩未満/日の群で速く歩いた場合と同等であった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・すべての歩数群のうち、最も全死亡およびCVD死亡のリスクが低かったのは7,500～1万歩/日の群であった。このうち、歩行ペースが約100歩/分の場合、全死亡リスクが最も低くなった（HR：0.57、95％CI：0.47～0.69）。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・1万歩以上/日の群においてもリスク低下が認められたが、歩行ペースのさらなる上昇による追加的ベネフィットは低減する傾向がみられた。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">・すべての群において、90～100歩/分程度の歩行ペースが全死亡リスクの低下と関連していた。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　著者らは、5,000歩未満/日の群での歩行ペースの向上が死亡リスク低減につながったことについて、座りがちな被験者は心肺機能が低く、歩行速度が同じでも相対的な運動強度が高くなる可能性があると考察している。こうした知見を踏まえ、たとえば多忙で歩数を稼げない人は日常の歩行速度を上げることで、高齢で速い動作が難しい人は自身のペースで1日当たりの歩数を確保することで、それぞれ十分な健康効果を得られることが示唆された。</span></font>",
       "pmid": null,
-      "updated_at": "2026-10-05 04:36:12"
+      "updated_at": "2026-10-05 04:38:42"
     },
     {
       "id": 71,
