@@ -1,6 +1,81 @@
 {
-  "exported_at": "2026-11-05T07:16:31.985Z",
+  "exported_at": "2026-11-05T07:25:41.854Z",
   "papers": [
+    {
+      "id": 82,
+      "title": "Digital Outreach to Improve Statin Refills in Patients With Low Statin Adherence: The ADHERE-ASCVD Randomized Clinical Trial",
+      "title_ja": "低アドヒアランス患者に対するスタチン服薬継続のためのデジタルアウトリーチ：ADHERE-ASCVD無作為化臨床試験",
+      "journal": "JAMA",
+      "year": 2026,
+      "authors": "Bhatt AS, Liu VX, Sun B, et al.",
+      "tags": [
+        "RCT",
+        "脂質異常症",
+        "心臓",
+        "生活習慣",
+        "スタチン"
+      ],
+      "abstract_en": "IMPORTANCE Statin nonadherence is a leading, addressable driver of preventable cardiovascular events. Although health systems routinely use outreach to promote preventive care, most strategies are static and lack evidence from randomized clinical trials.\nOBJECTIVE To determine whether an adaptive, sequential digital outreach strategy improves short-term statin refill vs usual communication among adults with established atherosclerotic cardiovascular disease (ASCVD) or high ASCVD risk and recent nonadherence within a rapidly implemented, health system–embedded randomized clinical trial.\nDESIGN, SETTING, AND PARTICIPANTS Pragmatic, health system–embedded, prospective randomized open blinded end point (PROBE) clinical trial using a 2-stage sequential, multiple assignment, randomized trial (SMART) design. The trial was conducted via Kaiser Permanente Northern California, an integrated health care delivery system serving more than 4.6 million members. Eligible participants were adults 18 years or older with established ASCVD or high ASCVD risk, recent statin nonadherence, and eligibility for all study communication modalities.\nINTERVENTIONS Participants were randomized 1:1:1:1 to receive secure portal messaging, SMS/text messaging, nonsecure email, or usual communication. Initial nonresponders within 14 days underwent prespecified second-stage randomization to repeat the same outreach, switch communication modality, or receive usual communication.\nMAIN OUTCOMES AND MEASURES Rates of 14-day statin refill following each randomization, with 28-day follow-up.\nRESULTS Among 20 604 participants (mean [SD] age, 54.8 [9.0] years; 40.9% female; 27.8% Asian, 10.9% Black, 33.6% Hispanic; 15.3% with established ASCVD), initial digital outreach increased 14-day statin refill vs usual communication (14.4% vs 12.0%; adjusted risk difference, 2.3 percentage points [95% CI, 1.3-3.4]; adjusted risk ratio, 1.20 [95% CI, 1.10-1.30]). Among initial nonresponders, second-stage outreach further increased refill (13.0% vs 10.4%; adjusted risk difference, 2.5 percentage points [95% CI, 1.3-3.7]; adjusted risk ratio, 1.25 [95% CI, 1.11-1.39]). Switching communication modalities did not improve refill vs repeating the same modality (13.2% vs 12.5%; adjusted risk ratio, 1.06 [95% CI, 0.94-1.17]). Cumulative statin refill through 28 days was higher in those receiving any digital outreach vs usual communication (24.9% vs 21.2%; adjusted hazard ratio, 1.21 [95% CI, 1.13-1.30]). Results were consistent across prespecified subgroups.\nCONCLUSIONS AND RELEVANCE Among adults with a statin indication and recent statin nonadherence, adaptive outreach improved short-term refill vs usual communication. A second outreach produced additional gains among initial nonresponders, although switching communication modalities provided no additional benefit. These findings support adaptive, sequential health system outreach strategies to improve cardiovascular prevention when integrated into population health programs.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "重要性",
+          "label_en": "IMPORTANCE",
+          "content_en": "Statin nonadherence is a leading, addressable driver of preventable cardiovascular events. Although health systems routinely use outreach to promote preventive care, most strategies are static and lack evidence from randomized clinical trials.",
+          "content": "スタチンの服薬不遵守は、予防可能な心血管イベントの主要かつ対処可能な要因である。医療システムは予防ケアを促進するために定期的にアウトリーチ（働きかけ）を行っているが、その戦略のほとんどは静的であり、無作為化臨床試験からのエビデンスを欠いている。"
+        },
+        {
+          "label": "目的",
+          "label_en": "OBJECTIVE",
+          "content_en": "To determine whether an adaptive, sequential digital outreach strategy improves short-term statin refill vs usual communication among adults with established atherosclerotic cardiovascular disease (ASCVD) or high ASCVD risk and recent nonadherence within a rapidly implemented, health system–embedded randomized clinical trial.",
+          "content": "迅速に実施された医療システム組み込み型の無作為化臨床試験において、適応的な逐次的デジタルアウトリーチ戦略が、確立されたアテローム動脈硬化性心血管疾患（ASCVD）またはASCVD高リスクを有し、最近の服薬不遵守がある成人において、通常のコミュニケーションと比較して短期的なスタチン処方再充填を改善するかどうかを明らかにする。"
+        },
+        {
+          "label": "デザイン、設定、参加者",
+          "label_en": "DESIGN, SETTING, AND PARTICIPANTS",
+          "content_en": "Pragmatic, health system–embedded, prospective randomized open blinded end point (PROBE) clinical trial using a 2-stage sequential, multiple assignment, randomized trial (SMART) design. The trial was conducted via Kaiser Permanente Northern California, an integrated health care delivery system serving more than 4.6 million members. Eligible participants were adults 18 years or older with established ASCVD or high ASCVD risk, recent statin nonadherence, and eligibility for all study communication modalities.",
+          "content": "2段階の逐次的・複数割り当て無作為化試験（SMART）デザインを用いた、実用的かつ医療システム組み込み型のプロスペクティブな無作為化非盲検評価項目（PROBE）臨床試験。本試験は、460万人以上の加入者にサービスを提供する統合医療提供システムであるカイザー・パーマネンテ北カリフォルニアを通じて実施された。適格な参加者は、確立されたASCVDまたはASCVD高リスクを有し、最近スタチンの服薬不遵守があり、かつすべての試験用コミュニケーション手段を受ける資格のある18歳以上の成人であった。"
+        },
+        {
+          "label": "介入",
+          "label_en": "INTERVENTIONS",
+          "content_en": "Participants were randomized 1:1:1:1 to receive secure portal messaging, SMS/text messaging, nonsecure email, or usual communication. Initial nonresponders within 14 days underwent prespecified second-stage randomization to repeat the same outreach, switch communication modality, or receive usual communication.",
+          "content": "参加者は、セキュアなポータルメッセージ、SMS/テキストメッセージ、非セキュアな電子メール、または通常のコミュニケーションを受けるように1:1:1:1で無作為に割り当てられた。14日以内に反応しなかった初回非反応者は、あらかじめ規定された第2段階の無作為割り当てを受け、同じアウトリーチの反復、通信手段の切り替え、または通常のコミュニケーションを受けることとなった。"
+        },
+        {
+          "label": "主要評価項目および測定尺度",
+          "label_en": "MAIN OUTCOMES AND MEASURES",
+          "content_en": "Rates of 14-day statin refill following each randomization, with 28-day follow-up.",
+          "content": "各無作為割り当て後の14日間のスタチン処方再充填率（28日間の追跡調査を含む）。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "Among 20 604 participants (mean [SD] age, 54.8 [9.0] years; 40.9% female; 27.8% Asian, 10.9% Black, 33.6% Hispanic; 15.3% with established ASCVD), initial digital outreach increased 14-day statin refill vs usual communication (14.4% vs 12.0%; adjusted risk difference, 2.3 percentage points [95% CI, 1.3-3.4]; adjusted risk ratio, 1.20 [95% CI, 1.10-1.30]). Among initial nonresponders, second-stage outreach further increased refill (13.0% vs 10.4%; adjusted risk difference, 2.5 percentage points [95% CI, 1.3-3.7]; adjusted risk ratio, 1.25 [95% CI, 1.11-1.39]). Switching communication modalities did not improve refill vs repeating the same modality (13.2% vs 12.5%; adjusted risk ratio, 1.06 [95% CI, 0.94-1.17]). Cumulative statin refill through 28 days was higher in those receiving any digital outreach vs usual communication (24.9% vs 21.2%; adjusted hazard ratio, 1.21 [95% CI, 1.13-1.30]). Results were consistent across prespecified subgroups.",
+          "content": "20,604名の参加者（平均[SD]年齢54.8[9.0]歳、女性40.9%、アジア系27.8%、黒人10.9%、ヒスパニック33.6%、確立されたASCVDを有する者15.3%）において、初期のデジタルアウトリーチは、通常のコミュニケーションと比較して14日間のスタチン処方再充填率を増加させた（14.4%対12.0%、調整リスク差2.3パーセントポイント[95% CI, 1.3-3.4]、調整リスク比1.20[95% CI, 1.10-1.30]）。初回非反応者の中で、第2段階のアウトリーチは再充填率をさらに増加させた（13.0%対10.4%、調整リスク差2.5パーセントポイント[95% CI, 1.3-3.7]、調整リスク比1.25[95% CI, 1.11-1.39]）。通信手段の切り替えは、同じ手段を繰り返すことと比較して再充填率を改善しなかった（13.2%対12.5%、調整リスク比1.06[95% CI, 0.94-1.17]）。28日までの累積スタチン処方再充填率は、何らかのデジタルアウトリーチを受けた群の方が、通常のコミュニケーションを受けた群よりも高かった（24.9%対21.2%、調整ハザード比1.21[95% CI, 1.13-1.30]）。結果はあらかじめ規定されたすべてのサブグループにおいて一貫していた。"
+        },
+        {
+          "label": "結論と妥当性",
+          "label_en": "CONCLUSIONS AND RELEVANCE",
+          "content_en": "Among adults with a statin indication and recent statin nonadherence, adaptive outreach improved short-term refill vs usual communication. A second outreach produced additional gains among initial nonresponders, although switching communication modalities provided no additional benefit. These findings support adaptive, sequential health system outreach strategies to improve cardiovascular prevention when integrated into population health programs.",
+          "content": "スタチン適応があり最近スタチンの服薬不遵守があった成人において、適応的なアウトリーチは通常のコミュニケーションと比較して短期的な再充填率を改善した。2回目のアウトリーチは初回非反応者の間でさらなる利益をもたらしたが、通信手段を切り替えても追加の利益は得られなかった。これらの知見は、集団健康プログラムに統合された場合に、心血管疾患の予防を改善するための適応的かつ逐次的な医療システムのアウトリーチ戦略を支持するものである。"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "ASCVDが確定している、またはASCVDリスクが高く、最近のスタチン服薬アドヒアランス（直近12ヶ月で80%未満）が不良な成人（n=20,604）",
+        "I": "適応的・逐次的なデジタルアウトリーチ（セキュアポータルメッセージ、SMS、非セキュアメール）",
+        "C": "通常コミュニケーション（介入なしの日常的な pharmacy refill reminder）",
+        "O": "14日間のスタチン再処方率：デジタルアウトリーチ群14.4% vs 通常群12.0%（調整リスク差 2.3%, 95% CI 1.3-3.4, p<0.05）",
+        "NNT": 43.5,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-11-05 07:25:04"
+    },
     {
       "id": 81,
       "title": "Conversational diagnostic artificial intelligence in ambulatory primary care: a prospective feasibility study",
@@ -59,9 +134,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<p style=\"border: 0px; vertical-align: baseline; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">　人工知能（AI）ベースのシステムは、プライマリケアに従事する医師による患者ケアの支援に有望であることが示唆されている。米国・ベス・イスラエル・ディーコネス医療センターのPeter G. Brodeur氏らは、実際のプライマリケアの緊急受診予約時における、対話型AIシステムによる臨床的対話の安全性および質を評価した。その結果、さらなる研究が必要ではあるものの、プライマリケア受診における対話型AI活用の実現可能性が示され、臨床応用へとつなげるための重要な一歩が得られた。Lancet誌オンライン版2026年10月8日号掲載の報告。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">緊急受診予約患者を対象、対話型AI活用の安全性および質を評価</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　本検討は、ベス・イスラエル・ディーコネス医療センター傘下のアカデミックなプライマリケア施設で行われた前向き単施設・単群実現可能性試験である。研究グループは、先行する「Articulate Medical Intelligence Explorer：AMIE」に関する実験的研究を踏まえ、実際の臨床場面における受診前チャットボットを用いた試験を実施した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　対象は、単一の主訴でプライマリケアの緊急受診（対面または遠隔診療）を予約し、診療所のトリアージスタッフによって救急医療は不要と判断された18歳以上の英語を話す患者とした。受診の最長5日前からAMIEとの対話を行ってもらった。AMIEとの対話および体験インタビューに参加した患者には最大50米ドルが提供された。参加募集は最大200例または対話が100件完了するまで行われた。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　医師である安全性監督者がすべての対話をモニタリングし、事前に定められた安全基準に基づく介入の訓練を受けた。AMIEによる対話記録（トランスクリプト）およびサマリーは、患者の受診前にプライマリケア医に共有された。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主要評価項目は、監督者が「安全上の理由から対話の停止」とした対話の件数、臨床評価者により評価されたAMIEの対話の質、またサーベイに基づく患者およびプライマリケア医の体験とした。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　AMIEによる対話は、臨床評価者によって87～100％のケースで（17の評価項目について）、患者からは48～96％の割合で（16の評価項目について）、好意的に評価された。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">ハルシネーションの報告は1件、患者も医師も高評価</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　2025年4～11月に114例が登録され、98例がAMIEとの対話およびプライマリケア医の受診の両方を完了した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　安全上の理由による対話の停止は発生しなかった。安全性監督者は、1件のハルシネーション（AIのもっともらしい嘘）に気付き、5件の対話に臨床的情報を追加した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　AIに対する患者の態度は、AMIEとの対話後に改善し、受診後も維持された。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　プライマリケア医は、98例のうち60例について事後評価を完了した。そのうち44例について受診前にAMIEのトランスクリプトを評価していた。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　プライマリケア医は、44例のうち33例でAMIEが診療の準備に役立ったとした。また44例のうち25例では、自身の診療行動を変化させた可能性があると報告した。</span></font>",
       "pmid": null,
-      "updated_at": "2026-11-05 07:15:10"
+      "updated_at": "2026-11-05 07:22:30"
     },
     {
       "id": 80,
