@@ -1,6 +1,67 @@
 {
-  "exported_at": "2026-11-12T07:26:29.496Z",
+  "exported_at": "2026-11-12T07:27:48.324Z",
   "papers": [
+    {
+      "id": 85,
+      "title": "Recombinant shingles vaccination and the risk of cardiovascular events",
+      "title_ja": "組換え帯状疱疹ワクチン接種と心血管イベントリスク",
+      "journal": "Nature Medicine",
+      "year": 2026,
+      "authors": "Corsi-Zuelli F, Li F, Upthegrove R, Todd JA, Raman B, Harrison PJ, Taquet M.",
+      "tags": [
+        "コホート研究",
+        "冠動脈疾患",
+        "心臓"
+      ],
+      "abstract_en": "The recombinant herpes zoster (shingles) vaccine may reduce risks of cardiovascular disease. However, existing studies have compared vaccine recipients with non-recipients and, thus, are susceptible to confounding.\n\nTo mitigate these biases, we conducted a natural experiment created by the rapid transition from the live attenuated to the recombinant shingles vaccine in the United States.\n\nWe compared incidences of a composite cardiovascular endpoint (ischemic heart disease, heart failure or ischemic stroke) among adults aged ≥60 years vaccinated immediately before versus immediately after this transition.\n\nThe recombinant vaccine was associated with a 9% decrease in cardiovascular burden over 7 years (restricted mean time lost (RMTL) ratio = 0.91, 95% confidence interval (CI): 0.88–0.95). The association attenuated over time and was significant for ischemic heart disease (10% decrease in burden; RMTL ratio = 0.90, 95% CI: 0.87–0.94) and heart failure (12% decrease in burden; RMTL ratio = 0.88, 95% CI: 0.83–0.93) in both sexes and ischemic stroke in males (12% decrease; RMTL ratio = 0.88, 95% CI: 0.78–0.98). An association was also seen for atrial fibrillation (7% decrease in burden; RMTL = 0.93, 95% CI: 0.88–0.98) but not other cardiac, peripheral and cerebrovascular outcomes. Results were consistent in secondary analyses.\n\nThese results justify clinical trials and mechanistic studies to investigate potential cardioprotective effects of shingles vaccines.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Importance",
+          "content_en": "The recombinant herpes zoster (shingles) vaccine may reduce risks of cardiovascular disease. However, existing studies have compared vaccine recipients with non-recipients and, thus, are susceptible to confounding.",
+          "content": "組換え帯状疱疹（帯状疱疹）ワクチンは、心血管疾患のリスクを低下させる可能性がある。しかし、既存の研究ではワクチン接種者と非接種者を比較しており、そのため交絡の影響を受けやすい。"
+        },
+        {
+          "label": "目的",
+          "label_en": "Objective",
+          "content_en": "To mitigate these biases, we conducted a natural experiment created by the rapid transition from the live attenuated to the recombinant shingles vaccine in the United States.",
+          "content": "これらのバイアスを軽減するため、我々は米国における生ワクチンから組換え帯状疱疹ワクチンへの急速な移行によって生じた自然実験を実施した。"
+        },
+        {
+          "label": "研究デザイン、設定、および参加者",
+          "label_en": "Design, Setting, and Participants",
+          "content_en": "We compared incidences of a composite cardiovascular endpoint (ischemic heart disease, heart failure or ischemic stroke) among adults aged ≥60 years vaccinated immediately before versus immediately after this transition.",
+          "content": "我々は、この移行の直前と直後に接種を受けた60歳以上の成人を対象に、心血管複合エンドポイント（虚血性心疾患、心不全、または虚血性脳卒中）の発生率を比較した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "The recombinant vaccine was associated with a 9% decrease in cardiovascular burden over 7 years (restricted mean time lost (RMTL) ratio = 0.91, 95% confidence interval (CI): 0.88–0.95). The association attenuated over time and was significant for ischemic heart disease (10% decrease in burden; RMTL ratio = 0.90, 95% CI: 0.87–0.94) and heart failure (12% decrease in burden; RMTL ratio = 0.88, 95% CI: 0.83–0.93) in both sexes and ischemic stroke in males (12% decrease; RMTL ratio = 0.88, 95% CI: 0.78–0.98). An association was also seen for atrial fibrillation (7% decrease in burden; RMTL = 0.93, 95% CI: 0.88–0.98) but not other cardiac, peripheral and cerebrovascular outcomes. Results were consistent in secondary analyses.",
+          "content": "組換えワクチンは、7年間にわたる心血管負荷の9%の減少と関連していた（制限平均生存期間喪失（RMTL）比 = 0.91、95%信頼区間（CI）: 0.88–0.95）。この関連は時間の経過とともに減弱したが、虚血性心疾患（負荷の10%減少；RMTL比 = 0.90、95% CI: 0.87–0.94）および心不全（負荷の12%減少；RMTL比 = 0.88、95% CI: 0.83–0.93）については両性で有意であり、虚血性脳卒中については男性で有意であった（12%減少；RMTL比 = 0.88、95% CI: 0.78–0.98）。心房細動についても関連が見られたが（負荷の7%減少；RMTL = 0.93、95% CI: 0.88–0.98）、その他の心臓、末梢、脳血管疾患の転帰には見られなかった。結果は二次解析においても一貫していた。"
+        },
+        {
+          "label": "結論と妥当性",
+          "label_en": "Conclusions and Relevance",
+          "content_en": "These results justify clinical trials and mechanistic studies to investigate potential cardioprotective effects of shingles vaccines.",
+          "content": "これらの結果は、帯状疱疹ワクチンの潜在的な心臓保護効果を調査するための臨床試験および機序研究を正当化するものである。"
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "60歳以上の成人（帯状疱疹ワクチン接種者）",
+        "E": "組換え帯状疱疹ワクチン（2018年4-9月接種群）",
+        "C": "生帯状疱疹ワクチン（2017年4-9月接種群）",
+        "O": "心血管複合エンドポイント（虚血性心疾患、心不全、虚血性脳卒中）の発生率（RMTL比=0.91, 95% CI: 0.88-0.95, P=3.2×10^-7）",
+        "NNT": null,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42649256",
+      "updated_at": "2026-11-12 07:27:46"
+    },
     {
       "id": 84,
       "title": "Dipeptidyl Peptidase 4 Inhibition for Prophylaxis of Acute Graft-versus-Host Disease",
@@ -55,9 +116,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font><div><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">　DPP-4阻害薬シタグリプチンをタクロリムスおよびシロリムスと併用することにより、骨髄破壊的同種造血幹細胞移植（allo-HSCT）後100日目までのGradeII～IVの急性移植片対宿主病（GVHD）の発生が減少することが明らかとなった。米国・インディアナ大学のSherif S. Farag氏らが、医師主導の非無作為化第II相臨床試験の結果を報告した。DPP-4はT細胞に発現する膜貫通型受容体で、CD26としても知られ、T細胞活性化における共刺激分子としての役割を有している。マウスモデルでは、CD26の発現低下によりGVHDが予防され移植片対腫瘍効果が維持されることが示されているが、シタグリプチンによるDPP-4阻害により、allo-HSCT後の急性GVHDが予防されるかどうかは不明であった。NEJM誌2021年1月7日号掲載の報告。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">タクロリムス＋シロリムスに、シタグリプチンを移植前日から2週間併用</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究グループは、18～60歳で急性骨髄性白血病、急性リンパ芽球性白血病、骨髄異形成症候群（国際予後判定システム改訂版でスコアが3以上）または慢性骨髄性白血病（2レジメン以上のチロシンキナーゼ阻害薬に抵抗性など）の患者を対象に、骨髄破壊的前処置療法後に末梢血幹細胞移植を行った。急性GVHDの予防として、移植3日前よりタクロリムス（0.02mg/kg/日）およびシロリムス（4mg/日）の投与を開始し、GVHDを認めない場合は100日目より漸減し約180日で中止した。また、シタグリプチン（12時間ごとに600mgを経口投与）を移植前日から移植後14日目まで投与した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主要評価項目は、移植後100日目までのGradeII～IVの急性GVHDの発生であった。登録期間は2016年1月～2018年11月で、2019年10月1日まで追跡調査を行った。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">移植後100日目までのGradeII～IV急性GVHD発生率は5％</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　評価対象症例は36例（年齢中央値46歳、範囲20～59歳）で、血縁者または非血縁者ドナーから移植を受けた。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　移植後100日目までに急性GVHDの発生を認めたのは、36例中2例であった。GradeII～IVのGVHD発生率は5％（95％信頼区間[CI]：1～16）、GradeIIIまたはIVのGVHD発生率は3％（95％CI：0～12）であった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　1年非再発死亡は認められなかった。再発の1年累積発生率は26％（95％CI：13～41）、慢性GVHDの1年累積発生率は37％（95％CI：22～53）であり、1年無GVHD/再発生存率は46％（95％CI：29～62）であった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　有害事象については、allo-HSCTを受けている患者にみられるものと同様であった。</span></font></div></div>",
       "pmid": "33406328",
-      "updated_at": "2026-11-12 07:26:27"
+      "updated_at": "2026-11-12 07:26:57"
     },
     {
       "id": 83,
