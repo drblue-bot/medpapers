@@ -1,6 +1,64 @@
 {
-  "exported_at": "2026-11-09T08:09:31.509Z",
+  "exported_at": "2026-11-12T07:26:29.496Z",
   "papers": [
+    {
+      "id": 84,
+      "title": "Dipeptidyl Peptidase 4 Inhibition for Prophylaxis of Acute Graft-versus-Host Disease",
+      "title_ja": "DPP-4阻害薬による急性移植片対宿主病の予防効果",
+      "journal": "The New England Journal of Medicine",
+      "year": 2021,
+      "authors": "Farag SS, Abu Zaid M, Schwartz JE, et al.",
+      "tags": [
+        "症例シリーズ",
+        "血液",
+        "血液",
+        "薬物療法",
+        "DPP4阻害薬",
+        "免疫抑制薬"
+      ],
+      "abstract_en": "BACKGROUND\nDipeptidyl peptidase 4 (DPP-4; also known as CD26), a transmembrane receptor expressed on T cells, has a costimulatory function in activating T cells. In a mouse model, down-regulation of CD26 prevented graft-versus-host disease (GVHD) but preserved graft-versus-tumor effects. Whether inhibition of DPP-4 with sitagliptin may prevent acute GVHD after allogeneic stem-cell transplantation is not known.\n\nMETHODS\nWe conducted a two-stage, phase 2 clinical trial to test whether sitagliptin plus tacrolimus and sirolimus would reduce the incidence of grade II to IV acute GVHD from 30% to no more than 15% by day 100. Patients received myeloablative conditioning followed by mobilized peripheral-blood stem-cell transplants. Sitagliptin was given orally at a dose of 600 mg every 12 hours starting the day before transplantation until day 14 after transplantation.\n\nRESULTS\nA total of 36 patients who could be evaluated, with a median age of 46 years (range, 20 to 59), received transplants from matched related or unrelated donors. Acute GVHD occurred in 2 of 36 patients by day 100; the incidence of grade II to IV GVHD was 5% (95% confidence interval [CI], 1 to 16), and the incidence of grade III or IV GVHD was 3% (95% CI, 0 to 12). Nonrelapse mortality was zero at 1 year. The 1-year cumulative incidences of relapse and chronic GVHD were 26% (95% CI, 13 to 41) and 37% (95% CI, 22 to 53), respectively. GVHD-free, relapse-free survival was 46% (95% CI, 29 to 62) at 1 year. Toxic effects were similar to those seen in patients undergoing allogeneic stem-cell transplantation.\n\nCONCLUSIONS\nIn this nonrandomized trial, sitagliptin in combination with tacrolimus and sirolimus resulted in a low incidence of grade II to IV acute GVHD by day 100 after myeloablative allogeneic hematopoietic stem-cell transplantation. (Funded by the National Heart, Lung, and Blood Institute; ClinicalTrials.gov number, NCT02683525.)",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "BACKGROUND",
+          "content_en": "Dipeptidyl peptidase 4 (DPP-4; also known as CD26), a transmembrane receptor expressed on T cells, has a costimulatory function in activating T cells. In a mouse model, down-regulation of CD26 prevented graft-versus-host disease (GVHD) but preserved graft-versus-tumor effects. Whether inhibition of DPP-4 with sitagliptin may prevent acute GVHD after allogeneic stem-cell transplantation is not known.",
+          "content": "ジペプチジルペプチダーゼ4（DPP-4；CD26としても知られる）は、T細胞上に発現する膜貫通型受容体であり、T細胞を活性化させる共刺激機能を持つ。マウスモデルにおいて、CD26のダウンレギュレーションは移植片対宿主病（GVHD）を予防したが、移植片対腫瘍効果は維持された。シタグリプチンによるDPP-4の阻害が同種造血幹細胞移植後の急性GVHDを予防しうるかどうかは知られていない。"
+        },
+        {
+          "label": "方法",
+          "label_en": "METHODS",
+          "content_en": "We conducted a two-stage, phase 2 clinical trial to test whether sitagliptin plus tacrolimus and sirolimus would reduce the incidence of grade II to IV acute GVHD from 30% to no more than 15% by day 100. Patients received myeloablative conditioning followed by mobilized peripheral-blood stem-cell transplants. Sitagliptin was given orally at a dose of 600 mg every 12 hours starting the day before transplantation until day 14 after transplantation.",
+          "content": "我々は、シタグリプチンにタクロリムスおよびシロリムスを併用することで、グレードII〜IVの急性GVHDの発生率を100日目までに30%から15%以下に低減できるかを検証するため、2段階の第2相臨床試験を実施した。患者は骨髄破壊的前処置を受けた後、動員末梢血幹細胞移植を受けた。シタグリプチンは、移植前日から移植後14日まで、600 mgを12時間ごとに経口投与した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "A total of 36 patients who could be evaluated, with a median age of 46 years (range, 20 to 59), received transplants from matched related or unrelated donors. Acute GVHD occurred in 2 of 36 patients by day 100; the incidence of grade II to IV GVHD was 5% (95% confidence interval [CI], 1 to 16), and the incidence of grade III or IV GVHD was 3% (95% CI, 0 to 12). Nonrelapse mortality was zero at 1 year. The 1-year cumulative incidences of relapse and chronic GVHD were 26% (95% CI, 13 to 41) and 37% (95% CI, 22 to 53), respectively. GVHD-free, relapse-free survival was 46% (95% CI, 29 to 62) at 1 year. Toxic effects were similar to those seen in patients undergoing allogeneic stem-cell transplantation.",
+          "content": "評価可能な合計36名の患者（年齢中央値46歳、範囲20〜59歳）が、HLA一致血縁ドナーまたは非血縁ドナーからの移植を受けた。100日目までに急性GVHDは36名中2名に発生した。グレードII〜IVのGVHD発生率は5%（95%信頼区間 [CI]、1〜16）、グレードIIIまたはIVのGVHD発生率は3%（95% CI、0〜12）であった。1年時点の非再発死亡率はゼロであった。再発および慢性GVHDの1年累積発生率は、それぞれ26%（95% CI、13〜41）および37%（95% CI、22〜53）であった。GVHDフリー、かつ再発フリーの生存率は1年時点で46%（95% CI、29〜62）であった。毒性作用は、同種造血幹細胞移植を受ける患者に見られるものと同様であった。"
+        },
+        {
+          "label": "結論",
+          "label_en": "CONCLUSIONS",
+          "content_en": "In this nonrandomized trial, sitagliptin in combination with tacrolimus and sirolimus resulted in a low incidence of grade II to IV acute GVHD by day 100 after myeloablative allogeneic hematopoietic stem-cell transplantation. (Funded by the National Heart, Lung, and Blood Institute; ClinicalTrials.gov number, NCT02683525.)",
+          "content": "この非ランダム化試験において、シタグリプチンとタクロリムスおよびシロリムスの併用は、骨髄破壊的同種造血幹細胞移植後100日目におけるグレードII〜IVの急性GVHDの発生率を低く抑える結果となった。（米国国立心肺血液研究所より資金提供を受け、ClinicalTrials.gov番号はNCT02683525。）"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "骨髄破壊的同種造血幹細胞移植を受ける成人患者",
+        "I": "シタグリプチン（600mgを12時間ごと、移植前日〜14日目まで）＋タクロリムス＋シロリムス",
+        "C": "過去の報告（タクロリムス＋シロリムスなどの標準的予防レジメン、約30%）",
+        "O": "100日目までのグレードII〜IV急性GVHD発生率：5%（95% CI, 1〜16）",
+        "NNT": null,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "33406328",
+      "updated_at": "2026-11-12 07:26:27"
+    },
     {
       "id": 83,
       "title": "Ravulizumab in IgA Nephropathy — Interim Analysis of a Phase 3 Trial",
@@ -54,9 +112,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">CareNetより</font></p><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\"><br></font></p><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">　IgA腎症の成人患者において、ラブリズマブ投与群ではプラセボ群と比較し、34週時の尿蛋白/クレアチニン比（UPCR）を有意に低下させた。英国・レスター大学のJonathan Barratt氏らI CAN Trial Groupが、第III相国際共同無作為化二重盲検プラセボ対照試験「Study of Ravulizumab in Immunoglobulin A Nephropathy：I CAN試験」の事前規定された中間解析の結果を報告した。IgA腎症患者では、補体の活性化が糸球体の炎症を引き起こし、それが血尿、蛋白尿およびネフロン喪失につながる。ラブリズマブは、C5aおよびC5b-9の形成を阻止する補体終末経路阻害薬で、第II相試験においてプラセボと比較し26週時の尿蛋白の有意な減少が認められていた。NEJM誌オンライン版2026年10月23日号掲載の報告。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">34週時の24時間UPCRをプラセボと比較</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　I CAN試験の主コホートの対象は、18歳以上で、腎生検に基づきIgA腎症と確定診断されており、推定糸球体濾過量（eGFR）が30mL/分/1.73m</span><span class=\"FNTsup\" style=\"border: 0px; vertical-align: 4px; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\">2</span><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">以上、かつ24時間UPCRが0.75以上または24時間尿蛋白排泄量が1.0g/日以上で、スクリーニング前3ヵ月以上安定して最大耐量のACE阻害薬および/またはARBの投与を受けている患者であった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究グループは、適格患者をラブリズマブ群またはプラセボ群に1対1の割合で無作為に割り付け、106週間にわたり8週間隔で静脈内投与した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　中間解析の主要評価項目は、34週時点における24時間UPCRのベースラインからの変化率で、試験薬を1回以上投与され、かつ中間解析のデータカットオフ日までに34週時の受診を完了または完了予定の、無作為化されたすべての患者を解析対象集団とした。また、中間解析のデータカットオフ日までに試験薬を1回以上投与されたすべての患者を安全性解析対象集団として、安全性についても評価した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">34週時の24時間UPCRの変化率は、ラブリズマブ群－46.6％、プラセボ群－5.6％</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　2024年5月14日～2025年12月19日に計485例が無作為化された（ラブリズマブ群240例、プラセボ群245例）。このうち、中間解析には352例（各群176例）が組み込まれた。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　24時間UPCRの補正後幾何平均値は、ラブリズマブ群でベースラインでは1.56、34週時では0.83、プラセボ群はそれぞれ1.60および1.48であった。34週時の幾何平均変化率はラブリズマブ群－46.6％、プラセボ群－5.6％であり、ラブリズマブ群がプラセボ群と比較して43.4％低かった（99％信頼区間：30.1～54.2、p＜0.001）。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　有害事象は、ラブリズマブ群で239例中166例（69.5％）、プラセボ群で244例中185例（75.8％）に認められ、重篤な有害事象はそれぞれ4.6％および9.0％に発現した。髄膜炎菌感染症や死亡は報告されなかった。</span></font>",
       "pmid": "42912700",
-      "updated_at": "2026-11-09 08:09:30"
+      "updated_at": "2026-11-09 08:10:36"
     },
     {
       "id": 82,
