@@ -1,6 +1,63 @@
 {
-  "exported_at": "2026-11-18T07:31:08.586Z",
+  "exported_at": "2026-11-19T00:32:55.158Z",
   "papers": [
+    {
+      "id": 87,
+      "title": "Plozasiran for Severe Hypertriglyceridemia and Risk of Pancreatitis",
+      "title_ja": "重症高トリグリセリド血症患者において、Plozasiranはプラセボと比較してトリグリセリド値を低下させ、急性膵炎のリスクを減少させた。",
+      "journal": "The New England Journal of Medicine",
+      "year": 2026,
+      "authors": "Watts GF, Ballantyne CM, Blanco Echevarria A, et al.",
+      "tags": [
+        "RCT",
+        "脂質異常症",
+        "血管",
+        "薬物療法",
+        "siRNA"
+      ],
+      "abstract_en": "BACKGROUND: Severe hypertriglyceridemia is associated with an increased risk of acute pancreatitis. Plozasiran, a small interfering RNA targeting APOC3 messenger RNA, lowers triglyceride levels and potentially mitigates the risk of acute pancreatitis.\n\nMETHODS: In two double-blind, placebo-controlled trials, 757 adults with severe hypertriglyceridemia were randomly assigned in a 2:1 ratio to receive plozasiran (25 mg) or placebo at baseline and at months 3, 6, and 9. These trials had identical designs, end points, and analytic plans. The primary end point was the percent change in the fasting plasma triglyceride level from baseline to month 12. Key secondary end points were the percent change in the fasting triglyceride level from baseline to month 10, a fasting triglyceride level of less than 500 mg per deciliter (5.6 mmol per liter) and less than 150 mg per deciliter (1.7 mmol per liter), the percent change in the fasting serum triglyceride level at month 12 for patients with a baseline triglyceride level of 880 mg per deciliter or greater, and changes in remnant cholesterol and non–HDL cholesterol. A pooled analysis addressed adjudicated acute pancreatitis, incidence, and first-event timing.\n\nRESULTS: At month 12, patients in the plozasiran groups had a median triglyceride level that was lower than the baseline level by 79% and 81% in the two trials. These reductions corresponded to a median difference in the plozasiran groups as compared with the placebo groups (placebo-adjusted change) of −45 percentage points (95% confidence interval [CI], −51 to −38) and −47 percentage points (95% CI, −54 to −39). A triglyceride level of less than 500 mg per deciliter at 12 months was reported in 91% and 93% of the patients in the plozasiran groups and in 51% and 50% of those in the placebo groups (P<0.001). The rates of acute pancreatitis were 1 per 100 patient-years with plozasiran and 5 per 100 patient-years with placebo (rate ratio, 0.22; P=0.008). Adverse events during treatment occurred in 73% of the patients in both the pooled plozasiran and placebo groups.\n\nCONCLUSIONS: Among patients with severe hypertriglyceridemia, the use of plozasiran resulted in lower triglyceride levels and a lower risk of acute pancreatitis than placebo at 12 months. (Funded by Arrowhead Pharmaceuticals; SHASTA-3 ClinicalTrials.gov number, NCT06347003; SHASTA-4, NCT06347016.)",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "BACKGROUND",
+          "content_en": "Severe hypertriglyceridemia is associated with an increased risk of acute pancreatitis. Plozasiran, a small interfering RNA targeting APOC3 messenger RNA, lowers triglyceride levels and potentially mitigates the risk of acute pancreatitis.",
+          "content": "重症高トリグリセリド血症は、急性膵炎のリスク増加と関連している。APOC3メッセンジャーRNAを標的とする低分子干渉RNAであるプロザシラン（Plozasiran）は、トリグリセリド値を低下させ、急性膵炎のリスクを軽減させる可能性がある。"
+        },
+        {
+          "label": "方法",
+          "label_en": "METHODS",
+          "content_en": "In two double-blind, placebo-controlled trials, 757 adults with severe hypertriglyceridemia were randomly assigned in a 2:1 ratio to receive plozasiran (25 mg) or placebo at baseline and at months 3, 6, and 9. These trials had identical designs, end points, and analytic plans. The primary end point was the percent change in the fasting plasma triglyceride level from baseline to month 12. Key secondary end points were the percent change in the fasting triglyceride level from baseline to month 10, a fasting triglyceride level of less than 500 mg per deciliter (5.6 mmol per liter) and less than 150 mg per deciliter (1.7 mmol per liter), the percent change in the fasting serum triglyceride level at month 12 for patients with a baseline triglyceride level of 880 mg per deciliter or greater, and changes in remnant cholesterol and non–HDL cholesterol. A pooled analysis addressed adjudicated acute pancreatitis, incidence, and first-event timing.",
+          "content": "2つの二重盲検プラセボ対照試験において、重症高トリグリセリド血症の成人757人を2:1の比率でランダムに割り付け、ベースライン時、および3、6、9か月時にプロザシラン（25 mg）またはプラセボを投与した。これらの試験は、同一の設計、評価項目、分析計画を有していた。主要評価項目は、ベースラインから12か月後までの空腹時血漿トリグリセリド値のパーセント変化であった。主要な副次評価項目は、ベースラインから10か月後までの空腹時トリグリセリド値のパーセント変化、500 mg/dL（5.6 mmol/L）未満および150 mg/dL（1.7 mmol/L）未満の空腹時トリグリセリド値、ベースラインのトリグリセリド値が880 mg/dL以上の患者における12か月後の空腹時血清トリグリセリド値のパーセント変化、ならびにレムナントコレステロールおよび非HDLコレステロールの変化であった。プール解析では、判定された急性膵炎、その発生率、および初回イベントまでの時間について検討した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "At month 12, patients in the plozasiran groups had a median triglyceride level that was lower than the baseline level by 79% and 81% in the two trials. These reductions corresponded to a median difference in the plozasiran groups as compared with the placebo groups (placebo-adjusted change) of −45 percentage points (95% confidence interval [CI], −51 to −38) and −47 percentage points (95% CI, −54 to −39). A triglyceride level of less than 500 mg per deciliter at 12 months was reported in 91% and 93% of the patients in the plozasiran groups and in 51% and 50% of those in the placebo groups (P<0.001). The rates of acute pancreatitis were 1 per 100 patient-years with plozasiran and 5 per 100 patient-years with placebo (rate ratio, 0.22; P=0.008). Adverse events during treatment occurred in 73% of the patients in both the pooled plozasiran and placebo groups.",
+          "content": "12か月後、プロザシラン群の患者では、トリグリセリドの中央値がベースライン値と比較して、2つの試験でそれぞれ79%および81%低下した。これらの低下は、プラセボ群と比較したプロザシラン群のトリグリセリドの中央値の差（プラセボ調整後の変化）が-45パーセントポイント（95%信頼区間 [CI], -51～-38）および-47パーセントポイント（95% CI, -54～-39）であったことに相当した。12か月時点で500 mg/dL未満のトリグリセリド値は、プロザシラン群の患者の91%および93%、プラセボ群の患者の51%および50%で報告された（P<0.001）。急性膵炎の発生率は、プロザシラン群で100人・年あたり1例、プラセボ群で100人・年あたり5例であった（発生率比 0.22、P=0.008）。治療中の有害事象は、プロザシラン群およびプラセボ群を合わせた両群の患者の73%に発現した。"
+        },
+        {
+          "label": "結論",
+          "label_en": "CONCLUSIONS",
+          "content_en": "Among patients with severe hypertriglyceridemia, the use of plozasiran resulted in lower triglyceride levels and a lower risk of acute pancreatitis than placebo at 12 months. (Funded by Arrowhead Pharmaceuticals; SHASTA-3 ClinicalTrials.gov number, NCT06347003; SHASTA-4, NCT06347016.)",
+          "content": "重症高トリグリセリド血症の患者において、プロザシランの使用は、12か月時点でプラセボと比較して、より低いトリグリセリド値およびより低い急性膵炎リスクをもたらした。（アローヘッド・ファーマシューティカルズ社による資金提供。SHASTA-3 ClinicalTrials.gov登録番号 NCT06347003、SHASTA-4、NCT06347016）"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "重症高トリグリセリド血症を有する成人患者（757例）",
+        "I": "Plozasiran（25mg）皮下投与",
+        "C": "プラセボ",
+        "O": "12か月後のトリグリセリド値変化、急性膵炎発生率（発生率比 0.22, P=0.008）",
+        "NNT": 25,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42981569",
+      "updated_at": "2026-11-19 00:32:53"
+    },
     {
       "id": 86,
       "title": "Discontinuing Statins in Older Adults without Cardiovascular Disease",
@@ -54,9 +111,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">m3より</font><div><span style=\"color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; font-size: small; caret-color: rgb(51, 51, 51);\">スタチン中止は継続に「非劣性」、ただしイベントは中止群で多い</span></div><div><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><strong style=\"font-size: small;\">試験概要：</strong><span style=\"font-size: small;\">心血管疾患の既往がなく、2つ以上の慢性疾患を有する70歳以上の高齢者で、スタチンの中止は継続と比べて、2年間の主要心血管イベントまたは全死亡に関して非劣性だった。ただし、イベントの発生率は中止群で高かった。</span></p><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><strong style=\"font-size: small;\">背景：</strong><span style=\"font-size: small;\">70歳以上の一次予防におけるスタチンの有効性はRCTの裏付けが乏しかったが、2026年8月にプラセボ対照のSTAREE試験で心血管イベントの抑制が示された。一方、すでに服用している多疾患併存の高齢者では、服薬負担や有害事象の観点から減薬が課題となる。しかし、スタチン中止を検証したRCTは、余命が限られた患者381人を対象とした小規模試験（</span><a href=\"https://pubmed.ncbi.nlm.nih.gov/25798575/\" target=\"_blank\" style=\"font-size: small; color: rgb(64, 80, 158); text-decoration-line: none;\">PMID: 25798575</a><span style=\"font-size: small;\">）にとどまっていた。</span></p><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\"><strong>対象・方法：</strong>スイス、オランダ、フランスで実施された国際共同オープンラベルランダム化比較試験。一次予防目的でスタチンを服用している70歳以上、かつ2つ以上の慢性疾患を有する1880人（平均年齢77.5歳、女性46.9％）を、スタチンを含む脂質低下療法の中止群（938人）と継続群（942人）に割り付けた。主要評価項目は非致死性心筋梗塞＋非致死性虚血性脳卒中＋全死亡の複合エンドポイント。2年時点の制限付き平均無イベント生存期間<sup>※</sup>の群間差で評価し、非劣性マージンは－5.2週とした。</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\"><strong>結果：</strong>2年時点の制限付き平均無イベント生存期間の群間差は－2.0週（95％CI －3.7～－0.3、非劣性のP＜0.001）だった。追跡期間中央値103週で、主要評価項目は中止群119人（12.7％）、継続群87人（9.2％）に発生した。重篤な有害事象は43.0％、39.8％に発生した。95％CIの下限（－3.7週）が非劣性マージン（－5.2週）を上回ったため非劣性と判定されたが、上限（－0.3週）も0を下回っており、無イベント期間は中止群に不利な方向だった。</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\"><sup>※</sup>一定期間（本試験では2年）のうち、イベントを起こさずに過ごせた期間の平均。群間差がマイナスであるほど、中止群のイベントのない期間が短いことを示す</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\"><strong>同時発表の論文：</strong><a href=\"https://pubmed.ncbi.nlm.nih.gov/43001742/\" target=\"_blank\" style=\"color: rgb(64, 80, 158); text-decoration-line: none;\">N Engl J Med 2026年11月7日オンライン版（PMID: 43001742）</a></font></p><hr id=\"null\"><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\"><strong>参考情報：</strong>STAREE試験（<a href=\"https://pubmed.ncbi.nlm.nih.gov/42670961/\" target=\"_blank\" style=\"color: rgb(64, 80, 158); text-decoration-line: none;\">N Engl J Med 2026;395:1259-72、PMID: 42670961</a>）</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ ProN W3&quot;, &quot;Hiragino Sans&quot;, ヒラギノ角ゴシック, メイリオ, Meiryo, &quot;ＭＳ Ｐゴシック&quot;, sans-serif; text-decoration-thickness: auto; text-decoration-style: solid;\"><font size=\"2\">オーストラリアの一般診療所で実施した二重盲検RCT。心血管疾患・糖尿病・認知症のない70歳以上の地域住民9971人（平均74.7歳、女性51.9％）を、アトルバスタチン40mg群とプラセボ群に割り付けた。追跡期間中央値5.9年で、主要心血管イベントは減少した（HR 0.70、95％CI 0.61-0.82）。もう一つの主要評価項目である障害のない生存（全死亡・認知症・持続的な身体障害）には差がなかった（HR 0.94、95％CI 0.84-1.05）。筋骨格系・肝胆道系・糖尿病関連の有害事象はアトルバスタチン群で多かった。</font></p></div>",
       "pmid": null,
-      "updated_at": "2026-11-18 07:31:06"
+      "updated_at": "2026-11-19 00:27:18"
     },
     {
       "id": 85,
