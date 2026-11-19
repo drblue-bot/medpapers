@@ -1,6 +1,63 @@
 {
-  "exported_at": "2026-11-19T02:58:20.298Z",
+  "exported_at": "2026-11-19T03:06:49.350Z",
   "papers": [
+    {
+      "id": 90,
+      "title": "Effects of Intensive Blood-Pressure Control in Type 2 Diabetes Mellitus",
+      "title_ja": "2型糖尿病患者における厳格な血圧管理は主要心血管イベントの発生率を低下させない",
+      "journal": "The New England Journal of Medicine",
+      "year": 2010,
+      "authors": "The ACCORD Study Group",
+      "tags": [
+        "RCT",
+        "糖尿病",
+        "心臓",
+        "薬物療法",
+        "利尿薬"
+      ],
+      "abstract_en": "There is no evidence from randomized trials to support a strategy of lowering systolic blood pressure below 135 to 140 mm Hg in persons with type 2 diabetes mellitus. We investigated whether therapy targeting normal systolic pressure (i.e., <120 mm Hg) reduces major cardiovascular events in participants with type 2 diabetes at high risk for cardiovascular events.\n\nA total of 4733 participants with type 2 diabetes were randomly assigned to intensive therapy, targeting a systolic pressure of less than 120 mm Hg, or standard therapy, targeting a systolic pressure of less than 140 mm Hg. The primary composite outcome was nonfatal myocardial infarction, nonfatal stroke, or death from cardiovascular causes. The mean follow-up was 4.7 years.\n\nAfter 1 year, the mean systolic blood pressure was 119.3 mm Hg in the intensive-therapy group and 133.5 mm Hg in the standard-therapy group. The annual rate of the primary outcome was 1.87% in the intensive-therapy group and 2.09% in the standard-therapy group (hazard ratio with intensive therapy, 0.88; 95% confidence interval [CI], 0.73 to 1.06; P=0.20). The annual rates of death from any cause were 1.28% and 1.19% in the two groups, respectively (hazard ratio, 1.07; 95% CI, 0.85 to 1.35; P=0.55). The annual rates of stroke, a prespecified secondary outcome, were 0.32% and 0.53% in the two groups, respectively (hazard ratio, 0.59; 95% CI, 0.39 to 0.89; P=0.01). Serious adverse events attributed to antihypertensive treatment occurred in 77 of the 2362 participants in the intensive-therapy group (3.3%) and 30 of the 2371 participants in the standard-therapy group (1.3%) (P<0.001).\n\nIn patients with type 2 diabetes at high risk for cardiovascular events, targeting a systolic blood pressure of less than 120 mm Hg, as compared with less than 140 mm Hg, did not reduce the rate of a composite outcome of fatal and nonfatal major cardiovascular events. (ClinicalTrials.gov number, NCT00000620.)",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content_en": "There is no evidence from randomized trials to support a strategy of lowering systolic blood pressure below 135 to 140 mm Hg in persons with type 2 diabetes mellitus. We investigated whether therapy targeting normal systolic pressure (i.e., <120 mm Hg) reduces major cardiovascular events in participants with type 2 diabetes at high risk for cardiovascular events.",
+          "content": "2型糖尿病患者において、収縮期血圧を135〜140 mm Hg未満に下げる戦略を支持する無作為化試験からのエビデンスは存在しない。我々は、正常収縮期血圧（すなわち120 mm Hg未満）を目標とする治療が、心血管イベントのリスクが高い2型糖尿病の参加者において、主要な心血管イベントを減少させるかどうかを調査した。"
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content_en": "A total of 4733 participants with type 2 diabetes were randomly assigned to intensive therapy, targeting a systolic pressure of less than 120 mm Hg, or standard therapy, targeting a systolic pressure of less than 140 mm Hg. The primary composite outcome was nonfatal myocardial infarction, nonfatal stroke, or death from cardiovascular causes. The mean follow-up was 4.7 years.",
+          "content": "2型糖尿病の計4733人の参加者を、収縮期血圧120 mm Hg未満を目標とする強化療法、または収縮期血圧140 mm Hg未満を目標とする標準療法に無作為に割り付けた。主要な複合アウトカムは、非致死的心筋梗塞、非致死的脳卒中、または心血管死とした。平均追跡期間は4.7年であった。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "After 1 year, the mean systolic blood pressure was 119.3 mm Hg in the intensive-therapy group and 133.5 mm Hg in the standard-therapy group. The annual rate of the primary outcome was 1.87% in the intensive-therapy group and 2.09% in the standard-therapy group (hazard ratio with intensive therapy, 0.88; 95% confidence interval [CI], 0.73 to 1.06; P=0.20). The annual rates of death from any cause were 1.28% and 1.19% in the two groups, respectively (hazard ratio, 1.07; 95% CI, 0.85 to 1.35; P=0.55). The annual rates of stroke, a prespecified secondary outcome, were 0.32% and 0.53% in the two groups, respectively (hazard ratio, 0.59; 95% CI, 0.39 to 0.89; P=0.01). Serious adverse events attributed to antihypertensive treatment occurred in 77 of the 2362 participants in the intensive-therapy group (3.3%) and 30 of the 2371 participants in the standard-therapy group (1.3%) (P<0.001).",
+          "content": "1年後、平均収縮期血圧は強化療法群で119.3 mm Hg、標準療法群で133.5 mm Hgであった。主要アウトカムの年間発生率は、強化療法群で1.87%、標準療法群で2.09%であった（強化療法のハザード比 0.88、95%信頼区間[CI] 0.73〜1.06、P=0.20）。全死因死亡の年間発生率は両群でそれぞれ1.28%および1.19%であった（ハザード比 1.07、95% CI 0.85〜1.35、P=0.55）。事前に規定された副次アウトカムである脳卒中の年間発生率は、両群でそれぞれ0.32%および0.53%であった（ハザード比 0.59、95% CI 0.39〜0.89、P=0.01）。降圧治療に起因する重篤な有害事象は、強化療法群の2362人の参加者のうち77人（3.3%）、標準療法群の2371人の参加者のうち30人（1.3%）に発生した（P<0.001）。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusions",
+          "content_en": "In patients with type 2 diabetes at high risk for cardiovascular events, targeting a systolic blood pressure of less than 120 mm Hg, as compared with less than 140 mm Hg, did not reduce the rate of a composite outcome of fatal and nonfatal major cardiovascular events. (ClinicalTrials.gov number, NCT00000620.)",
+          "content": "心血管イベントのリスクが高い2型糖尿病患者において、収縮期血圧を140 mm Hg未満に制御することと比較して、120 mm Hg未満を目標とすることは、致死的心血管イベントおよび非致死的心血管イベントの複合アウトカムの発生率を減少させなかった。（ClinicalTrials.gov番号、NCT00000620。）"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "心血管イベントリスクが高い2型糖尿病患者（N=4733）",
+        "I": "収縮期血圧 120 mmHg未満を目標とする強化療法",
+        "C": "収縮期血圧 140 mmHg未満を目標とする標準療法",
+        "O": "非致死的心筋梗塞、非致死的脳卒中、心血管死の複合（HR 0.88; 95% CI 0.73-1.06; P=0.20）",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "20228401",
+      "updated_at": "2026-11-19 03:06:48"
+    },
     {
       "id": 89,
       "title": "Intensive Blood-Pressure Control in Patients with Type 2 Diabetes",
