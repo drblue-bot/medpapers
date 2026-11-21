@@ -1,6 +1,63 @@
 {
-  "exported_at": "2026-11-19T03:06:49.350Z",
+  "exported_at": "2026-11-21T02:15:33.840Z",
   "papers": [
+    {
+      "id": 91,
+      "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
+      "title_ja": "アテローム性動脈硬化症に対するインターロイキン-6阻害薬ziltivekimabの投与は心血管イベントのリスクを低下させない",
+      "journal": "The New England Journal of Medicine",
+      "year": 2026,
+      "authors": "Ridker PM, Lincoff AM, Marx N, et al.",
+      "tags": [
+        "RCT",
+        "冠動脈疾患",
+        "心臓",
+        "薬物療法",
+        "抗炎症薬"
+      ],
+      "abstract_en": "BACKGROUND\nThe inflammatory cytokine interleukin-6 is hypothesized to be a therapeutic target for patients with atherosclerotic cardiovascular disease and chronic kidney disease. Whether neutralizing interleukin-6 levels with ziltivekimab, a monoclonal antibody, reduces the risk of adverse cardiovascular events remains unknown.\n\nMETHODS\nWe conducted a multinational, double-blind, randomized, placebo-controlled trial involving adults with established atherosclerotic cardiovascular disease, chronic kidney disease, and cardiovascular inflammation (defined by a high-sensitivity C-reactive protein [CRP] level of ≥2 mg per liter). Patients were randomly assigned in a 1:1 ratio to receive subcutaneous ziltivekimab (15 mg once monthly) or placebo. The primary efficacy end point was a 3-point major adverse cardiovascular event (MACE). This composite end point included death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke.\n\nRESULTS\nA total of 6376 patients were included in the full analysis population: 3184 were assigned to receive ziltivekimab and 3192 to receive placebo. The mean age of the patients was 69.4 years, and 27.5% were women. At 24 months, the between-group difference in the median percent change in the levels of inflammatory biomarkers among patients receiving ziltivekimab as compared with those receiving placebo was −76 percentage points for free interleukin-6 and −64 percentage points for high-sensitivity CRP. During a median follow-up of 33 months, a primary end-point event occurred in 561 patients (17.6%) in the ziltivekimab group and in 565 patients (17.7%) in the placebo group (hazard ratio, 0.99; 95% confidence interval, 0.88 to 1.11; P=0.84). Serious adverse events occurred in 54.6% of the patients in the ziltivekimab group and in 54.8% of those in the placebo group; serious infections occurred in 20.4% and 17.9%, respectively.\n\nCONCLUSIONS\nAmong patients with atherosclerotic cardiovascular disease, chronic kidney disease, and cardiovascular inflammation, a strategy of lowering interleukin-6 levels with ziltivekimab did not result in a lower risk of cardiovascular events than placebo. (Funded by Novo Nordisk; ZEUS ClinicalTrials.gov number, NCT05021835.)",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "BACKGROUND",
+          "content_en": "The inflammatory cytokine interleukin-6 is hypothesized to be a therapeutic target for patients with atherosclerotic cardiovascular disease and chronic kidney disease. Whether neutralizing interleukin-6 levels with ziltivekimab, a monoclonal antibody, reduces the risk of adverse cardiovascular events remains unknown.",
+          "content": "炎症性サイトカインであるインターロイキン6は、アテローム性動脈硬化性心血管疾患および慢性腎臓病の患者に対する治療標的であると仮説が立てられている。モノクローナル抗体であるジルチベキシマブ（ziltivekimab）を用いてインターロイキン6値を中和することが、有害な心血管イベントのリスクを低減するかどうかは不明である。"
+        },
+        {
+          "label": "方法",
+          "label_en": "METHODS",
+          "content_en": "We conducted a multinational, double-blind, randomized, placebo-controlled trial involving adults with established atherosclerotic cardiovascular disease, chronic kidney disease, and cardiovascular inflammation (defined by a high-sensitivity C-reactive protein [CRP] level of ≥2 mg per liter). Patients were randomly assigned in a 1:1 ratio to receive subcutaneous ziltivekimab (15 mg once monthly) or placebo. The primary efficacy end point was a 3-point major adverse cardiovascular event (MACE). This composite end point included death from cardiovascular causes, nonfatal myocardial infarction, or nonfatal stroke.",
+          "content": "我々は、確立されたアテローム性動脈硬化性心血管疾患、慢性腎臓病、および心血管炎症（高感度C反応性タンパク［CRP］値が2 mg/L以上と定義）を有する成人を対象とした、多国籍、二重盲検、ランダム化、プラセボ対照試験を実施した。患者は1対1の割合で、皮下投与のジルチベキシマブ（15 mgを月1回）またはプラセボを投与される群にランダムに割り付けられた。主要有効性評価項目は3点主要有害心血管イベント（MACE）とした。この複合評価項目には、心血管死、非致死性心筋梗塞、または非致死性脳卒中が含まれた。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "A total of 6376 patients were included in the full analysis population: 3184 were assigned to receive ziltivekimab and 3192 to receive placebo. The mean age of the patients was 69.4 years, and 27.5% were women. At 24 months, the between-group difference in the median percent change in the levels of inflammatory biomarkers among patients receiving ziltivekimab as compared with those receiving placebo was −76 percentage points for free interleukin-6 and −64 percentage points for high-sensitivity CRP. During a median follow-up of 33 months, a primary end-point event occurred in 561 patients (17.6%) in the ziltivekimab group and in 565 patients (17.7%) in the placebo group (hazard ratio, 0.99; 95% confidence interval, 0.88 to 1.11; P=0.84). Serious adverse events occurred in 54.6% of the patients in the ziltivekimab group and in 54.8% of those in the placebo group; serious infections occurred in 20.4% and 17.9%, respectively.",
+          "content": "合計6376名の患者が全解析対象集団に含まれ、そのうち3184名がジルチベキシマブ群に、3192名がプラセボ群に割り付けられた。患者の平均年齢は69.4歳であり、27.5%が女性であった。24ヶ月の時点で、ジルチベキシマブ投与患者とプラセボ投与患者との間での、炎症性バイオマーカー値の投与開始時からの変化率の中央値の群間差は、遊離インターロイキン6で－76パーセントポイント、高感度CRPで－64パーセントポイントであった。追跡期間中央値33ヶ月の間に、主要評価項目のイベントはジルチベキシマブ群で561名（17.6%）、プラセボ群で565名（17.7%）に発生した（ハザード比 0.99、95%信頼区間 0.88～1.11、P=0.84）。重篤な有害事象はジルチベキシマブ群の患者の54.6%、プラセボ群の54.8%に発生し、重篤な感染症はそれぞれ20.4%および17.9%に発生した。"
+        },
+        {
+          "label": "結論",
+          "label_en": "CONCLUSIONS",
+          "content_en": "Among patients with atherosclerotic cardiovascular disease, chronic kidney disease, and cardiovascular inflammation, a strategy of lowering interleukin-6 levels with ziltivekimab did not result in a lower risk of cardiovascular events than placebo. (Funded by Novo Nordisk; ZEUS ClinicalTrials.gov number, NCT05021835.)",
+          "content": "アテローム性動脈硬化性心血管疾患、慢性腎臓病、および心血管炎症を有する患者において、ジルチベキシマブを用いてインターロイキン6値を低下させる戦略は、プラセボと比較して心血管イベントのリスク低下には至らなかった。（ノボ ノルディスク社が資金提供、ZEUS ClinicalTrials.gov番号：NCT05021835）"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "アテローム性心血管疾患、慢性腎臓病、および高感度CRP≧2mg/Lの炎症を有する成人",
+        "I": "ziltivekimab（15mg月1回皮下投与）",
+        "C": "プラセボ",
+        "O": "3点MACE発生率（17.6% vs 17.7%, HR 0.99, 95% CI 0.88-1.11, P=0.84）",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "43001751",
+      "updated_at": "2026-11-21 02:15:32"
+    },
     {
       "id": 90,
       "title": "Effects of Intensive Blood-Pressure Control in Type 2 Diabetes Mellitus",
@@ -54,9 +111,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">m3より</font><div><font size=\"2\"><br></font></div><div><p style=\"margin-bottom: 1rem; line-height: 1.75;\"><font size=\"2\">　脳梗塞後の血圧はどこまで下げるべきか――。ブラジル・Hospital Israelita Albert EinsteinのGisele Sampaio Silva氏らは、脳梗塞または一過性脳虚血発作（TIA）の既往がある患者で、収縮期血圧120mmHg未満を目標とする厳格降圧が、140mmHg未満を目標とする標準的な降圧（日米欧ガイドラインの慢性期目標130mmHg未満より緩い目標）よりも主要心血管イベントを21％減らしたとするOPTIMAL-STROKE試験の結果を、米国心臓協会学術集会（AHA2026、11/6-9、米シカゴ）で発表し、N Engl J Med誌に同時掲載した（参考「<a href=\"https://www.m3.com/clinical/news/1367712\" target=\"_top\" style=\"color: rgb(64, 80, 158); text-decoration-line: none;\">脳梗塞後の厳格vs標準降圧／非心原性脳梗塞asundexian、FRSリスク層別解析</a>」）。今年、日米欧の最新ガイドラインの脳卒中の血圧管理を比較し、「グローバル・ベンチマーク」（<a href=\"https://pubmed.ncbi.nlm.nih.gov/41514030/\" target=\"_blank\" style=\"color: rgb(64, 80, 158); text-decoration-line: none;\">Hypertens Res. 2026; 49: 984-987.</a>）を整理した国立循環器病研究センター脳血管内科部長の古賀政利氏に、この結果の受け止めを聞いた。（2026年11月12日取材、m3.com編集部・坂口恵）</font></p><h2 style=\"clear: both; line-height: 1.5; border-left: 5px solid rgb(63, 79, 158); padding-left: 10px; margin-top: 3rem; margin-bottom: 2rem;\"><font size=\"2\">CVイベント減、ただし腎機能悪化に注意</font></h2><p class=\"question\" style=\"margin-bottom: 2rem; line-height: 1.75; position: relative; font-weight: 700;\"><font size=\"2\">本試験の結果への率直な感想をお聞かせください。</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75;\"><font size=\"2\">　脳梗塞・TIA既往患者において厳格な血圧管理（＜120mmHg）により標準的な血圧管理（＜140mmHg）と比べて脳卒中をはじめとする心血管（CV）イベントおよび心血管死の複合エンドポイントが減少することを証明した重要な試験です。一方、厳格な血圧管理により腎機能の悪化や維持透析導入患者が増えたことには注意が必要です。</font></p><details class=\"readmore-details\" open=\"\" style=\"transition: none; background: none; border-radius: 0px;\"><div class=\"readmore-content\"><h2 style=\"clear: both; line-height: 1.5; border-left: 5px solid rgb(63, 79, 158); padding-left: 10px; margin-top: 3rem; margin-bottom: 2rem;\"><font size=\"2\">急性期、アジア人、脳出血既往はほぼ含まず</font></h2><p class=\"question\" style=\"margin-bottom: 2rem; line-height: 1.75; position: relative; font-weight: 700;\"><font size=\"2\">本試験はブラジル国内30施設で実施され、ブラジル保健省などの公的資金で運営されました。対象は収縮期血圧130-180mmHgで、病状が48時間以上安定した脳梗塞またはTIAの既往例4368人（平均63.9歳、女性47.9％）です。患者背景や試験デザイン・治療レジメンについて、特に注目すべき点があれば教えてください。</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75;\"><font size=\"2\">　病状が48時間以上安定した脳梗塞またはTIAを登録しているのですが、実際には発症からランダム化までの期間は中央値で1.1年（四分位範囲0.3-3.8）なので急性期の患者はほとんど含まれていません。糖尿病（40％）、脂質異常症（85％）の割合が高い集団を対象にしています。さらに、アジア系人種が含まれていない点に注意が必要です。また、脳出血既往患者を対象に含まない試験デザインはPROGRESS試験（<a href=\"https://pubmed.ncbi.nlm.nih.gov/11589932/\" target=\"_blank\" style=\"color: rgb(64, 80, 158); text-decoration-line: none;\">Lancet 2001;358:1033-41</a>）やRESPECT試験（<a href=\"https://pubmed.ncbi.nlm.nih.gov/31355878/\" target=\"_blank\" style=\"color: rgb(64, 80, 158); text-decoration-line: none;\">JAMA Neurol 2019;76:1309-1318</a>）と異なります。実際に使用された降圧薬の内訳については、利尿薬が厳格な血圧管理群で51.1％、標準的な血圧管理群で33.5％と多く使用されており、RESPECT試験の13％よりも多く使われていました。</font></p><p class=\"question\" style=\"margin-bottom: 2rem; line-height: 1.75; position: relative; font-weight: 700;\"><font size=\"2\">到達した平均収縮期血圧は厳格降圧群122.0mmHg、標準降圧群135.2mmHg（群間差約13mmHg）でした。主要評価項目には、脳卒中に加えて心筋梗塞、不安定狭心症・心不全による入院も含まれています。脳卒中の再発そのものへの効果も含めて、結果をどう読めばよいでしょうか。</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75;\"><font size=\"2\">　到達した平均収縮期血圧の群間差13mmHgで、RESPECT試験の約7mmHgに比べると群間差が大きく、結果に影響した可能性があると思います。厳格な血圧管理によって心血管死や心不全、不安定狭心症の減少が期待でき、複合評価項目にすることでイベント数が増えますので、脳卒中のみを主要評価項目にするよりも症例数を制限できる試験デザインとしたのでしょう。結果として、副次評価項目の脳卒中や脳梗塞も有意に減少しており、脳卒中予防効果が示されたと考えて良いでしょう。一方、脳出血の発症はかなり少ないですが、数字上は少し増えており、脳出血既往患者を対象としていないことが影響したかもしれません。</font></p><h2 style=\"clear: both; line-height: 1.5; border-left: 5px solid rgb(63, 79, 158); padding-left: 10px; margin-top: 3rem; margin-bottom: 2rem;\"><font size=\"2\">腎予後悪化は利尿薬の多さが関連か</font></h2><p class=\"question\" style=\"margin-bottom: 2rem; line-height: 1.75; position: relative; font-weight: 700;\"><font size=\"2\">厳格降圧群では腎複合アウトカム（eGFRの50％以上の持続的低下または末期腎不全への進行）が増加していた点にも注目が集まりました（重篤な有害事象の全体の発生率は両群で同程度）。本試験の結果から得られた集団への効果と個人への益と害のバランスから、実地診療で一律に厳格降圧を目指せるのか、慎重な意見もあるようです。この点について、先生のご意見あるいは腎機能低下例での実践やアドバイスがあればお聞かせください。</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75;\"><font size=\"2\">　腎複合アウトカムの発生には利尿薬の頻用が関係しているかもしれません。論文のFigure S9に示されているように、厳格な降圧管理により腎複合アウトカムは登録時のeGFR＜60 mL/min/1.73m<sup>2</sup>で増加せず、eGFR≧60 mL/min/1.73m<sup>2</sup>で増加しています。このデータのみでは、腎機能低下例ではなく正常例で厳格な降圧に慎重になるべきなのかもしれません。詳細な検討結果が出てくることを期待しています。なお、これまで注意が十分に払われていなかったのかもしれませんが、ガイドラインが推奨する目標値の＜130/80mmHgでは腎機能低下が増加するデータは示されていません。</font></p><h2 style=\"clear: both; line-height: 1.5; border-left: 5px solid rgb(63, 79, 158); padding-left: 10px; margin-top: 3rem; margin-bottom: 2rem;\"><font size=\"2\">今後SBP＜120の選択肢が増える可能性</font></h2><p class=\"question\" style=\"margin-bottom: 2rem; line-height: 1.75; position: relative; font-weight: 700;\"><font size=\"2\">本試験の結果は、今後の国内外のガイドライン改訂にどの程度のインパクトを与えそうでしょうか。</font></p><p style=\"margin-bottom: 1rem; line-height: 1.75;\"><font size=\"2\">　OPTIMAL-STROKE試験は＜140/90mmHgを対照としており、ガイドラインで示されている＜130/80mmHgを対照としていないことに注意が必要です。つまり、＜120/mmHgと＜130/80mmHgの比較ではなく、＜130/80mmHgを否定するものではないということです。しかし、本試験の結果を参考に腎機能評価を行いながら＜120/mmHgを目標とする選択肢が増える可能性があります。</font></p><p class=\"question\" style=\"margin-bottom: 2rem; line-height: 1.75; position: relative; font-weight: 700;\"><font size=\"2\">最後に、脳梗塞後の患者さんを外来で診ている一般内科やかかりつけの先生が、明日からの血圧管理で意識すべきこと、日本での今後の研究課題があればお聞かせください。</font></p><p style=\"line-height: 1.75;\"><font size=\"2\">　本試験で、脳卒中再発予防における血圧管理の重要性が改めて確認されました。＜120/mmHgを目標とする場合、腎機能の定期的な評価を併用した安全な血圧管理が重要であることも明らかになりました。＜130/80mmHgを目標とするガイドラインを否定するものではありませんが、脳卒中既往患者の血圧管理の参考情報としてご活用いただけます。</font></p></div></details></div>",
       "pmid": "20228401",
-      "updated_at": "2026-11-19 03:06:48"
+      "updated_at": "2026-11-21 02:07:38"
     },
     {
       "id": 89,
