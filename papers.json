@@ -1,6 +1,63 @@
 {
-  "exported_at": "2026-11-21T02:15:33.840Z",
+  "exported_at": "2026-11-24T04:45:43.893Z",
   "papers": [
+    {
+      "id": 92,
+      "title": "Statin Continuation After an Index Hospitalization for Hepatic Decompensation in MASLD Cirrhosis",
+      "title_ja": "MASLD肝硬変における肝代償不全に対する初回入院後のスタチン継続は、1年後の代償不全または死亡率の低下と関連しない",
+      "journal": "Digestive Diseases and Sciences",
+      "year": 2026,
+      "authors": "Alabbas M, Alnounou A, Ibrahim EA, Karam AM, Balog B, Sawaf B, Njei B",
+      "tags": [
+        "コホート研究",
+        "NASH/NAFLD",
+        "肝臓",
+        "薬物療法",
+        "スタチン"
+      ],
+      "abstract_en": "Background Whether established statin therapy should be continued after hospitalization for hepatic decompensation in metabolic dysfunction-associated steatotic liver disease (MASLD) cirrhosis remains uncertain. Methods We performed a retrospective multicenter cohort study in the TriNetX Research network. Adults aged 18–75 years with MASLD cirrhosis, a qualifying inpatient decompensation event, and a statin record before index were classified by whether a statin was recorded from the index date through day 30. Propensity score matching was used to improve balance across demographics, comorbidities, liver-related features, medications, and laboratory values. Outcomes were evaluated through 1 year using platform-generated survival analyses. Results The matched analysis included 1,108 patients (554 per group). At 1 year, statin continuation was not associated with the subsequent decompensation composite (62.1% vs 61.6%; HR 1.08, 95% CI 0.93–1.26) or all-cause mortality (19.7% vs 19.5%; HR 1.04, 95% CI 0.80–1.36). Subsequent ascites, hepatic encephalopathy, spontaneous bacterial peritonitis, the cardiovascular composite, and the muscle and laboratory liver injury composites also did not differ. Liver transplantation was less frequent (2.3% vs 6.1%; HR 0.38, 95% CI 0.20–0.73), whereas all-cause hospitalization was more frequent (62.6% vs 57.8%; HR 1.20, 95% CI 1.03–1.40). Exploratory high-intensity analyses showed higher decompensation, hepatic encephalopathy, and hospitalization. Conclusions Among prevalent statin users with MASLD cirrhosis, continuation after an index decompensation hospitalization was not associated with lower 1-year decompensation or mortality. Isolated secondary and intensity findings are exploratory. Residual confounding, exposure misclassification, competing risk, and overlap between exposure classification and early follow-up limit causal interpretation; prospective and time-aligned studies are needed.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content_en": "Whether established statin therapy should be continued after hospitalization for hepatic decompensation in metabolic dysfunction-associated steatotic liver disease (MASLD) cirrhosis remains uncertain.",
+          "content": "代謝機能障害関連脂肪性肝疾患（MASLD）による肝硬変において、肝代償不全による入院後に既存のスタチン療法を継続すべきかどうかは依然として不確実である。"
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content_en": "We performed a retrospective multicenter cohort study in the TriNetX Research network. Adults aged 18–75 years with MASLD cirrhosis, a qualifying inpatient decompensation event, and a statin record before index were classified by whether a statin was recorded from the index date through day 30. Propensity score matching was used to improve balance across demographics, comorbidities, liver-related features, medications, and laboratory values. Outcomes were evaluated through 1 year using platform-generated survival analyses.",
+          "content": "我々はTriNetXリサーチネットワークにおいて、後ろ向き多施設共同コホート研究を実施した。MASLDによる肝硬変があり、適格となる肝代償不全による入院イベントを経験し、インデックス日以前にスタチンの記録がある18～75歳の成人を対象とし、インデックス日から30日目までスタチンが記録されていたかどうかによって分類した。人口統計学的特性、併存疾患、肝関連の臨床的特徴、薬剤、および臨床検査値のバランスを改善するためにプロペンシティスコア（傾向スコア）マッチングを用いた。プラットフォーム生成による生存分析を用いて、1年間にわたり転帰を評価した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "The matched analysis included 1,108 patients (554 per group). At 1 year, statin continuation was not associated with the subsequent decompensation composite (62.1% vs 61.6%; HR 1.08, 95% CI 0.93–1.26) or all-cause mortality (19.7% vs 19.5%; HR 1.04, 95% CI 0.80–1.36). Subsequent ascites, hepatic encephalopathy, spontaneous bacterial peritonitis, the cardiovascular composite, and the muscle and laboratory liver injury composites also did not differ. Liver transplantation was less frequent (2.3% vs 6.1%; HR 0.38, 95% CI 0.20–0.73), whereas all-cause hospitalization was more frequent (62.6% vs 57.8%; HR 1.20, 95% CI 1.03–1.40). Exploratory high-intensity analyses showed higher decompensation, hepatic encephalopathy, and hospitalization.",
+          "content": "マッチング後の分析には1,108例（各群554例）が含まれた。1年時点で、スタチンの継続は、その後の代償不全複合イベント（62.1%対61.6%、ハザード比[HR] 1.08、95%信頼区間[CI] 0.93–1.26）や全死因死亡率（19.7%対19.5%、HR 1.04、95% CI 0.80–1.36）とは関連していなかった。その後の腹水、肝性脳症、自発性細菌性腹膜炎、心血管系複合イベント、ならびに筋障害および肝障害の臨床検査値複合イベントにも差は認められなかった。肝移植はより低頻度であったが（2.3%対6.1%、HR 0.38、95% CI 0.20–0.73）、全死因入院はより頻度が高かった（62.6%対57.8%、HR 1.20、95% CI 1.03–1.40）。探索的な高強度スタチン療法の分析では、代償不全、肝性脳症、および入院の頻度が高いことが示された。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusions",
+          "content_en": "Among prevalent statin users with MASLD cirrhosis, continuation after an index decompensation hospitalization was not associated with lower 1-year decompensation or mortality. Isolated secondary and intensity findings are exploratory. Residual confounding, exposure misclassification, competing risk, and overlap between exposure classification and early follow-up limit causal interpretation; prospective and time-aligned studies are needed.",
+          "content": "MASLDによる肝硬変の既存スタチン使用者において、最初の代償不全による入院後のスタチン継続は、1年後の代償不全の低下や死亡率の低下とは関連していなかった。一部の二次的な所見および強度別の知見は探索的なものである。残存する交絡、曝露の誤分類、競合リスク、および曝露分類と初期の追跡期間との重複が因果関係の解釈を制限しており、前向きかつ時間軸を調整した研究が必要である。"
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "MASLD肝硬変を有し、肝代償不全で入院した18〜75歳の成人",
+        "I": "入院後30日間にスタチンを継続使用",
+        "C": "スタチンを継続使用しなかった群",
+        "O": "主要アウトカム：1年後の代償不全複合アウトカム（継続62.1% 対 非継続61.6%; HR 1.08, 95% CI 0.93–1.26, p=0.298）、および全死因死亡率（継続19.7% 対 非継続19.5%; HR 1.04, 95% CI 0.80–1.36, p=0.756）",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "42711618",
+      "updated_at": "2026-11-24 04:45:42"
+    },
     {
       "id": 91,
       "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
@@ -54,9 +111,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font></div><div><p style=\"border: 0px; vertical-align: baseline; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">　動脈硬化性心血管疾患（ASCVD）、慢性腎臓病（CKD）および全身性炎症を有する患者において、ziltivekimabによるインターロイキン（IL）-6低下療法は、プラセボと比較して心血管イベントのリスクを低下させなかった。米国・Mass General BrighamのPaul M. Ridker氏らZEUS Investigatorsが、日本を含む38ヵ国757施設で実施された国際共同無作為化二重盲検プラセボ対照比較試験「Ziltivekimab Cardiovascular Outcomes Study（ZEUS）試験」の結果を報告した。炎症性サイトカインであるIL-6は、ASCVDおよびCKD患者において治療の標的となりうると考えられている。抗IL-6モノクローナル抗体のziltivekimabを用いてIL-6を中和することが、心血管イベントのリスクを低減させるかは明らかにされていなかった。本結果は2026年11月6～9日に米国・シカゴで開催されたAmerican Heart Association Scientific Sessions 2026（AHA2026、米国心臓協会）で発表され、NEJM誌オンライン版2026年11月7日号に同時掲載された。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">主要評価項目は3-point MACE</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　ZEUS試験の対象は、18歳以上で、ASCVD（心筋梗塞の既往、脳卒中の既往、症候性末梢動脈疾患、または冠動脈、脳動脈、末梢動脈における閉塞性動脈硬化症）、CKD、および全身性炎症（高感度CRP値2mg/L以上と定義）を有する患者であった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　適格患者を、ziltivekimab（15mg）またはプラセボを月1回皮下投与する群に1対1の割合で無作為に割り付けた。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　有効性の主要評価項目は、心血管死、非致死的心筋梗塞および非致死的脳卒中の複合（主要心血管イベント：3-point MACE）、階層的検証を行う副次評価項目は、4-point MACE（3-point MACEと緊急の再灌流療法を要する不安定狭心症による入院の複合）などであった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">ziltivekimab群でIL-6、高感度CRPは低下するも、3-point MACE発生率に差はなし</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　2021年9月～2024年12月に6,395例が無作為化され、6,376例が最大解析対象集団に含まれた（ziltivekimab群3,184例、プラセボ群3,192例）。患者の平均年齢は69.4歳、女性が27.5％であった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　24ヵ月時点において、ziltivekimab群とプラセボ群を比較した炎症性バイオマーカーのベースラインからの変化率中央値の群間差は、遊離型IL-6値が－76％ポイント、高感度CRPが－64％ポイントであった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　追跡期間中央値33ヵ月において、主要評価項目のイベントは、ziltivekimab群で561例（17.6％）、プラセボ群で565例（17.7％）に発生し、ハザード比は0.99（95％信頼区間：0.88～1.11、p＝0.84）で有意差は認められなかった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　重篤な有害事象の発現割合はziltivekimab群54.6％、プラセボ群54.8％で、重篤な感染症はそれぞれ20.4％および17.9％で報告された。</span></font></div>",
       "pmid": "43001751",
-      "updated_at": "2026-11-21 02:15:32"
+      "updated_at": "2026-11-21 03:46:06"
     },
     {
       "id": 90,
