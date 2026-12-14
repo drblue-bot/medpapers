@@ -143,6 +143,57 @@ function sortPapers(papers) {
   }
 }
 
+// ── 検索の照合（Mac版 services/searchText.js と同じ処理）──
+// 全角/半角・大文字/小文字・アクセント記号の違いを吸収する
+function normalize(text) {
+  return String(text || '')
+    .normalize('NFKD').replace(/[̀-ͯ]/g, '')
+    .normalize('NFKC').toLowerCase()
+}
+
+// メモ（HTML）から表示される文字だけを取り出す
+function stripHtml(html) {
+  return String(html || '')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+}
+
+// 論文全文を除く検索対象（日英のタイトル・アブスト・PICO・タグ・メモ等）を1つの文字列にする
+function buildSearchText(paper) {
+  const sections = Array.isArray(paper.abstract_sections) ? paper.abstract_sections : []
+  const pico = paper.pico && typeof paper.pico === 'object' ? paper.pico : {}
+  const figures = Array.isArray(paper.key_figures) ? paper.key_figures : []
+  return normalize([
+    paper.title, paper.title_ja, paper.journal, paper.year, paper.authors, paper.pmid,
+    ...(Array.isArray(paper.tags) ? paper.tags : []),
+    paper.abstract_en, paper.abstract_ja, paper.key_results,
+    ...sections.flatMap(s => [s?.label, s?.label_en, s?.content, s?.content_en]),
+    pico.P, pico.I, pico.C, pico.O,
+    ...figures.flatMap(f => [f?.caption, f?.caption_ja]),
+    stripHtml(paper.memo),
+  ].filter(Boolean).join('\n'))
+}
+
+// 言い換えも拾う検索語。訳文では「高血圧」が「血圧管理」「降圧療法」などと書かれることが多い。
+const RELATED_TERMS = {
+  '高血圧': ['血圧', '降圧'],
+}
+
+// 検索語を照合関数に変換する。空白区切りは AND。
+function createMatcher(query) {
+  const terms = normalize(query).replace(/["']/g, ' ').split(/\s+/).filter(Boolean)
+  const tests = terms.map(term => {
+    if (!/^[a-z0-9]/.test(term)) {
+      const words = [term, ...(RELATED_TERMS[term] || [])]
+      return text => words.some(word => text.includes(word))
+    }
+    // 英数字で始まる語は単語の先頭でのみ一致（"ards" が "towards" に当たるのを防ぐ）
+    const re = new RegExp('(?<![a-z0-9])' + term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    return text => re.test(text)
+  })
+  return text => tests.every(test => test(text))
+}
+
 function applyFilters() {
   let papers = allPapers
 
@@ -153,11 +204,8 @@ function applyFilters() {
   }
 
   if (searchQuery) {
-    papers = papers.filter(p =>
-      [p.title, p.authors, p.abstract_en, p.abstract_ja, p.journal]
-        .filter(Boolean)
-        .some(s => s.toLowerCase().includes(searchQuery))
-    )
+    const matches = createMatcher(searchQuery)
+    papers = papers.filter(p => matches(buildSearchText(p)))
   }
 
   filteredPapers = sortPapers(papers)
