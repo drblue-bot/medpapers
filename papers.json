@@ -1,6 +1,63 @@
 {
-  "exported_at": "2026-12-14T04:20:55.379Z",
+  "exported_at": "2026-12-18T05:02:39.366Z",
   "papers": [
+    {
+      "id": 94,
+      "title": "Finerenone in Type 1 Diabetes and Chronic Kidney Disease",
+      "title_ja": "1型糖尿病および慢性腎臓病患者におけるフィネレノン投与は、プラセボと比較して尿中アルブミン/クレアチニン比を有意に減少させる",
+      "journal": "The New England Journal of Medicine",
+      "year": 2026,
+      "authors": "Heerspink HJL, Birkenfeld AL, Cherney DZI, et al.",
+      "tags": [
+        "RCT",
+        "糖尿病",
+        "CKD",
+        "腎臓",
+        "薬物療法"
+      ],
+      "abstract_en": "BACKGROUND\nThe nonsteroidal mineralocorticoid receptor antagonist finerenone has been reported to improve kidney and cardiovascular outcomes in persons with type 2 diabetes and chronic kidney disease (CKD). The efficacy and safety of finerenone in persons with type 1 diabetes and CKD are unknown.\nMETHODS\nWe conducted a phase 3 trial involving adults who had type 1 diabetes, CKD (estimated glomerular filtration rate [eGFR], 25 to <90 ml per minute per 1.73 m2 of body-surface area), and albuminuria (urinary albumin-to-creatinine ratio [with albumin measured in milligrams and creatinine measured in grams], 200 to <5000) and were receiving an angiotensin-converting–enzyme (ACE) inhibitor or an angiotensin-receptor blocker. Participants were randomly assigned to receive finerenone (10 or 20 mg per day, depending on the eGFR) or matching placebo. The primary outcome was the relative change in the urinary albumin-to-creatinine ratio over a period of 6 months.\nRESULTS\nA total of 242 participants underwent randomization. The median urinary albumin-to-creatinine ratio decreased from 574.6 at baseline to 373.5 at 6 months among all the participants assigned to receive finerenone and from 506.4 to 475.6 among those assigned to receive placebo. Over a period of 6 months, the urinary albumin-to-creatinine ratio decreased by 34% with finerenone (geometric mean ratio to baseline, 0.66; 95% confidence interval [CI], 0.60 to 0.73) and 12% with placebo (geometric mean ratio to baseline, 0.88; 95% CI, 0.79 to 0.98), which corresponded to a 25% greater reduction with finerenone than with placebo (geometric mean ratio for finerenone vs. placebo, 0.75; 95% CI, 0.65 to 0.87; P<0.001). The most common adverse event was hyperkalemia (in 12 participants [10.1%] with finerenone and in 4 [3.3%] with placebo); 2 participants (1.7%) discontinued finerenone because of hyperkalemia. At 6 months, the change in the eGFR was –5.6 ml per minute per 1.73 m2 with finerenone and –2.7 ml per minute per 1.73 m2 with placebo (difference, –2.9 ml per minute per 1.73 m2; 95% CI, –5.1 to –0.7); eGFR values approached baseline levels during the washout period.\nCONCLUSIONS\nIn adults with type 1 diabetes and CKD, finerenone resulted in a significantly greater decrease in the urinary albumin-to-creatinine ratio than placebo. (Funded by Bayer; FINE-ONE ClinicalTrials.gov number, NCT05901831.)",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "BACKGROUND",
+          "content_en": "The nonsteroidal mineralocorticoid receptor antagonist finerenone has been reported to improve kidney and cardiovascular outcomes in persons with type 2 diabetes and chronic kidney disease (CKD). The efficacy and safety of finerenone in persons with type 1 diabetes and CKD are unknown.",
+          "content": "非ステロイド型ミネラルコルチコイド受容体拮抗薬であるフィネレノンは、2型糖尿病および慢性腎臓病（CKD）患者において、腎臓および心血管系の転帰を改善することが報告されている。1型糖尿病およびCKDを有する患者におけるフィネレノンの有効性および安全性は不明である。"
+        },
+        {
+          "label": "方法",
+          "label_en": "METHODS",
+          "content_en": "We conducted a phase 3 trial involving adults who had type 1 diabetes, CKD (estimated glomerular filtration rate [eGFR], 25 to <90 ml per minute per 1.73 m2 of body-surface area), and albuminuria (urinary albumin-to-creatinine ratio [with albumin measured in milligrams and creatinine measured in grams], 200 to <5000) and were receiving an angiotensin-converting–enzyme (ACE) inhibitor or an angiotensin-receptor blocker. Participants were randomly assigned to receive finerenone (10 or 20 mg per day, depending on the eGFR) or matching placebo. The primary outcome was the relative change in the urinary albumin-to-creatinine ratio over a period of 6 months.",
+          "content": "我々は、1型糖尿病、CKD（推定糸球体濾過量［eGFR］が25～90 ml/分/1.73 m2未満）、およびアルブミン尿（尿中アルブミン・クレアチニン比［アルブミンはmg単位、クレアチニンはg単位で測定］が200～5000未満）を有し、アンジオテンシン変換酵素（ACE）阻害薬またはアンジオテンシン受容体拮抗薬を投与されている成人を対象とした第3相試験を実施した。参加者は、フィネレノン（eGFRに応じて1日10mgまたは20mg）または適合するプラセボを投与する群に無作為に割り付けられた。主要評価項目は、6カ月間にわたる尿中アルブミン・クレアチニン比の相対変化とした。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "A total of 242 participants underwent randomization. The median urinary albumin-to-creatinine ratio decreased from 574.6 at baseline to 373.5 at 6 months among all the participants assigned to receive finerenone and from 506.4 to 475.6 among those assigned to receive placebo. Over a period of 6 months, the urinary albumin-to-creatinine ratio decreased by 34% with finerenone (geometric mean ratio to baseline, 0.66; 95% confidence interval [CI], 0.60 to 0.73) and 12% with placebo (geometric mean ratio to baseline, 0.88; 95% CI, 0.79 to 0.98), which corresponded to a 25% greater reduction with finerenone than with placebo (geometric mean ratio for finerenone vs. placebo, 0.75; 95% CI, 0.65 to 0.87; P<0.001). The most common adverse event was hyperkalemia (in 12 participants [10.1%] with finerenone and in 4 [3.3%] with placebo); 2 participants (1.7%) discontinued finerenone because of hyperkalemia. At 6 months, the change in the eGFR was –5.6 ml per minute per 1.73 m2 with finerenone and –2.7 ml per minute per 1.73 m2 with placebo (difference, –2.9 ml per minute per 1.73 m2; 95% CI, –5.1 to –0.7); eGFR values approached baseline levels during the washout period.",
+          "content": "計242名の参加者が無作為化を受けた。中央値としての尿中アルブミン・クレアチニン比は、フィネレノン投与群の全参加者においてベースラインの574.6から6カ月時点で373.5に減少し、プラセボ投与群では506.4から475.6に減少した。6カ月間にわたって、尿中アルブミン・クレアチニン比はフィネレノン群で34%減少（ベースラインに対する幾何平均比 0.66、95%信頼区間［CI］ 0.60～0.73）、プラセボ群で12%減少（ベースラインに対する幾何平均比 0.88、95% CI 0.79～0.98）し、これはプラセボと比較してフィネレノン群で25%大きな減少に相当した（フィネレノン対プラセボの幾何平均比 0.75、95% CI 0.65～0.87、P<0.001）。最も頻度の高い有害事象は高カリウム血症であった（フィネレノン群の12名［10.1%］およびプラセボ群の4名［3.3%］に発現）。2名（1.7%）が高カリウム血症のためにフィネレノンを中止した。6カ月時点でのeGFRの変化は、フィネレノン群で－5.6 ml/分/1.73 m2、プラセボ群で－2.7 ml/分/1.73 m2であった（差、－2.9 ml/分/1.73 m2、95% CI －5.1～－0.7）。ウォッシュアウト期間中、eGFR値はベースラインレベルに近づいた。"
+        },
+        {
+          "label": "結論",
+          "label_en": "CONCLUSIONS",
+          "content_en": "In adults with type 1 diabetes and CKD, finerenone resulted in a significantly greater decrease in the urinary albumin-to-creatinine ratio than placebo. (Funded by Bayer; FINE-ONE ClinicalTrials.gov number, NCT05901831.)",
+          "content": "1型糖尿病およびCKDを有する成人において、フィネレノンはプラセボと比較して、尿中アルブミン・クレアチニン比の有意に大きな減少をもたらした。（バイエル社による資金提供。FINE-ONE ClinicalTrials.gov登録番号、NCT05901831）"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "1型糖尿病およびCKD（eGFR 25〜90 ml/分/1.73 m2、アルブミン尿 200〜5000）を有する成人",
+        "I": "フィネレノン（10または20 mg/日）",
+        "C": "プラセボ",
+        "O": "6か月後の尿中アルブミン/クレアチニン比の相対変化（プラセボと比較し25%減少、95% CI 0.65〜0.87, P<0.001）",
+        "NNT": null,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-12-18 05:02:35"
+    },
     {
       "id": 93,
       "title": "Effect of intensive blood pressure control on cognitive outcomes and brain structures in adults with type 2 diabetes: prespecified analysis of secondary outcomes of BPROAD randomised controlled trial",
