@@ -19,6 +19,7 @@
   <div class="header">
     <div class="header-inner">
       <span class="header-title">📄 MedPapers</span>
+      <button class="sync-btn" id="settings-btn" title="AI質問の設定">⚙️</button>
       <button class="sync-btn" id="sync-btn" title="同期">🔄</button>
     </div>
     <div class="search-bar">
@@ -57,6 +58,24 @@
     </div>
   </div>
   <div class="detail-content" id="detail-content"></div>
+</div>
+
+<!-- AI質問の設定 -->
+<div class="sheet-backdrop" id="ask-settings" hidden>
+  <div class="sheet">
+    <div class="sheet-title">🤖 AI質問の設定</div>
+    <label class="sheet-label" for="ask-url">中継サーバーのURL</label>
+    <input class="sheet-input" id="ask-url" type="url" inputmode="url" autocomplete="off" autocapitalize="off" placeholder="https://medpapers-ask.xxxx.workers.dev" />
+    <label class="sheet-label" for="ask-token">合言葉</label>
+    <input class="sheet-input" id="ask-token" type="password" autocomplete="off" autocapitalize="off" placeholder="中継サーバーに登録した合言葉" />
+    <div class="sheet-hint">この端末の中だけに保存されます。</div>
+    <div class="sheet-result" id="ask-settings-result" hidden></div>
+    <div class="sheet-actions">
+      <button class="sheet-btn" id="ask-test-btn">接続テスト</button>
+      <button class="sheet-btn primary" id="ask-save-btn">保存</button>
+    </div>
+    <button class="sheet-close" id="ask-close-btn">閉じる</button>
+  </div>
 </div>
 
 <div class="toast" id="toast"></div>

@@ -360,6 +360,8 @@ function showDetail(paper) {
       <div class="detail-meta">${esc([paper.journal, paper.year].filter(Boolean).join(' · '))}<br>${esc(paper.authors || '')}</div>
       <div class="detail-tags">${(paper.tags || []).map(t => `<span class="paper-tag">${esc(t)}</span>`).join('')}</div>
 
+      <div class="section ask-section" id="ask-section">${askSectionHtml(paper)}</div>
+
       ${hasPico ? `
       <div class="section">
         <div class="section-title">🎯 ${esc(pico.framework || 'PICO')} フレームワーク</div>
@@ -401,6 +403,8 @@ function showDetail(paper) {
         <div class="memo-body">${memoHtml(paper.memo)}</div>
       </div>` : ''}
     `
+
+    bindAskSection(paper)
 
     detailContent.querySelectorAll('.abstract-tab').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -477,6 +481,185 @@ if (shareBtn) {
 }
 
 // ── Utils ─────────────────────────────────────────────
+// ── AI質問（中継サーバー経由で論文本文から原文を抽出） ─────────
+// 中継サーバー: worker/（Cloudflare Worker）。URLと合言葉は端末の localStorage のみに保存。
+const ASK_URL_KEY = 'mp_ask_url'
+const ASK_TOKEN_KEY = 'mp_ask_token'
+const ASK_PRESETS = [
+  '主要評価項目の定義は？',
+  '対象患者の選択基準・除外基準は？',
+  '主な結果を数値で',
+  '有害事象・安全性は？',
+  '研究の限界は？',
+]
+const askState = new Map() // paperId -> { turns: [{q, res?, error?}], pending, draft }
+
+function askConfig() {
+  return {
+    url: (localStorage.getItem(ASK_URL_KEY) || '').trim().replace(/\/+$/, ''),
+    token: localStorage.getItem(ASK_TOKEN_KEY) || '',
+  }
+}
+
+function getAskState(id) {
+  if (!askState.has(id)) askState.set(id, { turns: [], pending: false, draft: '' })
+  return askState.get(id)
+}
+
+const QUOTE_BADGE = {
+  exact:          { cls: 'ok',   text: '✓ 原文と一致' },
+  page_corrected: { cls: 'ok',   text: '✓ 原文と一致（ページ補正）' },
+  partial:        { cls: 'warn', text: '⚠️ 一部のみ一致' },
+  unverified:     { cls: 'ng',   text: '❌ 原文で確認できず' },
+}
+
+function quoteHtml(q) {
+  const b = QUOTE_BADGE[q.status] || QUOTE_BADGE.unverified
+  return `<div class="ask-quote ${b.cls}">
+    <div class="ask-quote-meta">${q.page ? `p.${q.page}` : 'ページ不明'} <span class="ask-badge ${b.cls}">${b.text}</span></div>
+    <blockquote class="ask-quote-en">${escNl(q.quote)}</blockquote>
+    ${q.translation ? `<div class="ask-quote-ja">${escNl(q.translation)}</div>` : ''}
+  </div>`
+}
+
+function turnHtml(t) {
+  let body
+  if (t.error) body = `<div class="ask-error">${escNl(t.error)}</div>`
+  else if (!t.res) body = `<div class="ask-loading">論文を読んでいます…</div>`
+  else body = `
+    ${t.res.found === false ? '<div class="ask-notfound">論文中に明確な記載は見つかりませんでした</div>' : ''}
+    <div class="ask-answer">${escNl(t.res.answer)}</div>
+    ${(t.res.quotes || []).map(quoteHtml).join('')}`
+  return `<div class="ask-turn"><div class="ask-q">Q. ${esc(t.q)}</div>${body}</div>`
+}
+
+function askSectionHtml(paper) {
+  const st = getAskState(paper.id)
+  const cfg = askConfig()
+  const setup = !cfg.url || !cfg.token
+  return `
+    <div class="section-title">🤖 論文にAIで質問（原文を抜き出して回答）</div>
+    ${setup ? `<div class="ask-setup">使うには中継サーバーの設定が必要です。<button class="ask-link" data-act="settings">設定を開く</button></div>` : ''}
+    <div class="ask-turns">${st.turns.map(turnHtml).join('')}</div>
+    ${st.turns.length === 0 ? `<div class="ask-presets">${ASK_PRESETS.map(q => `<button class="ask-preset" data-q="${esc(q)}">${esc(q)}</button>`).join('')}</div>` : ''}
+    <form class="ask-form">
+      <textarea class="ask-input" rows="2" placeholder="例: 主要評価項目の定義は？" ${st.pending ? 'disabled' : ''}>${esc(st.draft)}</textarea>
+      <button class="ask-send" type="submit" ${st.pending ? 'disabled' : ''}>${st.pending ? '…' : '質問'}</button>
+    </form>
+    ${st.turns.length ? '<button class="ask-link ask-clear" data-act="clear">やり取りを消す</button>' : ''}
+    <div class="ask-note">回答はAIによるものです。必ず引用の原文で確認してください。</div>`
+}
+
+function rerenderAsk(paper) {
+  if (currentDetailPaper?.id !== paper.id) return
+  const el = document.getElementById('ask-section')
+  if (!el) return
+  el.innerHTML = askSectionHtml(paper)
+  bindAskSection(paper)
+}
+
+function bindAskSection(paper) {
+  const el = document.getElementById('ask-section')
+  if (!el) return
+  const st = getAskState(paper.id)
+  const input = el.querySelector('.ask-input')
+  input.addEventListener('input', () => { st.draft = input.value })
+  el.querySelector('.ask-form').addEventListener('submit', e => {
+    e.preventDefault()
+    askQuestion(paper, input.value)
+  })
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && (e.metaKey || e.ctrlKey)) { e.preventDefault(); askQuestion(paper, input.value) }
+  })
+  el.querySelectorAll('.ask-preset').forEach(b => b.addEventListener('click', () => askQuestion(paper, b.dataset.q)))
+  el.querySelector('[data-act="settings"]')?.addEventListener('click', openAskSettings)
+  el.querySelector('[data-act="clear"]')?.addEventListener('click', () => {
+    st.turns = []
+    rerenderAsk(paper)
+  })
+}
+
+async function askQuestion(paper, text) {
+  const q = (text || '').trim()
+  const st = getAskState(paper.id)
+  if (!q || st.pending) return
+  const cfg = askConfig()
+  if (!cfg.url || !cfg.token) { openAskSettings(); return }
+
+  const history = st.turns.filter(t => t.res).map(t => ({ q: t.q, a: t.res.answer }))
+  const turn = { q }
+  st.turns.push(turn)
+  st.pending = true
+  st.draft = ''
+  rerenderAsk(paper)
+
+  try {
+    const res = await fetch(`${cfg.url}/ask`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json', authorization: `Bearer ${cfg.token}` },
+      body: JSON.stringify({ paperId: paper.id, question: q, history }),
+    })
+    const data = await res.json().catch(() => ({}))
+    if (!res.ok) throw new Error(data.error || `エラー（HTTP ${res.status}）`)
+    turn.res = data
+  } catch (e) {
+    turn.error = e instanceof TypeError ? '中継サーバーに接続できませんでした（オフライン、またはURLの誤り）' : e.message
+  } finally {
+    st.pending = false
+    rerenderAsk(paper)
+  }
+}
+
+// 設定シート
+const askSettingsEl = document.getElementById('ask-settings')
+const askUrlInput = document.getElementById('ask-url')
+const askTokenInput = document.getElementById('ask-token')
+const askSettingsResult = document.getElementById('ask-settings-result')
+
+function openAskSettings() {
+  const cfg = askConfig()
+  askUrlInput.value = cfg.url
+  askTokenInput.value = cfg.token
+  askSettingsResult.hidden = true
+  askSettingsEl.hidden = false
+}
+function closeAskSettings() {
+  askSettingsEl.hidden = true
+  if (currentDetailPaper && detailView.style.display !== 'none') rerenderAsk(currentDetailPaper)
+}
+function showAskSettingsResult(ok, msg) {
+  askSettingsResult.hidden = false
+  askSettingsResult.className = `sheet-result ${ok ? 'ok' : 'ng'}`
+  askSettingsResult.textContent = msg
+}
+
+document.getElementById('settings-btn').addEventListener('click', openAskSettings)
+document.getElementById('ask-close-btn').addEventListener('click', closeAskSettings)
+askSettingsEl.addEventListener('click', e => { if (e.target === askSettingsEl) closeAskSettings() })
+document.getElementById('ask-save-btn').addEventListener('click', () => {
+  localStorage.setItem(ASK_URL_KEY, askUrlInput.value.trim().replace(/\/+$/, ''))
+  localStorage.setItem(ASK_TOKEN_KEY, askTokenInput.value.trim())
+  showToast('✅ 保存しました')
+  closeAskSettings()
+})
+document.getElementById('ask-test-btn').addEventListener('click', async () => {
+  const url = askUrlInput.value.trim().replace(/\/+$/, '')
+  const token = askTokenInput.value.trim()
+  if (!url || !token) { showAskSettingsResult(false, 'URLと合言葉を入力してください'); return }
+  showAskSettingsResult(true, '確認中…')
+  try {
+    const res = await fetch(`${url}/check`, { headers: { authorization: `Bearer ${token}` } })
+    const data = await res.json().catch(() => ({}))
+    if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`)
+    const n = data.visibleTexts
+    showAskSettingsResult(n > 0,
+      n > 0 ? `✅ 接続OK：Driveの論文本文 ${n}件・モデル ${data.model}`
+            : '⚠️ 接続はできましたが、Driveに論文本文が見つかりません。フォルダの共有とアップロード完了を確認してください。')
+  } catch (e) {
+    showAskSettingsResult(false, `❌ ${e instanceof TypeError ? '接続できませんでした（URLを確認）' : e.message}`)
+  }
+})
+
 function esc(str) {
   return String(str ?? '')
     .replace(/&/g, '&amp;')

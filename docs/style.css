@@ -493,3 +493,77 @@ body {
   pointer-events: none;
 }
 .toast.show { opacity: 1; }
+
+/* ── AI質問 ── */
+.ask-setup { font-size: 13px; color: var(--text-muted); margin-bottom: 8px; }
+.ask-link { background: none; border: none; color: var(--blue); font-size: 13px; padding: 0 4px; cursor: pointer; }
+.ask-presets { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.ask-preset {
+  border: 1px solid var(--border); background: var(--bg); color: var(--text);
+  border-radius: 999px; padding: 5px 10px; font-size: 13px;
+}
+.ask-preset:active { background: var(--blue-light); }
+.ask-form { display: flex; gap: 8px; align-items: stretch; }
+.ask-input {
+  flex: 1; min-width: 0; resize: none; font: inherit; font-size: 16px; /* 16px未満だとiOSが拡大する */
+  border: 1.5px solid var(--border); border-radius: 10px; padding: 8px 10px; background: var(--bg); color: var(--text);
+}
+.ask-input:focus { outline: none; border-color: var(--blue); background: white; }
+.ask-send {
+  flex: none; border: none; border-radius: 10px; padding: 0 16px; font-size: 15px; font-weight: 600;
+  background: var(--blue); color: white;
+}
+.ask-send:disabled { opacity: .5; }
+.ask-clear { margin-top: 6px; padding: 0; }
+.ask-note { font-size: 11px; color: var(--text-muted); margin-top: 8px; }
+.ask-turn { border-top: 1px solid var(--border); padding: 10px 0; }
+.ask-turn:first-child { border-top: none; padding-top: 0; }
+.ask-q { font-weight: 600; margin-bottom: 6px; overflow-wrap: anywhere; }
+.ask-answer { white-space: normal; overflow-wrap: anywhere; margin-bottom: 8px; }
+.ask-loading { color: var(--text-muted); font-size: 14px; animation: ask-pulse 1.2s ease-in-out infinite; }
+@keyframes ask-pulse { 50% { opacity: .4; } }
+.ask-error { color: #991B1B; background: #FEF2F2; border: 1px solid #FCA5A5; border-radius: 8px; padding: 8px 10px; font-size: 13px; }
+.ask-notfound { font-size: 12px; color: #92400E; background: #FFFBEB; border-radius: 6px; padding: 4px 8px; display: inline-block; margin-bottom: 6px; }
+.ask-quote { border-left: 3px solid var(--border); padding: 6px 0 6px 10px; margin: 8px 0; }
+.ask-quote.ok { border-left-color: #22C55E; }
+.ask-quote.warn { border-left-color: #F59E0B; }
+.ask-quote.ng { border-left-color: #EF4444; }
+.ask-quote-meta { font-size: 12px; color: var(--text-muted); margin-bottom: 4px; }
+.ask-badge { margin-left: 6px; padding: 1px 6px; border-radius: 4px; font-size: 11px; }
+.ask-badge.ok { background: #DCFCE7; color: #166534; }
+.ask-badge.warn { background: #FEF3C7; color: #92400E; }
+.ask-badge.ng { background: #FEE2E2; color: #991B1B; }
+.ask-quote-en {
+  font-family: Georgia, 'Times New Roman', serif; font-size: 14px; line-height: 1.55;
+  color: var(--text); overflow-wrap: anywhere;
+}
+.ask-quote-ja { font-size: 13px; color: var(--text-muted); margin-top: 4px; overflow-wrap: anywhere; }
+
+/* 設定シート */
+.sheet-backdrop {
+  position: fixed; inset: 0; background: rgba(15, 23, 42, .4); z-index: 300;
+  display: flex; align-items: flex-end; justify-content: center;
+}
+.sheet-backdrop[hidden] { display: none; }
+.sheet {
+  background: var(--white); width: 100%; max-width: 560px;
+  border-radius: 16px 16px 0 0; padding: 18px 16px calc(16px + env(safe-area-inset-bottom, 0));
+}
+.sheet-title { font-size: 17px; font-weight: 700; margin-bottom: 12px; }
+.sheet-label { display: block; font-size: 13px; color: var(--text-muted); margin: 10px 0 4px; }
+.sheet-input {
+  width: 100%; font-size: 16px; padding: 9px 10px; border: 1.5px solid var(--border);
+  border-radius: 10px; background: var(--bg); color: var(--text);
+}
+.sheet-input:focus { outline: none; border-color: var(--blue); background: white; }
+.sheet-hint { font-size: 12px; color: var(--text-muted); margin-top: 6px; }
+.sheet-result { margin-top: 10px; font-size: 13px; padding: 8px 10px; border-radius: 8px; white-space: pre-line; }
+.sheet-result.ok { background: #F0FDF4; color: #166534; }
+.sheet-result.ng { background: #FEF2F2; color: #991B1B; }
+.sheet-actions { display: flex; gap: 8px; margin-top: 14px; }
+.sheet-btn {
+  flex: 1; padding: 11px; font-size: 15px; border-radius: 10px;
+  border: 1.5px solid var(--border); background: var(--white); color: var(--text);
+}
+.sheet-btn.primary { background: var(--blue); border-color: var(--blue); color: white; font-weight: 600; }
+.sheet-close { width: 100%; margin-top: 8px; background: none; border: none; color: var(--text-muted); padding: 8px; font-size: 14px; }

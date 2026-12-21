@@ -1,4 +1,4 @@
-const CACHE_NAME = 'medpapers-v12'
+const CACHE_NAME = 'medpapers-v13'
 
 self.addEventListener('install', e => {
   self.skipWaiting()
@@ -14,6 +14,8 @@ self.addEventListener('activate', e => {
 })
 
 self.addEventListener('fetch', e => {
+  // AI質問（中継サーバーへのPOST等）には手を出さない
+  if (e.request.method !== 'GET' || !e.request.url.startsWith(self.location.origin) && !e.request.url.includes('raw.githubusercontent.com')) return
   // papers.json: ネットワーク優先、オフライン時のみキャッシュ
   if (e.request.url.includes('raw.githubusercontent.com')) {
     e.respondWith(
