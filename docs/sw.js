@@ -1,4 +1,4 @@
-const CACHE_NAME = 'medpapers-v13'
+const CACHE_NAME = 'medpapers-v14'
 
 self.addEventListener('install', e => {
   self.skipWaiting()

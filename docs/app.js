@@ -360,8 +360,6 @@ function showDetail(paper) {
       <div class="detail-meta">${esc([paper.journal, paper.year].filter(Boolean).join(' · '))}<br>${esc(paper.authors || '')}</div>
       <div class="detail-tags">${(paper.tags || []).map(t => `<span class="paper-tag">${esc(t)}</span>`).join('')}</div>
 
-      <div class="section ask-section" id="ask-section">${askSectionHtml(paper)}</div>
-
       ${hasPico ? `
       <div class="section">
         <div class="section-title">🎯 ${esc(pico.framework || 'PICO')} フレームワーク</div>
@@ -396,6 +394,8 @@ function showDetail(paper) {
         </div>
         <div class="abstract-body">${abstractHtml(abstractLang)}</div>
       </div>` : ''}
+
+      <div class="section ask-section" id="ask-section">${askSectionHtml(paper)}</div>
 
       ${paper.memo ? `
       <div class="section">
