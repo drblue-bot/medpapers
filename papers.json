@@ -1,6 +1,85 @@
 {
-  "exported_at": "2026-12-18T05:02:39.366Z",
+  "exported_at": "2026-12-23T07:58:19.159Z",
   "papers": [
+    {
+      "id": 95,
+      "title": "Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial",
+      "title_ja": "敗血症が疑われる患者に対する病院前での積極的輸液蘇生は、制限的な通常ケアと比較して院内死亡率を低下させない",
+      "journal": "JAMA",
+      "year": 2026,
+      "authors": "Scales DC, Rogowsky A, Seymour CW, et al.",
+      "tags": [
+        "RCT",
+        "敗血症",
+        "全身"
+      ],
+      "abstract_en": "IMPORTANCE Early resuscitation with intravenous fluids is recommended for patients with sepsis.\nOBJECTIVE To determine the effect of liberal vs more conservative fluid resuscitation strategies in the ambulance on mortality among patients with suspected sepsis.\nDESIGN, SETTING, AND PARTICIPANTS Multicenter, 2 × 2 factorial randomized clinical trial conducted by 4 paramedic services and their destination hospitals in Ontario, Canada. Participants were adults with suspected sepsis, defined as suspected infection, fever (≥38.0 °C), and hypotension (systolic blood pressure [SBP] <100 mm Hg), and obtainable intravenous access. Patients were enrolled between March 23, 2020, and August 20, 2025, with last follow-up in December 2025.\nINTERVENTION Patients were randomized to receive liberal fluids (up to 2 L of normal saline regardless of subsequent SBP) or usual care (fluids only when SBP <90 mm Hg and stopped when SBP ≥100 mm Hg) during prehospital care and until transfer of care in the emergency department. (Patients were additionally randomized to receive ceftriaxone vs placebo; analysis of which is reported separately.)\nMAIN OUTCOMES AND MEASURES The primary outcome was hospital mortality, defined as death prior to hospital discharge up to day 90. There were 17 secondary outcomes, including all-cause mortality at 90 days, hospitalization, intensive care unit admission, mechanical ventilation, vasopressor therapy, dialysis, and total fluids infused within 24 hours of hospital arrival.\nRESULTS Among 1686 randomized patients, 1669 were eligible and 1646 were included in the primary outcome analysis (830 in the liberal fluids group and 816 in the usual fluids group). The median age of patients was 76 (IQR, 63-85) years and 938 (57.0%) were male. Most patients in both groups received a fluid bolus (826/848 [97.4%] in the liberal fluids group; 700/821 [85.3%] in the usual fluids group) during transport, but patients in the liberal fluids group received a larger volume (median, 1500 mL [IQR, 1000-2000 mL]) vs 500 mL [IQR, 175-800 mL] in the usual fluids group; difference, 910.1 mL [95% CI, 857.3-962.9 mL]). Hospital mortality was 149/830 (18.0%) in the liberal fluids group and 149/816 (18.3%) in the usual fluids group (risk ratio, 0.98 [95% CI, 0.80-1.20]; unadjusted risk difference, −0.3 [95% CI, −4.0 to 3.4]; P = .82). Among the 17 secondary outcomes, all were similar between groups. Adverse events, including pulmonary edema during transport, were infrequent in both groups.\nCONCLUSIONS AND RELEVANCE A more liberal fluid resuscitation strategy for the prehospital management of patients with suspected sepsis did not reduce mortality compared with more restrictive usual care.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "重要性",
+          "label_en": "IMPORTANCE",
+          "content_en": "Early resuscitation with intravenous fluids is recommended for patients with sepsis.",
+          "content": "敗血症患者に対して、静脈内輸液による早期蘇生が推奨されている。"
+        },
+        {
+          "label": "目的",
+          "label_en": "OBJECTIVE",
+          "content_en": "To determine the effect of liberal vs more conservative fluid resuscitation strategies in the ambulance on mortality among patients with suspected sepsis.",
+          "content": "敗血症が疑われる患者において、救急車内での積極的輸液蘇生戦略とより保守的な輸液蘇生戦略が死亡率に及ぼす影響を明らかにすること。"
+        },
+        {
+          "label": "試験デザイン、実施環境、および対象患者",
+          "label_en": "DESIGN, SETTING, AND PARTICIPANTS",
+          "content_en": "Multicenter, 2 × 2 factorial randomized clinical trial conducted by 4 paramedic services and their destination hospitals in Ontario, Canada. Participants were adults with suspected sepsis, defined as suspected infection, fever (≥38.0 °C), and hypotension (systolic blood pressure [SBP] <100 mm Hg), and obtainable intravenous access. Patients were enrolled between March 23, 2020, and August 20, 2025, with last follow-up in December 2025.",
+          "content": "カナダ・オンタリオ州の4つの救急救命サービスおよびその搬送先病院によって実施された多施設共同2×2要因ランダム化臨床試験。対象者は、感染症の疑い、発熱（38.0℃以上）、および低血圧（収縮期血圧［SBP］100 mm Hg未満）と定義される敗血症が疑われ、かつ静脈路確保が可能であった成人であった。患者は2020年3月23日から2025年8月20日の間に登録され、最終追跡調査は2025年12月に実施された。"
+        },
+        {
+          "label": "介入",
+          "label_en": "INTERVENTION",
+          "content_en": "Patients were randomized to receive liberal fluids (up to 2 L of normal saline regardless of subsequent SBP) or usual care (fluids only when SBP <90 mm Hg and stopped when SBP ≥100 mm Hg) during prehospital care and until transfer of care in the emergency department. (Patients were additionally randomized to receive ceftriaxone vs placebo; analysis of which is reported separately.)",
+          "content": "患者は、病院前救護中および救急外来での引き継ぎまで、積極的輸液群（その後のSBPにかかわらず生理食塩水最大2 Lを投与）または通常ケア群（SBP 90 mm Hg未満の場合のみ輸液を行い、SBP 100 mm Hg以上で中止）にランダム化された。（患者はさらにセフトリアキソン群とプラセボ群にもランダム化されており、その解析結果は別途報告されている。）"
+        },
+        {
+          "label": "主要評価項目および副次評価項目",
+          "label_en": "MAIN OUTCOMES AND MEASURES",
+          "content_en": "The primary outcome was hospital mortality, defined as death prior to hospital discharge up to day 90. There were 17 secondary outcomes, including all-cause mortality at 90 days, hospitalization, intensive care unit admission, mechanical ventilation, vasopressor therapy, dialysis, and total fluids infused within 24 hours of hospital arrival.",
+          "content": "主要評価項目は院内死亡率であり、90日目までの退院前死亡と定義された。副次評価項目は17項目あり、90日時点の全死因死亡率、入院、集中治療室入室、人工呼吸管理、昇圧薬療法、透析、および来院後24時間以内の総輸液投与量などが含まれた。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "Among 1686 randomized patients, 1669 were eligible and 1646 were included in the primary outcome analysis (830 in the liberal fluids group and 816 in the usual fluids group). The median age of patients was 76 (IQR, 63-85) years and 938 (57.0%) were male. Most patients in both groups received a fluid bolus (826/848 [97.4%] in the liberal fluids group; 700/821 [85.3%] in the usual fluids group) during transport, but patients in the liberal fluids group received a larger volume (median, 1500 mL [IQR, 1000-2000 mL]) vs 500 mL [IQR, 175-800 mL] in the usual fluids group; difference, 910.1 mL [95% CI, 857.3-962.9 mL]). Hospital mortality was 149/830 (18.0%) in the liberal fluids group and 149/816 (18.3%) in the usual fluids group (risk ratio, 0.98 [95% CI, 0.80-1.20]; unadjusted risk difference, −0.3 [95% CI, −4.0 to 3.4]; P = .82). Among the 17 secondary outcomes, all were similar between groups. Adverse events, including pulmonary edema during transport, were infrequent in both groups.",
+          "content": "ランダム化された1686名の患者のうち、1669名が適格であり、1646名が主要評価項目の解析対象に含まれた（積極的輸液群830名、通常輸液群816名）。患者の年齢中央値は76歳（四分位範囲［IQR］、63-85歳）であり、938名（57.0%）が男性であった。両群のほとんどの患者が搬送中に輸液ボーラス投与を受けたが（積極的輸液群826/848名［97.4%］、通常輸液群700/821名［85.3%］）、積極的輸液群ではより多くの輸液量が投与された（中央値1500 mL［IQR、1000-2000 mL］ vs 通常輸液群500 mL［IQR、175-800 mL］；差910.1 mL［95% CI、857.3-962.9 mL］）。院内死亡率は積極的輸液群で149/830名（18.0%）、通常輸液群で149/816名（18.3%）であった（リスク比0.98［95% CI、0.80-1.20］；未調整リスク差−0.3［95% CI、−4.0 to 3.4］；P = .82）。17の副次評価項目については、すべて両群間で同程度であった。搬送中の肺水腫を含む有害事象は、両群ともまれであった。"
+        },
+        {
+          "label": "結論および臨床的意義",
+          "label_en": "CONCLUSIONS AND RELEVANCE",
+          "content_en": "A more liberal fluid resuscitation strategy for the prehospital management of patients with suspected sepsis did not reduce mortality compared with more restrictive usual care.",
+          "content": "敗血症が疑われる患者の病院前管理において、より積極的な輸液蘇生戦略は、より制限的な通常ケアと比較して死亡率を低下させなかった。"
+        },
+        {
+          "label": "試験登録",
+          "label_en": "TRIAL REGISTRATION",
+          "content_en": "ClinicalTrials.gov Identifier: NCT03068741",
+          "content": "ClinicalTrials.gov識別番号：NCT03068741"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "感染が疑われ、発熱（38.0℃以上）および低血圧（収縮期血圧100 mm Hg未満）を呈し、救急隊員による静脈路確保が可能であった18歳以上の成人患者（解析対象1646例、年齢中央値76歳）",
+        "I": "病院前救護中および救急外来での引き継ぎまで、その後の収縮期血圧にかかわらず生理食塩水（0.9%塩化ナトリウム液）を最大2 Lまで投与する積極的輸液蘇生戦略（830例）",
+        "C": "収縮期血圧90 mm Hg未満の場合のみ生理食塩水を投与し、100 mm Hg以上に達したら中止する制限的な通常ケア戦略（816例）",
+        "O": "主要アウトカムである院内死亡率（90日以内の退院前死亡）は、積極的輸液群18.0%（149/830例）vs 通常輸液群18.3%（149/816例）であり、有意差は認められなかった（リスク比 0.98 [95% CI, 0.80-1.20]、未調整リスク差 −0.3% [95% CI, −4.0 to 3.4]、P = .82）。",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "43076208",
+      "updated_at": "2026-12-23 07:58:17"
+    },
     {
       "id": 94,
       "title": "Finerenone in Type 1 Diabetes and Chronic Kidney Disease",
@@ -56,7 +135,7 @@
       "nnt": null,
       "memo": null,
       "pmid": null,
-      "updated_at": "2026-12-18 05:02:35"
+      "updated_at": "2026-12-21 04:25:06"
     },
     {
       "id": 93,
