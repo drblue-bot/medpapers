@@ -1,6 +1,63 @@
 {
-  "exported_at": "2026-12-23T07:58:19.159Z",
+  "exported_at": "2026-12-25T05:32:24.288Z",
   "papers": [
+    {
+      "id": 96,
+      "title": "Risk of lung cancer among adults taking dipeptidyl peptidase 4 inhibitors and angiotensin-converting enzyme inhibitors: a population-based cohort study",
+      "title_ja": "ACE阻害薬服用中のDPP4阻害薬併用はSGLT2阻害薬併用と比較して肺がんリスク増加と関連する",
+      "journal": "International Journal of Epidemiology",
+      "year": 2026,
+      "authors": "Hong B, Yoo WH, Bea S, et al.",
+      "tags": [
+        "コホート研究",
+        "肺がん",
+        "肺",
+        "DPP4阻害薬",
+        "ARB/ACE阻害薬"
+      ],
+      "abstract_en": "Background Whether combined use of dipeptidyl peptidase 4 inhibitors (DPP4i) and angiotensin-converting enzyme inhibitors (ACEi) raises lung cancer risk via bradykinin and substance P accumulation remains unclear. We evaluated lung cancer risk associated with concomitant DPP4i use among ACEi users.\nMethods Using a nationwide database covering 2010–22, we identified adults on ACEi treatment. Initiation of DPP4i was compared to sodium-glucose cotransporter-2 inhibitors (SGLT2i), which showed a neutral effect on the risk of developing lung cancer, defined using a previously validated algorithm. Hazard ratios (HRs) of lung cancer were estimated after weighting by propensity score fine stratification.\nResults Among 42 108 ACEi initiators, 35 990 initiated DPP4i and 6118 initiated SGLT2i. Over a 4.7-year mean follow-up, initiation of DPP4i vs. SGLT2i while on ACEi treatment was associated with an elevated risk of lung cancer (HR 1.87 [95% confidence interval 1.04–3.36]). Replacing ACEi with angiotensin receptor blockers showed no association between DPP4i and lung cancer risk (HR 1.16 [0.92–1.46]). Among patients without concomitant ACEi use, DPP4i initiation was not associated with increased lung cancer risk (HR 1.10 [0.99–1.22]).\nConclusions Concomitant DPP4i use among ACEi users was associated with increased lung cancer risk compared with SGLT2i.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content_en": "Whether combined use of dipeptidyl peptidase 4 inhibitors (DPP4i) and angiotensin-converting enzyme inhibitors (ACEi) raises lung cancer risk via bradykinin and substance P accumulation remains unclear. We evaluated lung cancer risk associated with concomitant DPP4i use among ACEi users.",
+          "content": "ジペプチジルペプチダーゼ4阻害薬（DPP4i）とアンジオテンシン変換酵素阻害薬（ACEi）の併用が、ブラジキニンおよびサブスタンスPの蓄積を介して肺がんリスクを高めるかどうかは不明なままである。我々は、ACEi使用者におけるDPP4iの併用に関連する肺がんリスクを評価した。"
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content_en": "Using a nationwide database covering 2010–22, we identified adults on ACEi treatment. Initiation of DPP4i was compared to sodium-glucose cotransporter-2 inhibitors (SGLT2i), which showed a neutral effect on the risk of developing lung cancer, defined using a previously validated algorithm. Hazard ratios (HRs) of lung cancer were estimated after weighting by propensity score fine stratification.",
+          "content": "2010〜2022年をカバーする全国データベースを用いて、ACEi治療を受けている成人を同定した。DPP4iの開始を、事前検証されたアルゴリズムを用いて定義された肺がん発症リスクに対して中立的な効果を示したナトリウム・グルコース共輸送体2阻害薬（SGLT2i）と比較した。傾向スコア微細層別化による重み付け後、肺がんのハザード比（HR）を推定した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "Among 42 108 ACEi initiators, 35 990 initiated DPP4i and 6118 initiated SGLT2i. Over a 4.7-year mean follow-up, initiation of DPP4i vs. SGLT2i while on ACEi treatment was associated with an elevated risk of lung cancer (HR 1.87 [95% confidence interval 1.04–3.36]). Replacing ACEi with angiotensin receptor blockers showed no association between DPP4i and lung cancer risk (HR 1.16 [0.92–1.46]). Among patients without concomitant ACEi use, DPP4i initiation was not associated with increased lung cancer risk (HR 1.10 [0.99–1.22]).",
+          "content": "42,108例のACEi新規使用者において、35,990例がDPP4iを開始し、6,118例がSGLT2iを開始した。4.7年間の平均追跡期間において、ACEi治療中のDPP4i開始はSGLT2i開始と比較して肺がんリスクの上昇と関連していた（HR 1.87［95%信頼区間 1.04〜3.36］）。ACEiをアンジオテンシン受容体拮抗薬に置き換えた場合、DPP4iと肺がんリスクとの間に関連は示されなかった（HR 1.16［0.92〜1.46］）。ACEiの併用がない患者において、DPP4iの開始は肺がんリスクの上昇と関連していなかった（HR 1.10［0.99〜1.22］）。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusions",
+          "content_en": "Concomitant DPP4i use among ACEi users was associated with increased lung cancer risk compared with SGLT2i.",
+          "content": "ACEi使用者におけるDPP4iの併用は、SGLT2iと比較して肺がんリスクの上昇と関連していた。"
+        }
+      ],
+      "pico": {
+        "framework": "PECO",
+        "P": "ACE阻害薬（ACEi）による治療を受けている成人患者（2型糖尿病併発）",
+        "E": "DPP4阻害薬の併用開始",
+        "C": "SGLT2阻害薬の併用開始",
+        "O": "肺がんの発症リスク上昇（調整ハザード比 1.87、95%信頼区間 1.04–3.36）",
+        "NNT": null,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-12-25 05:32:21"
+    },
     {
       "id": 95,
       "title": "Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial",
@@ -76,9 +133,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font></div><div><p style=\"border: 0px; vertical-align: baseline; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">　敗血症が疑われる成人患者に対する病院到着前の救急車内の輸液蘇生戦略について、輸液を自由に行う戦略を採っても、制限的に行う通常輸液と比較して死亡率は低下しなかった。カナダ・Sunnybrook Health Sciences CentreのDamon C. Scales氏らPITSTOP Investigatorsが、同国オンタリオ州で行った無作為化試験の結果を報告した。敗血症患者に対しては、より早期の輸液蘇生が推奨されている。一方で、オンタリオ州では敗血症が疑われる患者に対し、救急車内では持続性低血圧が認められる場合にのみ輸液蘇生を行うものとされていた。そこで、研究グループは、その制限を撤廃し自由に静脈輸液を行う戦略が転帰を改善するか検討した。JAMA誌オンライン版2026年11月24日号掲載の報告。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">自由輸液群vs.通常輸液群の院内死亡を評価</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　本検討は、カナダ・オンタリオ州の4つの救急サービスとその搬送先病院で行われた多施設共同2×2要因無作為化試験である。敗血症が疑われる18歳以上の成人（感染症［肺炎、尿路感染症、髄膜炎など］の疑いがあり、発熱［救急隊員測定または直近24時間測定で38.0℃以上］、低血圧［収縮期血圧（SBP）100mmHg未満］、かつ救急隊員による静脈路の確保が可能な患者と定義）を対象とし、2020年3月23日～2025年8月20日に登録が行われた（最終フォローアップは2025年12月）。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　被験者は、病院到着までの間および救急救命部門に搬送されるまで、自由輸液（その後のSBP値を問わず最大2Lの生理食塩水を投与）を受ける群、または通常輸液（SBP値90mmHg未満の場合にのみ輸液を投与し、100mmHg以上の場合は投与を中止）を受ける群に無作為に割り付けられた。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主要評価項目は院内死亡（試験登録後90日以内の退院前死亡と定義）とした。副次評価項目は17項目で、90日時点の全死因死亡、入院率・期間、ICU入室、人工呼吸器装着、昇圧薬治療、透析、および病院到着後24時間以内の総輸液量などが含まれた。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">院内死亡18.0％vs.18.3％で有意差なし、17の副次評価項目も同等</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　1,686例が無作為化され、そのうち1,669例が適格要件を満たし、1,646例が主要評価項目の解析対象になった（自由輸液群830例、通常輸液群816例）。主要評価項目の解析対象の年齢中央値は76歳（四分位範囲[IQR]：63～85）、男性が938例（57.0％）であった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　両群のほとんどの患者は搬送中に輸液のボーラス投与を受けた（自由輸液群826/848例［97.4％］、通常輸液群700/821例［85.3％］）が、投与量は自由輸液群のほうが通常輸液群と比べて多かった（中央値1,500mL［IQR：1,000～2,000］vs.500mL［IQR：175～800］、平均値の群間差：910mL、95％信頼区間[CI]：857.3～962.9）。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　院内死亡は、自由輸液群149/830例（18.0％）、通常輸液群149/816例（18.3％）であった（リスク比：0.98［95％CI：0.80～1.20］、未調整リスク差：－0.3［95％CI：－4.0～3.4］、p＝0.82）。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　17項目の副次評価項目すべてで、両群の結果は類似していた。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　有害事象（搬送時の肺水腫など）の頻度も、両群で同程度であった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　なお本検討では、被験者は無作為化の際に、さらにセフトリアキソン投与群またはプラセボ投与群にも無作為化されたが、その比較結果については、「PITSTOP-Antibiotics試験」として、輸液戦略の結果と同日にJAMA誌へ掲載された。</span></font></div>",
       "pmid": "43076208",
-      "updated_at": "2026-12-23 07:58:17"
+      "updated_at": "2026-12-23 07:59:14"
     },
     {
       "id": 94,
