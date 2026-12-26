@@ -1,6 +1,68 @@
 {
-  "exported_at": "2026-12-25T05:32:24.288Z",
+  "exported_at": "2026-12-26T00:26:12.940Z",
   "papers": [
+    {
+      "id": 97,
+      "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
+      "title_ja": "インフルエンザ重症患者におけるオセルタミビル治療は生存率を改善せず、有害性の可能性が示唆された",
+      "journal": "The Lancet",
+      "year": 2026,
+      "authors": "Murthy S, Green C, Berry L, et al. (REMAP-CAP Investigators)",
+      "tags": [
+        "RCT",
+        "その他感染症",
+        "肺",
+        "薬物療法"
+      ],
+      "abstract_en": "The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.\n\nREMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.\n\nBetween March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03–4·52) for the 5-day oseltamivir group and 2·17 (1·05–4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.\n\nFor critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.\n\nCanadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "Background",
+          "content_en": "The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza.",
+          "content": "抗ウイルス薬オセルタミビルは、インフルエンザの重症患者の治療に広く使用されている。重症患者におけるその有効性に関するランダム化試験からのエビデンスは存在しない。我々は、インフルエンザの重症患者における生存率に対するオセルタミビル5日間および10日間の治療の有効性を、抗ウイルス治療なしと比較して検証することを目的とした。"
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content_en": "REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were critically ill patients aged 12 years and older with confirmed influenza severe respiratory infection who were receiving organ support, defined as receiving respiratory or cardiovascular support. Participants were randomly assigned without stratification to receive oseltamivir for 5 days, oseltamivir for 10 days, or no antiviral treatment. The primary outcome was 90-day mortality. The primary analysis population included all randomly assigned participants who had outcome data available at 90 days. Safety was analysed in the primary analysis population. This trial is registered with ClinicalTrials.gov, NCT02735707, and is ongoing.",
+          "content": "REMAP-CAPは、多施設共同、オープンラベル、ランダム化、対照、ベイズ適応型プラットフォーム試験である。適格な参加者は、呼吸器支援または循環器支援の受容と定義される臓器支援を受けている、確実なインフルエンザ重症呼吸器感染症を有する12歳以上の重症患者であった。参加者は層別化なしで、オセルタミビル5日間投与、オセルタミビル10日間投与、または抗ウイルス治療なしにランダムに割り付けられた。主要評価項目は90日死亡率であった。主要解析対象集団には、90日時点でアウトカムデータが得られたすべてのランダム割り付け参加者が含まれた。安全性は主要解析対象集団において解析された。本試験はClinicalTrials.gov（NCT02735707）に登録されており、継続中である。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Findings",
+          "content_en": "Between March 1, 2020, and March 13, 2026, 442 participants were randomly assigned to receive oseltamivir for 5 days (n=162), 10 days (n=156), or no antiviral (n=124) at 139 sites across 18 countries. At a scheduled adaptive analysis, both oseltamivir durations met a predefined inferiority threshold (<0·2% probability of being the optimal treatment in the influenza antiviral domain), triggering cessation of recruitment. By day 90, 17 (14%) of 124 patients in the no antiviral group, 32 (20%) of 162 patients in the 5-day oseltamivir group, and 30 (19%) of 155 patients in the 10-day oseltamivir group had died. The median adjusted odds ratio for 90-day mortality was 2·13 (95% credible interval 1·03–4·52) for the 5-day oseltamivir group and 2·17 (1·05–4·64) for the 10-day oseltamivir group, favouring no antiviral. For the 5-day and 10-day oseltamivir treatments, the posterior probabilities for harm were 98·0% and 98·2%, respectively. There were no notable differences in reported attributable adverse events between the oseltamivir and no antiviral groups.",
+          "content": "2020年3月1日から2026年3月13日までの間に、18カ国139施設において442名の参加者がオセルタミビル5日間投与群（n=162）、10日間投与群（n=156）、または抗ウイルス薬なし群（n=124）にランダムに割り付けられた。予定されていた適応的解析において、両方のオセルタミビル投与期間が事前に規定された劣性閾値（インフルエンザ抗ウイルス薬ドメインにおいて最適な治療法である確率が0.2%未満）を満たし、患者募集の中止が引き起こされた。90日目までに、抗ウイルス薬なし群の124名中17名（14%）、オセルタミビル5日間群の162名中32名（20%）、オセルタミビル10日間群の155名中30名（19%）が死亡した。90日死亡率の調整オッズ比の中央値は、オセルタミビル5日間群で2.13（95%信用区間 1.03–4.52）、オセルタミビル10日間群で2.17（1.05–4.64）であり、抗ウイルス薬なし群を優位とした。オセルタミビル5日間および10日間治療における害の事後確率は、それぞれ98.0%および98.2%であった。報告された因果関係のある有害事象について、オセルタミビル群と抗ウイルス薬なし群の間に顕著な差は認められなかった。"
+        },
+        {
+          "label": "解釈",
+          "label_en": "Interpretation",
+          "content_en": "For critically ill patients with influenza, treatment with oseltamivir was ineffective. Unexpectedly, there was a signal of harm with oseltamivir use.",
+          "content": "インフルエンザの重症患者において、オセルタミビルによる治療は無効であった。予期せぬことに、オセルタミビル使用による害のシグナルが認められた。"
+        },
+        {
+          "label": "資金提供",
+          "label_en": "Funding",
+          "content_en": "Canadian Institutes of Health Research, EU Horizon 2020, Australian National Health and Medical Research Council, Medical Research Future Fund, Presto, Japan Science and Technology Agency, Breast Cancer Research Foundation, Health Research Council of New Zealand, Te Niwha: Infectious Diseases Research Platform, UK National Institute of Health and Care Research, UK National Institute of Health and Care Research Imperial Biomedical Research Centre, Health Research Board of Ireland, French Ministry of Health, France 2030 Program, Minderoo Foundation, National University Health System Singapore, and University of Pittsburgh Medical Center.",
+          "content": "カナダ健康研究機構、EU Horizon 2020、オーストラリア国立健康医学研究評議会、医療研究未来基金、Presto、科学技術振興機構（JST）、乳がん研究財団、ニュージーランド健康研究評議会、Te Niwha：感染症研究プラットフォーム、英国国立健康ケア研究研究所（NIHR）、NIHRインペリアルバイオメディカルリサーチセンター、アイルランド健康研究ボード、フランス保健省、France 2030プログラム、Minderoo財団、シンガポール国立大学ヘルスシステム、ピッツバーグ大学メディカルセンター。"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "呼吸器または循環器の器官サポートを要する12歳以上のインフルエンザ確定重症患者（442例）",
+        "I": "オセルタミビル投与（5日間または10日間、75 mg 1日2回経口/経管）",
+        "C": "抗ウイルス薬投与なし",
+        "O": "主要アウトカム：90日全死亡率。抗ウイルス薬なし群 14%（17/124例）、オセルタミビル5日間群 20%（32/162例、調整OR 2.13, 95% CrI 1.03–4.52）、10日間群 19%（30/155例、調整OR 2.17, 95% CrI 1.05–4.64）。オセルタミビル治療は生存率改善効果を示さず劣性閾値を満たし（害の事後確率 5日群: 98.0%、10日群: 98.2%）、早期試験停止となった。",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "43198583",
+      "updated_at": "2026-12-26 00:26:11"
+    },
     {
       "id": 96,
       "title": "Risk of lung cancer among adults taking dipeptidyl peptidase 4 inhibitors and angiotensin-converting enzyme inhibitors: a population-based cohort study",
