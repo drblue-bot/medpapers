@@ -1,6 +1,81 @@
 {
-  "exported_at": "2026-12-26T00:26:12.940Z",
+  "exported_at": "2026-12-26T00:36:16.415Z",
   "papers": [
+    {
+      "id": 98,
+      "title": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial",
+      "title_ja": "複雑性尿路感染症または急性腎盂腎炎の入院成人において、セフェピム・ジデバクタムはメロペネムに対して全般的治療成功率の非劣性および優越性を示した",
+      "journal": "JAMA",
+      "year": 2026,
+      "authors": "Genov PP, Mladenov B, Shishkov D, et al.",
+      "tags": [
+        "RCT",
+        "その他感染症",
+        "泌尿器",
+        "薬物療法",
+        "抗菌薬"
+      ],
+      "abstract_en": "IMPORTANCE Complicated urinary tract infection (UTI) and acute pyelonephritis caused by multidrug-resistant gram-negative pathogens have limited treatment options. Cefepime-zidebactam is a β-lactam/β-lactam enhancer active against resistant gram-negative organisms.\nOBJECTIVE To determine whether cefepime-zidebactam is noninferior to meropenem for overall treatment success in hospitalized adults with complicated UTI or acute pyelonephritis.\nDESIGN, SETTING, AND PARTICIPANTS Phase 3, double-blind randomized clinical trial conducted at 44 centers in 9 countries worldwide from August 2022 to November 2024. Hospitalized adults with complicated UTI or acute pyelonephritis requiring intravenous antibacterial therapy were eligible.\nINTERVENTIONS Participants were randomized 2:1 to receive cefepime-zidebactam (3 g intravenously every 8 hours [2 g of cefepime plus 1 g of zidebactam]; n = 353) or meropenem (1 g intravenously every 8 hours; n = 177) for 7 to 10 days.\nMAIN OUTCOMES AND MEASURES The primary end point was overall treatment success, defined as clinical cure plus microbiologic eradication, at the test-of-cure visit (17 ± 3 days after randomization) in the primary efficacy population. The noninferiority margin was −15 percentage points.\nRESULTS Among 530 randomized participants, 529 received treatment (median age, 69 [IQR, 58-76] years; 295 [55.8%] male); 417 were included in the primary efficacy population. Overall treatment success at the test-of-cure visit occurred in 89.0% (250/281) with cefepime-zidebactam vs 68.4% (93/136) with meropenem (difference, 20.6 [95% CI, 12.3-29.5] percentage points), meeting noninferiority. Clinical cure was similar (96.8% [272/281] vs 94.9% [129/136], respectively) and microbiologic eradication was higher with cefepime-zidebactam (91.1% [256/281] vs 70.6% [96/136], respectively). Treatment-emergent adverse events occurred in 31.8% (112/352) vs 28.2% (50/177), respectively.\nCONCLUSIONS AND RELEVANCE Cefepime-zidebactam was noninferior to meropenem for overall treatment success in hospitalized adults with complicated UTI or acute pyelonephritis, supporting its use for gram-negative complicated UTI and acute pyelonephritis.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "重要性",
+          "label_en": "IMPORTANCE",
+          "content_en": "Complicated urinary tract infection (UTI) and acute pyelonephritis caused by multidrug-resistant gram-negative pathogens have limited treatment options. Cefepime-zidebactam is a β-lactam/β-lactam enhancer active against resistant gram-negative organisms.",
+          "content": "多剤耐性グラム陰性病原体によって引き起こされる複雑性尿路感染症（UTI）および急性腎盂腎炎は、治療の選択肢が限られている。セフェピム・ジデバクタムは、耐性グラム陰性菌に対して活性を示すβ-ラクタム/β-ラクタムエンハンサーである。"
+        },
+        {
+          "label": "目的",
+          "label_en": "OBJECTIVE",
+          "content_en": "To determine whether cefepime-zidebactam is noninferior to meropenem for overall treatment success in hospitalized adults with complicated UTI or acute pyelonephritis.",
+          "content": "複雑性UTIまたは急性腎盂腎炎で入院した成人患者における総合治療成功に関して、セフェピム・ジデバクタムがメロペネムに対して非劣性であるかどうかを判定すること。"
+        },
+        {
+          "label": "設計、設定、および対象者",
+          "label_en": "DESIGN, SETTING, AND PARTICIPANTS",
+          "content_en": "Phase 3, double-blind randomized clinical trial conducted at 44 centers in 9 countries worldwide from August 2022 to November 2024. Hospitalized adults with complicated UTI or acute pyelonephritis requiring intravenous antibacterial therapy were eligible.",
+          "content": "2022年8月から2024年11月までに世界9カ国の44施設で実施された第3相二重盲検ランダム化臨床試験。静脈内抗菌薬療法を必要とする複雑性UTIまたは急性腎盂腎炎で入院した成人が適格とされた。"
+        },
+        {
+          "label": "介入",
+          "label_en": "INTERVENTIONS",
+          "content_en": "Participants were randomized 2:1 to receive cefepime-zidebactam (3 g intravenously every 8 hours [2 g of cefepime plus 1 g of zidebactam]; n = 353) or meropenem (1 g intravenously every 8 hours; n = 177) for 7 to 10 days.",
+          "content": "対象者はセフェピム・ジデバクタム（8時間ごとに3 gを静脈内投与［セフェピム2 g＋ジデバクタム1 g］；n = 353）またはメロペネム（8時間ごとに1 gを静脈内投与；n = 177）を7〜10日間投与されるよう2:1の割合でランダムに割り付けられた。"
+        },
+        {
+          "label": "主要評価項目および測定",
+          "label_en": "MAIN OUTCOMES AND MEASURES",
+          "content_en": "The primary end point was overall treatment success, defined as clinical cure plus microbiologic eradication, at the test-of-cure visit (17 ± 3 days after randomization) in the primary efficacy population. The noninferiority margin was −15 percentage points.",
+          "content": "主要エンドポイントは、主要有効性解析集団における治癒判定訪問時（ランダム化後17 ± 3日）の総合治療成功であり、臨床的治癒と細菌学的除菌の組み合わせとして定義された。非劣性マージンは−15パーセントポイントであった。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "Among 530 randomized participants, 529 received treatment (median age, 69 [IQR, 58-76] years; 295 [55.8%] male); 417 were included in the primary efficacy population. Overall treatment success at the test-of-cure visit occurred in 89.0% (250/281) with cefepime-zidebactam vs 68.4% (93/136) with meropenem (difference, 20.6 [95% CI, 12.3-29.5] percentage points), meeting noninferiority. Clinical cure was similar (96.8% [272/281] vs 94.9% [129/136], respectively) and microbiologic eradication was higher with cefepime-zidebactam (91.1% [256/281] vs 70.6% [96/136], respectively). Treatment-emergent adverse events occurred in 31.8% (112/352) vs 28.2% (50/177), respectively.",
+          "content": "ランダム化された530名の対象者のうち、529名が治療を受けた（中央値年齢69歳［IQR, 58-76歳］；295名［55.8%］が男性）；417名が主要有効性解析集団に含まれた。治癒判定訪問時における総合治療成功率は、セフェピム・ジデバクタム群で89.0%（250/281）、メロペネム群で68.4%（93/136）であり（差、20.6［95% CI, 12.3-29.5］パーセントポイント）、非劣性を満たした。臨床的治癒率は同程度であり（それぞれ96.8%［272/281］vs 94.9%［129/136］）、細菌学的除菌率はセフェピム・ジデバクタム群でより高かった（それぞれ91.1%［256/281］vs 70.6%［96/136］）。治療発現有害事象の発現率はそれぞれ31.8%（112/352）vs 28.2%（50/177）であった。"
+        },
+        {
+          "label": "結論および意義",
+          "label_en": "CONCLUSIONS AND RELEVANCE",
+          "content_en": "Cefepime-zidebactam was noninferior to meropenem for overall treatment success in hospitalized adults with complicated UTI or acute pyelonephritis, supporting its use for gram-negative complicated UTI and acute pyelonephritis.",
+          "content": "セフェピム・ジデバクタムは、複雑性UTIまたは急性腎盂腎炎の成人入院患者における総合治療成功においてメロペネムに対し非劣性であり、グラム陰性菌による複雑性UTIおよび急性腎盂腎炎に対するその使用を支持するものであった。"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "静脈内抗菌薬療法を要する複雑性尿路感染症または急性腎盂腎炎で入院した成人患者（417例）",
+        "I": "セフェピム・ジデバクタム（3g 静注 8時間ごと、7〜10日間）",
+        "C": "メロペネム（1g 静注 8時間ごと、7〜10日間）",
+        "O": "治癒判定訪問時（17±3日目）における全般的治療成功率（臨床的治癒＋微生物学的消失）はセフェピム・ジデバクタム群で89.0%（250/281例）、メロペネム群で68.4%（93/136例）であり、群間差20.6%（95% CI: 12.3〜29.5%）で非劣性および事前の階層的検定による優越性を満たした。",
+        "NNT": 4.9,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "43111799",
+      "updated_at": "2026-12-26 00:36:13"
+    },
     {
       "id": 97,
       "title": "Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial",
@@ -59,9 +134,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">CareNetより</font></p><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\"><br></font></p><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">　重症のインフルエンザ入院患者へのオセルタミビルによる治療は、抗ウイルス薬非投与と比較して、生存転帰を改善せず、むしろ予期せぬ有害性のシグナルが認められたことを、カナダ・ブリティッシュコロンビア大学のSrinivas Murthy氏らREMAP-CAP Investigatorsが「REMAP-CAP試験」の結果で報告した。オセルタミビルのインフルエンザに対する有効性を報告した臨床試験の多くは、非重症の外来患者を対象としたもので、重症の入院患者における有効性を検討した無作為化試験はなかった。Lancet誌オンライン版2026年12月16日号掲載の報告。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">オセルタミビル5日間または10日間投与を抗ウイルス薬非投与と比較</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　REMAP-CAP試験は、呼吸器感染症で入院した患者に対する有効な治療戦略を特定するためにデザインされた多施設共同無作為化非盲検アダプティブプラットフォーム試験で、今回はインフルエンザ抗ウイルス薬ドメインに関する報告である。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究グループは、インフルエンザと確定診断された12歳以上の重症の入院患者で、呼吸器補助（高流量経鼻酸素療法または非侵襲的・侵襲的人工呼吸）または心血管補助（昇圧薬または強心薬）を受けている患者を、オセルタミビル（75mgを1日2回）5日間投与群、10日間投与群、または抗ウイルス薬非投与群に、層別化せずに無作為に割り付け、退院または規定の投与期間終了のいずれか早い時点まで投与を継続し、無作為化後90日間追跡調査した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主要評価項目は90日死亡率で、無作為化され90日時点でアウトカムデータが得られたすべての患者を主要解析対象集団とした。安全性についても、主要解析対象集団において解析した。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">90日死亡率は5日間群20％、10日間群19％、非投与群14％</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　本試験ドメインは、2020年3月1日より無作為化が開始された。2026年3月13日、独立データ安全性モニタリング委員会は、事前に予定されたアダプティブ解析において、オセルタミビル両投与期間群が事前に規定された劣性基準（介入が最適である確率が0.2％未満）を満たしたと報告し、オセルタミビル両投与期間群の患者登録が中止された。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　2020年3月1日～2026年3月13日に18ヵ国139施設で442例が無作為化され（オセルタミビル5日間投与群162例、10日間投与群156例、抗ウイルス薬非投与群124例）、このうちアウトカムデータが得られなかった1例を除く441例が主要解析対象集団となった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　90日死亡率は、オセルタミビル5日間投与群20％（32/162例）、10日間投与群19％（30/155例）、抗ウイルス薬非投与群14％（17/124例）であった。抗ウイルス薬非投与群に対する補正後オッズ比の中央値は、5日間投与群2.13（95％信用区間[CrI]：1.03～4.52）、10日間投与群2.17（95％CrI：1.05～4.64）であった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　また、有害性（オッズ比が1を超える）の事後確率は、オセルタミビル5日間投与群98.0％、10日間投与群98.2％であった。本試験の介入に起因する有害事象について、オセルタミビル群と抗ウイルス薬非投与群の間で顕著な違いは認められなかった。</span></font>",
       "pmid": "43198583",
-      "updated_at": "2026-12-26 00:26:11"
+      "updated_at": "2026-12-26 00:30:34"
     },
     {
       "id": 96,
