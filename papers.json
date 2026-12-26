@@ -1,6 +1,63 @@
 {
-  "exported_at": "2026-12-26T01:46:06.787Z",
+  "exported_at": "2026-12-26T01:55:42.998Z",
   "papers": [
+    {
+      "id": 100,
+      "title": "Prevention of Venous Thromboembolism after Total Hip or Knee Replacement",
+      "title_ja": "人工股関節または膝関節全置換術後の静脈血栓塞栓症予防においてアスピリンはリバーロキサバンおよびワルファリンに対して非劣性を示さなかった",
+      "journal": "The New England Journal of Medicine",
+      "year": 2026,
+      "authors": "Pellegrini VD Jr, Lambourne CA, Magder LS, et al.",
+      "tags": [
+        "RCT",
+        "関節リウマチ",
+        "骨関節",
+        "抗凝固薬",
+        "抗血小板薬"
+      ],
+      "abstract_en": "BACKGROUND: Studies comparing aspirin with anticoagulants for venous thromboembolism (VTE) prophylaxis after total hip or knee arthroplasty have had conflicting results. METHODS: In a comparative-effectiveness noninferiority trial, we randomly assigned patients undergoing elective hip or knee arthroplasty to receive aspirin (81 mg twice daily), warfarin (to a target international normalized ratio of 2.0), or rivaroxaban (10 mg daily) for 30 days. The composite primary effectiveness outcome (death from any cause or symptomatic VTE) and primary safety outcome (bleeding, reoperation for wound problems, or myocardial infarction) were evaluated through 6 months in a blinded fashion. The noninferiority margin for the risk difference was 0.69 percentage points. RESULTS: Among 18,883 participants who had undergone randomization, 15,317 (7214 with hip arthroplasty and 8103 with knee arthroplasty) were included in the primary per-protocol analysis. A primary effectiveness outcome event occurred in 77 of 6090 participants (1.26%) in the aspirin group, in 52 of 4231 (1.23%) in the warfarin group, and in 47 of 4996 (0.94%) in the rivaroxaban group; a primary safety outcome event occurred in 177 (2.91%), 142 (3.36%), and 174 (3.48%), respectively. In pairwise comparisons, 6-month risks of a primary effectiveness outcome event were 1.24% and 0.94% for aspirin versus rivaroxaban (difference, 0.30 percentage points; 95% confidence interval [CI], −0.20 to 0.81); 1.24% and 1.01% for aspirin versus warfarin (difference, 0.23 percentage points; 95% CI, −0.34 to 0.81); and 1.13% and 1.10% for warfarin versus rivaroxaban (difference, 0.03 percentage points; 95% CI, −0.57 to 0.63). Risks of a primary safety outcome event were 3.70% and 3.02% for rivaroxaban versus aspirin (difference, 0.68 percentage points; 95% CI, −0.04 to 1.41); 3.65% and 2.88% for warfarin versus aspirin (difference, 0.77 percentage points; 95% CI, −0.04 to 1.58); and 3.59% and 3.61% for rivaroxaban versus warfarin (difference, −0.02 percentage points; 95% CI, −0.89 to 0.85). Intention-to-treat analyses yielded similar results. CONCLUSIONS: Aspirin prophylaxis after total hip or knee arthroplasty was not noninferior to rivaroxaban or warfarin with respect to death or symptomatic VTE. Warfarin and rivaroxaban were not noninferior to aspirin for safety. (Funded by the Patient-Centered Outcomes Research Institute; PEPPER ClinicalTrials.gov number, NCT02810704.)",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "背景",
+          "label_en": "BACKGROUND",
+          "content_en": "Studies comparing aspirin with anticoagulants for venous thromboembolism (VTE) prophylaxis after total hip or knee arthroplasty have had conflicting results.",
+          "content": "全人工股関節または膝関節置換術後の静脈血栓塞栓症（VTE）予防のためにアスピリンと抗凝固薬を比較した研究では、相反する結果が得られている。"
+        },
+        {
+          "label": "方法",
+          "label_en": "METHODS",
+          "content_en": "In a comparative-effectiveness noninferiority trial, we randomly assigned patients undergoing elective hip or knee arthroplasty to receive aspirin (81 mg twice daily), warfarin (to a target international normalized ratio of 2.0), or rivaroxaban (10 mg daily) for 30 days. The composite primary effectiveness outcome (death from any cause or symptomatic VTE) and primary safety outcome (bleeding, reoperation for wound problems, or myocardial infarction) were evaluated through 6 months in a blinded fashion. The noninferiority margin for the risk difference was 0.69 percentage points.",
+          "content": "臨床的実効性比較非劣性試験において、我々は待機的股関節または膝関節置換術を受ける患者を、アスピリン（81 mgを1日2回）、ワルファリン（目標国際標準化比2.0）、またはリバーロキサバン（10 mgを1日1回）を30日間投与する群にランダムに割り付けた。複合主要有効性アウトカム（全死因死亡または症候性VTE）および主要安全性アウトカム（出血、創部問題による再手術、または心筋梗塞）を、盲検化された方法で6か月間にわたり評価した。リスク差の非劣性マージンは0.69パーセントポイントであった。"
+        },
+        {
+          "label": "結果",
+          "label_en": "RESULTS",
+          "content_en": "Among 18,883 participants who had undergone randomization, 15,317 (7214 with hip arthroplasty and 8103 with knee arthroplasty) were included in the primary per-protocol analysis. A primary effectiveness outcome event occurred in 77 of 6090 participants (1.26%) in the aspirin group, in 52 of 4231 (1.23%) in the warfarin group, and in 47 of 4996 (0.94%) in the rivaroxaban group; a primary safety outcome event occurred in 177 (2.91%), 142 (3.36%), and 174 (3.48%), respectively. In pairwise comparisons, 6-month risks of a primary effectiveness outcome event were 1.24% and 0.94% for aspirin versus rivaroxaban (difference, 0.30 percentage points; 95% confidence interval [CI], −0.20 to 0.81); 1.24% and 1.01% for aspirin versus warfarin (difference, 0.23 percentage points; 95% CI, −0.34 to 0.81); and 1.13% and 1.10% for warfarin versus rivaroxaban (difference, 0.03 percentage points; 95% CI, −0.57 to 0.63). Risks of a primary safety outcome event were 3.70% and 3.02% for rivaroxaban versus aspirin (difference, 0.68 percentage points; 95% CI, −0.04 to 1.41); 3.65% and 2.88% for warfarin versus aspirin (difference, 0.77 percentage points; 95% CI, −0.04 to 1.58); and 3.59% and 3.61% for rivaroxaban versus warfarin (difference, −0.02 percentage points; 95% CI, −0.89 to 0.85). Intention-to-treat analyses yielded similar results.",
+          "content": "ランダム化を受けた18,883人の参加者のうち、15,317人（股関節置換術7,214人および膝関節置換術8,103人）が主要プロトコル適合解析に含まれた。主要有効性アウトカムイベントは、アスピリン群の6,090人中77人（1.26%）、ワルファリン群の4,231人中52人（1.23%）、リバーロキサバン群の4,996人中47人（0.94%）に発生し、主要安全性アウトカムイベントはそれぞれ177人（2.91%）、142人（3.36%）、174人（3.48%）に発生した。ペア対比において、6か月時点の主要有効性アウトカムイベントのリスクは、アスピリン対リバーロキサバンで1.24%および0.94%（差：0.30パーセントポイント；95%信頼区間[CI]：−0.20〜0.81）、アスピリン対ワルファリンで1.24%および1.01%（差：0.23パーセントポイント；95% CI：−0.34〜0.81）、ワルファリン対リバーロキサバンで1.13%および1.10%（差：0.03パーセントポイント；95% CI：−0.57〜0.63）であった。主要安全性アウトカムイベントのリスクは、リバーロキサバン対アスピリンで3.70%および3.02%（差：0.68パーセントポイント；95% CI：−0.04〜1.41）、ワルファリン対アスピリンで3.65%および2.88%（差：0.77パーセントポイント；95% CI：−0.04〜1.58）、リバーロキサバン対ワルファリンで3.59%および3.61%（差：−0.02パーセントポイント；95% CI：−0.89〜0.85）であった。Intention-to-treat解析でも同様の結果が得られた。"
+        },
+        {
+          "label": "結論",
+          "label_en": "CONCLUSIONS",
+          "content_en": "Aspirin prophylaxis after total hip or knee arthroplasty was not noninferior to rivaroxaban or warfarin with respect to death or symptomatic VTE. Warfarin and rivaroxaban were not noninferior to aspirin for safety. (Funded by the Patient-Centered Outcomes Research Institute; PEPPER ClinicalTrials.gov number, NCT02810704.)",
+          "content": "全人工股関節または膝関節置換術後のアスピリン予防投与は、死亡または症候性VTEに関してリバーロキサバンまたはワルファリンに対し非劣性ではなかった。ワルファリンおよびリバーロキサバンは、安全性に関してアスピリンに対し非劣性ではなかった。（Patient-Centered Outcomes Research Instituteから資金提供を受ける；PEPPER ClinicalTrials.gov番号：NCT02810704。）"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "待機的人工股関節または膝関節全置換術を受ける患者（15,317例）",
+        "I": "アスピリン群（81 mg 1日2回、30日間）",
+        "C": "ワルファリン群（目標INR 2.0）またはリバーロキサバン群（10 mg 1日1回）",
+        "O": "主要有効性アウトカム（全死因死亡または症候性VTE）発生率はアスピリン群1.26%、ワルファリン群1.23%、リバーロキサバン群0.94%。アスピリンはリバーロキサバン（リスク差 0.30%ポイント [95% CI, -0.20〜0.81], p=0.10）およびワルファリン（リスク差 0.23%ポイント [95% CI, -0.34〜0.81], p=0.09）に対し非劣性を示せなかった。主要安全性アウトカム（出血、創部感染再手術、心筋梗塞）でもワルファリン・リバーロキサバンはアスピリンに対し非劣性を示せなかった。",
+        "NNT": null,
+        "significant": false
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": "43013818",
+      "updated_at": "2026-12-26 01:55:41"
+    },
     {
       "id": 99,
       "title": "Interrupting Prolonged Sitting Improves Glucose Regulation More Than Continuous Walking in Adults With Overweight/Obesity",
@@ -59,9 +116,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<font size=\"2\">CareNetより</font><div><font size=\"2\"><br></font></div><div><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">過体重・肥満の成人30人を対象とした6週間の比較試験</font></h2><font size=\"2\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　血糖コントロールをウォーキングで改善しようとする場合、1日1回まとめて長時間行うのと、短時間に分けてこまめに行うのとで、効果に差があるのだろうか？この疑問に対する一つの答えが報告された。過体重や肥満の人では、短時間の速歩をこまめに行う方が効果的だという。米コロラド大学アンシュッツメディカルキャンパスおよびフランス国立科学研究センターのAudrey Bergouignan氏らの研究によるもので、詳細は「Obesity」に11月18日付で掲載された。論文の責任著者である同氏は、「われわれの研究結果は、1日を通して身体活動をどのように配分するかが、どれだけの量をこなすかと同じくらい重要である可能性を示唆している」と述べている。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　この研究は、過体重または肥満（BMI 25～38）に該当し、6カ月を超えて体重が安定していて、座って過ごす時間が長く（1日6時間超）、運動量が少ない（中程度以上の強度の運動が週150分未満または1日の歩数が6,500歩未満）、18～45歳の成人30人を対象に実施された。参加者の平均年齢は34.2歳、女性の割合は53.3％、平均BMIは29.5で、1日に座って過ごす時間は平均10.5時間、歩数は平均4,753歩だった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　性別の分布が偏らないように考慮した上で無作為に2群に分け、1群は1日45分間の速歩を1回にまとめて行う「集中速歩群」とし、他の1群は1回5分間の速歩を約1時間おきに1日10回行うよう指示し、1日当たり計45分間の速歩を目標とする「分散速歩群」とした。これを週に5日、6週間にわたって継続。介入期間中には、食習慣を変えず、また意図的な減量を行わないように指示した。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　6週間後、分散速歩群は、集中速歩群に比べて血糖コントロールに関する一部の指標が有意に改善した。例えば、血糖値が目標範囲（70～140 mg/dL）内にある時間の割合は、集中速歩群では介入前の89％から介入後には80％に低下したのに対し、分散速歩群では82％から94％に増加した。また、血糖値の変動の大きさを示す変動係数（CV）は、分散速歩群では3.3パーセントポイント有意に低下したが、集中速歩群では有意な変化は認められず、両群の変化量には有意差が認められた（p＝0.018）。これらの改善は、主に血糖値が低くなり過ぎることが抑えられたことによるものであり、平均血糖値や最高血糖値の低下によるものではなかった。一方、血糖値を下げるホルモンであるインスリンの効きやすさには、いずれの群でも有意な改善は認められなかった。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究者らによると、過去の研究から、長時間座り続けることを避け、途中で体を動かすことで血流が増加し、筋肉にブドウ糖が届きやすくなることが示されているという。こまめな短時間運動を数日間にわたって繰り返し行うことで、筋肉がインスリンの作用に頼らずにブドウ糖を取り込む能力が高まる可能性もあるとのことだ。</span><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　Bergouignan氏は、「単回の運動だけに頼るのではなく、長時間座っている状態を定期的に短いウォーキングで中断することによって、特に2型糖尿病を発症するリスクのある人には、血糖コントロール上、より大きなメリットを得られる可能性がある」と述べている。ただし著者らは、本研究は研究参加者数が少ない小規模なものであり、介入期間も短いため、今回認められた血糖コントロールの改善が実際の健康上のメリットにつながるかどうかについては、さらなる研究が必要であるとしている。</span></font></div>",
       "pmid": null,
-      "updated_at": "2026-12-26 01:46:03"
+      "updated_at": "2026-12-26 01:53:05"
     },
     {
       "id": 98,
