@@ -1,6 +1,68 @@
 {
-  "exported_at": "2026-12-26T00:36:16.415Z",
+  "exported_at": "2026-12-26T01:46:06.787Z",
   "papers": [
+    {
+      "id": 99,
+      "title": "Interrupting Prolonged Sitting Improves Glucose Regulation More Than Continuous Walking in Adults With Overweight/Obesity",
+      "title_ja": "長時間の座りっぱなしの中断（頻回な短時間歩行）は過体重・肥満成人において連続歩行よりも血糖調節および日内血糖変動を大きく改善する",
+      "journal": "Obesity",
+      "year": 2026,
+      "authors": "Pinto AJ, De Jong NP, Broussard JL, Simon C, Mendez C, Lange AH, Schreck L, Pan Z, Bessesen DH, Bergouignan A.",
+      "tags": [
+        "RCT",
+        "肥満",
+        "内分泌",
+        "運動療法"
+      ],
+      "abstract_en": "Objective: This study compared the sustained effects of interrupting sedentary behavior (SB) with short walking bouts versus a duration-matched continuous bout on glucose homeostasis in adults with overweight/obesity.\nMethods: Thirty participants (16F/14M, 34±7 years, 29.5±3.2kg/m2) were randomized to 45min/day of brisk walking, 5days/week for 6weeks, performed either as short bouts throughout the day (BREAK) or a single continuous bout (ONE). Total SB/physical activity (accelerometry) and energy expenditure (doubly labeled water) changed similarly across groups, but only BREAK reduced prolonged sitting. Insulin sensitivity (intravenous glucose tolerance test [IVGTT]) and glucose excursions (continuous glucose monitoring) were measured before and after the interventions. Group-by-time interactions were tested using linear mixed models.\nResults: Although neither intervention enhanced insulin sensitivity (p=0.366), BREAK produced more favorable changes in IVGTT-derived glucose AUC (−1652.9mg/dLmin−1 [−2985.7, −320.1]) and glucose tolerance index (KG; 0.54%/min [−0.01%, 1.09%]) compared with ONE. BREAK also improved free-living daily time in range (82%–94%, odds ratio: 7.2 [1.1, 46.1]), coefficient of variation (−4.4% [−7.9%, −0.8%]), and average daily risk ratio (−9.4 [−16.4, −2.3]) relative to ONE.\nConclusions: Despite similar total active dose, interrupting prolonged SB with frequent active breaks produced more favorable changes in glucose tolerance and glycemic variability, but not insulin sensitivity, than a single continuous bout.",
+      "abstract_ja": null,
+      "abstract_sections": [
+        {
+          "label": "目的",
+          "label_en": "Objective",
+          "content_en": "This study compared the sustained effects of interrupting sedentary behavior (SB) with short walking bouts versus a duration-matched continuous bout on glucose homeostasis in adults with overweight/obesity.",
+          "content": "本研究では、過体重/肥満の成人を対象に、座りがちな行動（SB）を短い歩行セッションで中断することの持続的な効果と、時間が一致した単一の連続歩行セッションの効果を、血糖恒常性において比較した。"
+        },
+        {
+          "label": "方法",
+          "label_en": "Methods",
+          "content_en": "Thirty participants (16F/14M, 34±7 years, 29.5±3.2kg/m2) were randomized to 45min/day of brisk walking, 5days/week for 6weeks, performed either as short bouts throughout the day (BREAK) or a single continuous bout (ONE). Total SB/physical activity (accelerometry) and energy expenditure (doubly labeled water) changed similarly across groups, but only BREAK reduced prolonged sitting. Insulin sensitivity (intravenous glucose tolerance test [IVGTT]) and glucose excursions (continuous glucose monitoring) were measured before and after the interventions. Group-by-time interactions were tested using linear mixed models.",
+          "content": "30名の参加者（女性16名/男性14名、34±7歳、29.5±3.2 kg/m²）を、1日45分、週5日、6週間の早歩きにランダムに割り付け、一日を通して短いセッションとして実施する群（BREAK）または単一の連続セッションとして実施する群（ONE）に分けた。総SB/身体活動量（加速度計）およびエネルギー消費量（二重標識水法）は両群で同様に変化したが、長時間の座りっぱなしを減少させたのはBREAK群のみであった。介入前後にインスリン感受性（静脈内ブドウ糖負荷試験［IVGTT］）および血糖変動（持続血糖測定）を測定した。線形混合モデルを用いて、群×時間の相互作用を検証した。"
+        },
+        {
+          "label": "結果",
+          "label_en": "Results",
+          "content_en": "Although neither intervention enhanced insulin sensitivity (p=0.366), BREAK produced more favorable changes in IVGTT-derived glucose AUC (−1652.9mg/dLmin−1 [−2985.7, −320.1]) and glucose tolerance index (KG; 0.54%/min [−0.01%, 1.09%]) compared with ONE. BREAK also improved free-living daily time in range (82%–94%, odds ratio: 7.2 [1.1, 46.1]), coefficient of variation (−4.4% [−7.9%, −0.8%]), and average daily risk ratio (−9.4 [−16.4, −2.3]) relative to ONE.",
+          "content": "いずれの介入もインスリン感受性を増強しなかったが（p=0.366）、BREAK群はONE群と比較して、IVGTT由来の血糖AUC（−1652.9 mg/dL·min⁻¹ [−2985.7, −320.1]）およびブドウ糖耐性指数（KG；0.54%/min [−0.01%, 1.09%]）においてより良好な変化を示した。また、BREAK群はONE群と比較して、自由生活下での1日あたりのタイム・イン・レンジ（82%〜94%、オッズ比：7.2 [1.1, 46.1]）、変動係数（−4.4% [−7.9%, −0.8%]）、および平均日内リスク比（−9.4 [−16.4, −2.3]）を改善した。"
+        },
+        {
+          "label": "結論",
+          "label_en": "Conclusions",
+          "content_en": "Despite similar total active dose, interrupting prolonged SB with frequent active breaks produced more favorable changes in glucose tolerance and glycemic variability, but not insulin sensitivity, than a single continuous bout.",
+          "content": "総活動量が同様であったにもかかわらず、頻繁なアクティブブレイクで長時間のSBを中断することは、単一の連続セッションよりもブドウ糖耐性および血糖変動においてより良好な変化をもたらしたが、インスリン感受性においては変化をもたらさなかった。"
+        },
+        {
+          "label": "臨床試験登録",
+          "label_en": "Trial Registration",
+          "content_en": "ClinicalTrials.gov NCT02998892",
+          "content": "ClinicalTrials.gov NCT02998892"
+        }
+      ],
+      "pico": {
+        "framework": "PICO",
+        "P": "坐位時間が長く身体活動が不足している過体重・肥満の成人（30名、平均年齢34.2歳、平均BMI 29.5 kg/m²）",
+        "I": "頻回な短時間歩行による座りっぱなしの中断（BREAK群：5分間の早歩き×10回/日を目指し、計45分/日、週5日、6週間）",
+        "C": "1回の連続した歩行（ONE群：45分間の連続早歩き×1回/日、週5日、6週間）",
+        "O": "BREAK群はONE群と比較して、IVGTTにおける血糖AUCの有意な減少（推定平均差 −1652.9 mg/dL·min⁻¹, p=0.017）、耐糖能指数（KG）の改善傾向（p=0.056）、CGMにおける目標血糖時間内率（TIR）の増加（82%から94%へ増加、対ONE群オッズ比 7.2 [95% CI: 1.1, 46.1], p=0.039）、血糖変動係数（CV）の減少（差 −4.4% [95% CI: −7.9%, −0.8%], p=0.018）、平均日内リスク比（ADRR）の減少（差 −9.4 [95% CI: −16.4, −2.3], p=0.011）を認めた。なお、両群間で全身インスリン感受性（SI）に有意な変化の差は認められなかった（p=0.366）。",
+        "NNT": null,
+        "significant": true
+      },
+      "key_results": null,
+      "nnt": null,
+      "memo": null,
+      "pmid": null,
+      "updated_at": "2026-12-26 01:46:03"
+    },
     {
       "id": 98,
       "title": "Cefepime-Zidebactam vs Meropenem for Complicated Urinary Tract Infection or Acute Pyelonephritis: A Randomized Clinical Trial",
@@ -72,9 +134,9 @@
       },
       "key_results": null,
       "nnt": null,
-      "memo": null,
+      "memo": "<p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">ケアネットより</font></p><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\"><br></font></p><p style=\"border: 0px; vertical-align: baseline; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">　複雑性尿路感染症（cUTI）または急性腎盂腎炎の成人患者において、新規配合抗菌薬セフェピム/zidebactamはカルバペネム系抗菌薬メロペネムに対し、臨床的＋微生物学的治療成功に関して非劣性であることが示された。ブルガリア・University Multiprofile Hospital for Active Treatment KanevのPencho P. Genov氏らが第III相二重盲検無作為化試験の結果を報告した。多剤耐性グラム陰性菌によるcUTIおよび急性腎盂腎炎の治療選択肢は限られている。セフェピム/zidebactamは、第4世代セファロスポリン系抗菌薬セフェピムと、耐性グラム陰性菌に活性を示すファーストインクラスのβ-ラクタム・エンハンサーであるzidebactamを配合した注射製剤である。JAMA誌オンライン版2026年11月30日号掲載の報告。<br><br></font></p><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">cUTIまたは急性腎盂腎炎の入院患者を対象に試験</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　本検討は2022年8月～2024年11月に、米国、EU加盟国、インド、メキシコ、中国を含む9ヵ国の44施設で、cUTIまたは急性腎盂腎炎を呈し静注抗菌薬療法を必要とする成人入院患者を適格対象として実施された。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　研究グループは被験者を、7～10日間セフェピム/zidebactam 3g（セフェピム2g＋zidebactam 1g）を8時間ごとに静脈内投与する群またはメロペネム1gを8時間ごとに静脈内投与する群に、2対1の割合で無作為に割り付けた。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　主要評価項目は、主要有効性解析集団における治療成功（臨床的治癒かつ微生物学的消失で定義）で、治癒判定時（無作為化後17±3日）に評価した（非劣性マージンは－15％ポイント）。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"></font><h2 class=\"title02_border_none\" style=\"padding-top: 6px; padding-bottom: 6px; border: 0px; vertical-align: baseline; line-height: 1.4; caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><font size=\"2\">治療成功率、セフェピム/zidebactam群89.0％、メロペネム群68.4％</font></h2><font size=\"2\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　無作為化された530例（セフェピム/zidebactam群353例、メロペネム群177例）のうち、529例が少なくとも1回試験薬の投与を受けた（修正ITT集団および安全性集団）。529例の患者背景は、年齢中央値69歳（四分位範囲：58～76）、男性が295例（55.8％）などであった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　417例（セフェピム/zidebactam群281例、メロペネム群136例）が有効性の主要解析集団に組み入れられた。282/417例（67.6％）がcUTIを、135/417例（32.4％）が急性腎盂腎炎を呈した患者であった。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　治癒判定時の治療成功率は、セフェピム/zidebactam群89.0％（250/281例）、メロペネム群68.4％（93/136例）であった（群間差：20.6％ポイント、95％信頼区間[CI]：12.3～29.5）。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　臨床的治癒率は両群で同程度であったが（セフェピム/zidebactam群96.8％［272/281例］vs.メロペネム群94.9％［129/136例］、群間差：1.9％ポイント［95％CI：－1.9～7.3］）、微生物学的消失率はセフェピム/zidebactam群で高かった（91.1％［256/281例］vs.70.6％［96/136例］、20.5％ポイント［95％CI：12.6～29.2］）。</span><br style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\"><span style=\"caret-color: rgb(0, 0, 0); color: rgb(0, 0, 0); font-family: &quot;segoe ui&quot;, meiryo, メイリオ, &quot;yu gothic&quot;, &quot;Hiragino Kaku Gothic Pro&quot;, &quot;ヒラギノ角ゴ Pro W3&quot;, &quot;ＭＳ Ｐゴシック&quot;, &quot;Lucida Grande&quot;, &quot;Lucida Sans Unicode&quot;, Arial, Verdana, sans-serif;\">　試験治療下における有害事象（TEAE）の発現率は、セフェピム/zidebactam群31.8％（112/352例）、メロペネム群28.2％（50/177例）であった。</span></font>",
       "pmid": "43111799",
-      "updated_at": "2026-12-26 00:36:13"
+      "updated_at": "2026-12-26 01:29:29"
     },
     {
       "id": 97,
